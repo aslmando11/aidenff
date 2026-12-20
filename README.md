@@ -196,13 +196,13 @@ Everything is on the tabs at the top. Press **Ctrl+K** (or the search button) an
 npm test
 ```
 
-Unit tests (Node's built-in runner): scoring parsing, tiers, the lineup optimizer, Yahoo JSON parsing, merging and player matching, and the playoff simulation.
+Unit tests (Node's built-in runner): scoring parsing (Yahoo and Sleeper), tiers, the lineup optimizer, Yahoo JSON parsing, merging and player matching, the playoff simulation, and the ESPN server function.
 
 ```bash
 npm run e2e
 ```
 
-Browser tests (Playwright with Chromium): every page on desktop and phone sizes, importing the example league in one piece and section by section, re-syncing without duplicates, the player fix screen, every tool with the example league, and logging in and out (with a fake Supabase account), including that Yahoo's rankings only appear while logged in. Install Playwright once with `npm install --no-save playwright` and `npx playwright install chromium` if you don't have it.
+Browser tests (Playwright with Chromium): every page on desktop and phone sizes, importing the example league in one piece and section by section, re-syncing without duplicates, the player fix screen, every tool with the example league, Sleeper and ESPN imports (against faked APIs), and logging in and out (with a fake Supabase account), including that Yahoo's rankings only appear while logged in. Install Playwright once with `npm install --no-save playwright` and `npx playwright install chromium` if you don't have it.
 
 ```bash
 npm run test:sql

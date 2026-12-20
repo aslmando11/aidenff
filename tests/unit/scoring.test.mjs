@@ -33,3 +33,12 @@ test('points follow the scoring values', () => {
   assert.equal(Math.round(points(line, formatScoring('HALF').values) * 10) / 10, 14.5);
   assert.equal(Math.round(points(line, formatScoring('STD').values) * 10) / 10, 12);
 });
+
+test('Sleeper scoring keys parse', () => {
+  const { values } = parseStatValues({ rec: 0.5, pass_yd: 0.04, pass_td: 4, rush_yd: 0.1, rec_td: 6, fum_lost: -2 });
+  assert.equal(values.rec, 0.5);
+  assert.equal(values.pass_td, 4);
+  assert.ok(Math.abs(values.pass_yds - 0.04) < 1e-9);
+  assert.ok(Math.abs(values.rush_yds - 0.1) < 1e-9);
+  assert.equal(values.fum_lost, -2);
+});

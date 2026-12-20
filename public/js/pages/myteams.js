@@ -329,7 +329,7 @@ function bindImports(root, db, weekly) {
     out.textContent = `${existing ? MSG.resynced(leagueName(lg)).replace('from Yahoo', `from ${sourceName(lg.source)}`) : `Imported ${leagueName(lg)}: ${(lg.teams || []).length} teams.`}${unmatched.length ? ` ${MSG.unmatchedPlayers(unmatched.length)}` : ''}${!auth.user ? ` ${MSG.savedBeforeLogin}` : ''}${note}`;
     setTimeout(() => draw(root, db, weekly), 900);
   };
-  const fail = (err) => { console.error(err); out.textContent = err.friendly ? err.message : "Couldn't import that league. Check the ID and try again."; };
+  const fail = (err) => { if (!err.friendly) console.error(err); out.textContent = err.friendly ? err.message : "Couldn't import that league. Check the ID and try again."; };
   const season = () => Number(root.querySelector('#espn-season')?.value) || db.season;
   root.querySelector('#sleeper-user-form')?.addEventListener('submit', async (e) => {
     e.preventDefault();
