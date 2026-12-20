@@ -162,8 +162,8 @@ export function numTeams(league) {
 }
 
 /** Scoring + slot context for any tool. Without a league, uses the Settings format. */
-export function toolContext(league) {
-  const fmt = store.get().settings.scoring || 'PPR';
+export function toolContext(league, formatOverride) {
+  const fmt = formatOverride || store.get().settings.scoring || 'PPR';
   if (!league) {
     const slots = DEFAULT_SLOTS.map((s) => ({ ...s, code: normalizeSlot(s.slot) }));
     return { league: null, scoring: formatScoring(fmt), slots, starters: starterSlots(slots), numTeams: 12, lastWeek: 17, formatName: formatLabel(fmt) };

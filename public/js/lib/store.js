@@ -16,7 +16,7 @@ function defaultState() {
     activeLeague: null,   // league key used as the default in every tool
     rankLists: {},        // id -> { id, name, ids: [playerId], tiers: [index], format, updatedAt }
     activeRankList: null,
-    settings: { scoring: 'PPR', theme: 'dark', aiModel: 'claude-sonnet-5-5' },
+    settings: { scoring: 'PPR', theme: 'dark', aiModel: 'claude-opus-5-5' },
     settingsUpdatedAt: 0,
     pendingYahoo: null,   // section-by-section import buffer
     owner: null,          // Supabase user id this device last synced with

@@ -144,7 +144,7 @@ export const loadWeekly = () => loadExtra('weekly', { cols: [], players: {} });
 export const loadAdvanced = () => loadExtra('advanced', { cols: [], players: {} });
 export const loadSleeper = () => loadExtra('sleeper', { trending_add: [], trending_drop: [] });
 export const loadNews = () => loadExtra('news', { items: [] });
-export const loadOdds = () => loadExtra('odds', null);
+export const loadOdds = () => loadMeta().then((m) => (m.has_odds ? loadExtra('odds', null) : null));
 
 /** Ctrl+K and autocomplete search. Ranks exact/prefix matches and relevant players first. */
 export function searchPlayers(db, query, { positions } = {}) {

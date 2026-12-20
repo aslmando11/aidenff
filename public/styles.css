@@ -203,7 +203,10 @@ td.shade.low { background: color-mix(in srgb, var(--bad) calc(var(--pct, 0) * 32
 .badge.good { background: color-mix(in srgb, var(--good) 20%, transparent); color: var(--good); }
 .badge.bad { background: color-mix(in srgb, var(--bad) 20%, transparent); color: var(--bad); }
 .badge.private { background: transparent; border: 1px solid var(--border); }
-.tier-chip { display: inline-block; min-width: 1.7rem; text-align: center; border-radius: 4px; font-weight: 700; font-size: .75rem; padding: .05rem .3rem; color: var(--bg); }
+.tier-chip { display: inline-block; min-width: 1.9rem; text-align: center; border-radius: 4px; font-weight: 700; font-size: .75rem; padding: .05rem .3rem; background: var(--surface-3); color: var(--text); }
+.tier-btn[aria-pressed="true"] { color: var(--accent); }
+.save-row { align-items: flex-end; margin-top: .6rem; }
+.grow { flex: 1 1 200px; }
 .gap-up { color: var(--good); font-weight: 700; }
 .gap-down { color: var(--bad); font-weight: 700; }
 .delta-pos { color: var(--good); }
@@ -262,12 +265,17 @@ td.shade.low { background: color-mix(in srgb, var(--bad) calc(var(--pct, 0) * 32
 .headshot { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: var(--surface-3); flex: none; }
 
 /* Chart */
-.chart { width: 100%; height: auto; display: block; }
+.chart { width: 100%; height: auto; display: block; --bar: #4f9de8; }
+[data-theme="light"] .chart { --bar: #0b5cad; }
 .chart .axis text { fill: var(--muted); font-size: 11px; }
-.chart .axis line, .chart .grid line { stroke: var(--border); }
-.chart .bar { fill: var(--accent-2); }
-.chart .bar.miss { fill: var(--surface-3); }
-.chart .proj-line { stroke: var(--warn); stroke-width: 2; stroke-dasharray: 4 3; fill: none; }
+.chart .grid line { stroke: var(--border); stroke-width: 1; opacity: .6; }
+.chart .bar { fill: var(--bar); }
+.chart .hit { cursor: crosshair; }
+.chart .grid line.zero { stroke: var(--muted); opacity: 1; }
+.chart .ref-line { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.chart .ref-label { fill: var(--muted); font-size: 11px; }
+.chart-tip { position: absolute; width: 180px; pointer-events: none; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: .4rem .55rem; font-size: .8rem; box-shadow: 0 6px 20px rgb(0 0 0 / .35); z-index: 2; }
+.chart-tip b { display: block; }
 .chart .bar-label { fill: var(--muted); font-size: 10px; }
 .legend { display: flex; gap: 1rem; flex-wrap: wrap; font-size: .8rem; color: var(--muted); }
 .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: .3rem; vertical-align: -1px; }
@@ -309,4 +317,18 @@ hr { border: 0; border-top: 1px solid var(--border); margin: .5rem 0; }
 .ac-list { position: absolute; left: 0; right: 0; top: 100%; z-index: 15; list-style: none; margin: 2px 0 0; padding: .25rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); box-shadow: var(--shadow); max-height: 260px; overflow-y: auto; }
 .ac-list li { padding: .4rem .5rem; border-radius: 4px; cursor: pointer; display: flex; gap: .4rem; align-items: center; }
 .ac-list li[aria-selected="true"], .ac-list li:hover { background: var(--surface-2); }
+.modal-wide { width: min(980px, 96vw); }
+.pc-head { display: flex; gap: .8rem; align-items: center; }
+.pc-head p { margin: 0 0 .25rem; }
+.stat .value.stat-text { font-size: .95rem; font-weight: 600; }
+.card-sub h3 { margin-bottom: .4rem; }
+.small { font-size: .82rem; }
+.kv-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .4rem .8rem; }
+.kv-grid > div { display: flex; justify-content: space-between; gap: .5rem; border-bottom: 1px solid var(--border); padding: .15rem 0; }
+table.compact th, table.compact td { padding: .3rem .45rem; }
 @media print { .topbar, .site-footer, #banners, .toasts { display: none; } }
+.list > li.tone-bad { border-left: 3px solid var(--bad); padding-left: .6rem; }
+.list > li.tone-warn { border-left: 3px solid var(--warn); padding-left: .6rem; }
+.list > li.tone-good { border-left: 3px solid var(--good); padding-left: .6rem; }
+.tone-bad { color: var(--bad); }
+tr.mine-row td { background: color-mix(in srgb, var(--accent) 10%, transparent); }
