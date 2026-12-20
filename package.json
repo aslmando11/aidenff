@@ -1,0 +1,14 @@
+{
+  "name": "aidenff",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AidenFF: a free personal fantasy football web app.",
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test tests/unit/",
+    "e2e": "node tests/e2e/run.mjs",
+    "pipeline": "python3 pipeline/run.py"
+  },
+  "license": "MIT"
+}

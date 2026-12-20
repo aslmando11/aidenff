@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.pipeline-cache/
+.env
+.DS_Store
+test-results/
+tests/e2e/screenshots/
+lighthouse-reports/*.json
