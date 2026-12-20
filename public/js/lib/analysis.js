@@ -25,7 +25,7 @@ export function injuryKind(status) {
   return null;
 }
 
-const STATUS_TEXT = {
+export const STATUS_TEXT = {
   out: 'out', ir: 'on injured reserve', doubtful: 'doubtful', questionable: 'questionable',
   pup: 'on the PUP list', suspended: 'suspended',
 };

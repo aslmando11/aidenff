@@ -75,6 +75,12 @@ function mapKey(rawKey, value, context) {
   const isKick = /^(k|kick|kicking|kicker)(_|$)/.test(k) || /kick/.test(ctx);
   const neg = typeof value === 'number' ? value < 0 : /^\s*-/.test(String(value));
 
+  // Not tracked: individual defensive players (IDP), return yards, tackles, QB hits.
+  if (/^idp_|_ret_yds?$|^(kr|pr)_yds?$|sack_yds?$|^(st_|def_st_)?tkl|qb_hit/.test(k)) return [];
+  if (/^(kr|pr)_td$|^(kick|punt)_return_t(d|ouchdowns?)$/.test(k)) return ['st_td'];
+  // Points for any made field goal, added to every distance.
+  if (/^(fgm|fg_made|field_goals?_made)$/.test(k)) return ['fg_any'];
+
   // Points allowed tiers
   let m = k.match(/(?:points?|pts)_?allow(?:ed)?_?(\d+)(?:_(?:to_)?(\d+))?(\+|p|_plus|_or_more)?/);
   if (m) {
@@ -111,7 +117,7 @@ function mapKey(rawKey, value, context) {
   // Defense / special teams
   if (/sack/.test(k) && !/pass/.test(k) && !/suffer|taken|allowed/.test(k)) return ['def_sack'];
   if (/safet|^safe$/.test(k)) return ['def_safety'];
-  if (/block/.test(k)) return ['def_block'];
+  if (/block|^blk/.test(k)) return ['def_block'];
   if (/fum(ble)?s?_?rec/.test(k)) return ['def_fr'];
   if (/return/.test(k) && /(td|touchdown)/.test(k)) {
     if (/fumble/.test(k) && !isDef) return [];
@@ -178,12 +184,16 @@ export function parseStatValues(statValues) {
         const v = parseValue(raw, YARD_KEYS.has(t));
         if (v === null || Number.isNaN(v)) continue;
         if (t === 'fg_miss') missValues.push(v);
-        else out[t] = v;
+        else if (!(v === 0 && out[t])) out[t] = v; // a zero alias never wipes a real value
       }
     }
   };
   visit(statValues, '');
   if (missValues.length) out.fg_miss = missValues.reduce((a, b) => a + b, 0) / missValues.length;
+  if (out.fg_any !== undefined) {
+    if (out.fg_any) for (const t of ['fg_0_19', 'fg_20_29', 'fg_30_39', 'fg_40_49', 'fg_50p']) out[t] = (out[t] || 0) + out.fg_any;
+    delete out.fg_any;
+  }
   return { values: out, unknown };
 }
 

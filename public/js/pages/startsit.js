@@ -8,7 +8,7 @@ import { allValues } from '../lib/proj.js';
 import { gameInfo, matchupTone } from '../lib/matchup.js';
 import { lineupCheck } from '../lib/analysis.js';
 import { optimizeLineup } from '../lib/lineup.js';
-import { injuryKind, enrichRoster } from '../lib/analysis.js';
+import { injuryKind, enrichRoster, STATUS_TEXT } from '../lib/analysis.js';
 
 const ui = { leagueKey: undefined, picks: [null, null], pool: [] };
 
@@ -156,7 +156,7 @@ function buildReason(best, second) {
   const parts = [];
   const diff = best.proj - second.proj;
   if (second.out && !best.out) {
-    parts.push(`${second.p.name} is ${second.gi.bye ? 'on bye' : second.gi.none ? 'without a game' : (second.p.injury || 'out').toLowerCase()} this week.`);
+    parts.push(`${second.p.name} is ${second.gi.bye ? 'on bye' : second.gi.none ? 'without a game' : STATUS_TEXT[injuryKind(second.p.injury)] || 'out'} this week.`);
   } else {
     parts.push(`He's projected for ${fmt(best.proj)} points vs ${fmt(second.proj)} for ${second.p.name}.`);
   }
