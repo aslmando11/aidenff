@@ -55,6 +55,11 @@ export function setBanner(id, html, type = '') {
   const host = document.getElementById('banners');
   if (!host) return;
   let el = banners.get(id);
+  if (!el) {
+    // Adopt a banner already in the page (index.html renders the logged-out one early).
+    el = document.getElementById(`banner-${id}`);
+    if (el) banners.set(id, el);
+  }
   if (!html) {
     if (el) { el.remove(); banners.delete(id); }
     return;

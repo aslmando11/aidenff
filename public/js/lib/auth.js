@@ -29,6 +29,18 @@ export const auth = {
   get client() { return client; },
   get ready() { return ready; },
   isConfigured: () => !!client,
+  /**
+   * Best guess before auth has loaded, so the page doesn't jump when the
+   * logged-out banner appears or disappears: no accounts set up means logged
+   * out; otherwise a saved Supabase session means probably logged in.
+   */
+  likelyLoggedIn() {
+    if (!window.__AIDENFF_TEST_SUPABASE__ && !(config.SUPABASE_URL && config.SUPABASE_ANON_KEY)) return false;
+    try {
+      for (let i = 0; i < localStorage.length; i++) if (/^sb-.*-auth-token$/.test(localStorage.key(i))) return true;
+    } catch { /* storage blocked */ }
+    return false;
+  },
   onChange(fn) { listeners.add(fn); return () => listeners.delete(fn); },
 
   async init() {

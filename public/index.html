@@ -56,7 +56,11 @@
       <a href="#settings" data-route="settings">Settings</a>
     </nav>
   </header>
-  <div id="banners"></div>
+  <div id="banners"><div id="banner-login" class="banner" role="status"><span>You're not logged in. Your data is saved on this device only. Log in to keep it on every device.</span> <a href="#settings" id="banner-login-link">Log in</a></div></div>
+  <script>
+    // Hide the logged-out banner before first paint when a login is saved, so the page doesn't jump.
+    try { if (Object.keys(localStorage).some(function (k) { return /^sb-.*-auth-token$/.test(k); }) || /[?&]code=/.test(location.search)) document.getElementById('banner-login').remove(); } catch (e) {}
+  </script>
   <main id="main" tabindex="-1">
     <div class="page">
       <div class="skeleton skeleton-title"></div>

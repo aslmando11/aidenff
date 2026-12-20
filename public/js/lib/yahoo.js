@@ -14,23 +14,19 @@ export function extractJSON(text) {
   const fence = s.match(/```(?:json)?\s*([\s\S]*?)```/i);
   if (fence) s = fence[1].trim();
   const tryParse = (t) => { try { return { value: JSON.parse(t) }; } catch (e) { return { error: e.message }; } };
-  let r = tryParse(s);
+  const r = tryParse(s);
   if (!r.error) return r;
+  const fix = (t) => t.replace(/[\u201c\u201d]/g, '"').replace(/[\u2018\u2019]/g, "'").replace(/,\s*([}\]])/g, '$1');
+  // "rosters": [...] pasted without the outer braces.
+  if (/^\s*"[a-z_]+"\s*:/.test(fix(s))) {
+    const r0 = tryParse(`{${fix(s).replace(/,\s*$/, '')}}`);
+    if (!r0.error) return r0;
+  }
   // Trim to the outermost object or array.
   const first = s.search(/[[{]/);
   const lastObj = Math.max(s.lastIndexOf('}'), s.lastIndexOf(']'));
   if (first >= 0 && lastObj > first) s = s.slice(first, lastObj + 1);
-  const repaired = s
-    .replace(/[\u201c\u201d]/g, '"').replace(/[\u2018\u2019]/g, "'")
-    .replace(/,\s*([}\]])/g, '$1');
-  r = tryParse(repaired);
-  if (!r.error) return r;
-  // "rosters": [...] pasted without the outer braces.
-  if (/^\s*"[a-z_]+"\s*:/.test(repaired)) {
-    const r2 = tryParse(`{${repaired}}`);
-    if (!r2.error) return r2;
-  }
-  return r;
+  return tryParse(fix(s));
 }
 
 const isObj = (v) => v && typeof v === 'object' && !Array.isArray(v);

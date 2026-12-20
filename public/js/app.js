@@ -43,6 +43,8 @@ async function route({ keepScroll = false } = {}) {
     try { current.cleanup(); } catch (err) { console.error(err); }
   }
   current.cleanup = null;
+  // A player card or other dialog left open shouldn't cover the next page.
+  if (!keepScroll) document.querySelectorAll('dialog[open]').forEach((d) => d.close());
   const sameRoute = current.name === name;
   current.name = name;
   for (const a of document.querySelectorAll('#tabs a')) {
@@ -84,7 +86,7 @@ function updateAccountUI() {
     link.textContent = 'Log in';
     link.classList.remove('logged-in');
     link.removeAttribute('title');
-    if (!auth.ready) return;
+    if (!auth.ready && auth.likelyLoggedIn()) return;
     setBanner('login', `<span>${esc(MSG.loggedOutBanner)}</span> <a href="#settings" id="banner-login-link">Log in</a>`);
   }
 }

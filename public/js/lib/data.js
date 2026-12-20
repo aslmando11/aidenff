@@ -92,6 +92,31 @@ function buildIndex(players) {
   return { byId, bySleeper, byYahoo, byEspn, byName };
 }
 
+/** Build the in-memory player database (exported for tests). */
+export function buildDb(meta, players, projections, schedule, defense) {
+  const list = players.players || [];
+  const idx = buildIndex(list);
+  const db = {
+    meta,
+    season: meta.season,
+    week: meta.current_week || projections.week || 1,
+    players: list,
+    ...idx,
+    proj: projections.players || {},
+    projWeeks: projections.weeks || [],
+    schedule,
+    defense,
+    player: (id) => idx.byId.get(id) || null,
+  };
+  db.gamesByWeekTeam = new Map();
+  for (const g of schedule.games || []) {
+    db.gamesByWeekTeam.set(`${g.week}:${g.home}`, { ...g, isHome: true, opp: g.away, team: g.home });
+    db.gamesByWeekTeam.set(`${g.week}:${g.away}`, { ...g, isHome: false, opp: g.home, team: g.away });
+  }
+  db.game = (team, week = db.week) => db.gamesByWeekTeam.get(`${week}:${team}`) || null;
+  return db;
+}
+
 /** Core data used by almost every page: players, projections, schedule, defense. */
 export function loadCore() {
   if (!corePromise) {
@@ -104,27 +129,7 @@ export function loadCore() {
         fetchJSON('schedule.json', v).catch(() => ({ games: [], byes: {} })),
         fetchJSON('defense.json', v).catch(() => ({ allowed: {}, ranks: {} })),
       ]);
-      const list = players.players || [];
-      const idx = buildIndex(list);
-      const db = {
-        meta,
-        season: meta.season,
-        week: meta.current_week || projections.week || 1,
-        players: list,
-        ...idx,
-        proj: projections.players || {},
-        projWeeks: projections.weeks || [],
-        schedule,
-        defense,
-        player: (id) => idx.byId.get(id) || null,
-      };
-      db.gamesByWeekTeam = new Map();
-      for (const g of schedule.games || []) {
-        db.gamesByWeekTeam.set(`${g.week}:${g.home}`, { ...g, isHome: true, opp: g.away, team: g.home });
-        db.gamesByWeekTeam.set(`${g.week}:${g.away}`, { ...g, isHome: false, opp: g.home, team: g.away });
-      }
-      db.game = (team, week = db.week) => db.gamesByWeekTeam.get(`${week}:${team}`) || null;
-      return db;
+      return buildDb(meta, players, projections, schedule, defense);
     })();
   }
   return corePromise;

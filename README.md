@@ -168,12 +168,56 @@ Paste the **Quick sync** message from the same file. It updates standings, roste
 
 ## User guide
 
-Coming in Phase 5.
+Everything is on the tabs at the top. Press **Ctrl+K** (or the search button) anywhere to find a player and open their card.
+
+| Page | What you can do there |
+|---|---|
+| **Home** | This week at a glance: your matchup in every league with live and projected scores and win chance, lineup warnings (injured, bye-week or empty starter slots and better options on your bench), the top waiver adds for your roster, injury news (your players first), and when Yahoo was last synced. |
+| **My Teams** | One page per league, built from the import: league card and record, your roster in its real slots with projections, matchups and injury/bye flags (plus Yahoo's rest-of-season rank when you're logged in), the lineup check, standings with playoff odds simulated over the real schedule, power rankings (all-play record and rest-of-season strength), every other roster with **Trade with this team**, waivers with FAAB bids, transactions, draft grades and your players across all leagues. Add Sleeper and ESPN leagues at the bottom. |
+| **Import Yahoo** | Where Claude in Chrome pastes your Yahoo league. You can also paste JSON yourself, all at once or section by section, or load the made-up example league. |
+| **Rankings** | Rank players by my projections, Yahoo's ranks (logged in only), Sleeper ADP or your own saved lists. Filter by position, switch between this week and rest of season, use auto tiers or add tier breaks, drag (or use the arrow keys on the handle) to reorder, save lists, copy or export to CSV. |
+| **Start/Sit** | Compare up to four players for this week: projection, floor and ceiling, matchup, Vegas line and weather. The **Lineup Optimizer** below picks your best legal lineup and lists the swaps to make. |
+| **Trade** | Pick your league and a trade partner, add players to each side, and get a verdict with the value gap. If it's lopsided it suggests a player to even it out. |
+| **Waivers** | Free agents in your league ranked by how much they'd help your lineup, with a suggested FAAB bid (or a percent of budget) and trending adds. |
+| **Players** | Sortable stat tables by position with color shading. Click any player for their card: projections, matchup, weekly chart, season stats and game log. |
+| **Mock Draft** | Set teams, your pick, scoring, roster and timer, then draft against computer teams that pick from the board you choose. You get suggestions on the clock and a grade at the end. |
+| **Advisor** | Plain-English advice for your league: lineup, players to plan around, waiver targets, a trade idea and injury news. With your own Claude API key (Settings) you can also ask questions in **Ask AI**. |
+| **Settings** | Log in with Google or an email link, pick default scoring and theme, add optional API keys, export or import your data, and delete your account. |
+
+**Tips**
+
+- Every tool has a **league** picker that defaults to your Yahoo league, so scoring, roster slots and team counts match your league.
+- Logged out, everything is saved in this browser. Log in and it's added to your account and kept on every device. Logging out leaves this device's copy in place.
+- Data updates every 6 hours during the season. The date of the last update is on Home.
 
 ## Testing
 
-Coming in Phase 5.
+```bash
+npm test
+```
+
+Unit tests (Node's built-in runner): scoring parsing, tiers, the lineup optimizer, Yahoo JSON parsing, merging and player matching, and the playoff simulation.
+
+```bash
+npm run e2e
+```
+
+Browser tests (Playwright with Chromium): every page on desktop and phone sizes, importing the example league in one piece and section by section, re-syncing without duplicates, the player fix screen, every tool with the example league, and logging in and out (with a fake Supabase account), including that Yahoo's rankings only appear while logged in. Install Playwright once with `npm install --no-save playwright` and `npx playwright install chromium` if you don't have it.
+
+```bash
+npm run test:sql
+```
+
+Database tests: loads `supabase/schema.sql` (twice, to prove it's safe to re-run) into a local PostgreSQL 14+ and checks saving, re-syncing, row-level security between two users, logged-out access, and deleting a league and an account. Set `PSQL` to point it at your database, for example `PSQL="psql -h localhost -U postgres"`.
+
+The **Tests** GitHub Action runs all three on every push.
 
 ## Privacy and Yahoo's terms
 
-Coming in Phase 5.
+- **Your Yahoo data stays private to you.** It's stored in your browser, and in your own Supabase rows when you're logged in. Row-level security means no other account can read it.
+- **Yahoo's rankings are never shown on public pages.** They're never written to the public data files (`public/data/`), and the site shows them only to a logged-in user, inside their own account (Rankings, My Teams, player cards). Logged out, those places say "Log in to see Yahoo's rankings."
+- **Claude in Chrome only reads.** The sync messages tell it never to add, drop, trade, set lineups or change settings on Yahoo.
+- **API keys stay in your browser.** Optional keys (Claude, Odds API) are saved only in this browser's storage, are never synced to the database, and are sent only to their own service.
+- **No tracking, ads or payments.** The site uses no analytics or third-party trackers.
+- The example league and its "Yahoo" ranks are made up.
+- Player stats come from [nflverse](https://github.com/nflverse/nflverse-data) (CC-BY 4.0) and the [Sleeper](https://docs.sleeper.com) public API. AidenFF isn't affiliated with Yahoo, Sleeper, ESPN or the NFL.
