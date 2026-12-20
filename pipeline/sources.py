@@ -15,8 +15,6 @@ DP_PLAYERIDS = "https://raw.githubusercontent.com/dynastyprocess/data/master/fil
 
 session = requests.Session()
 session.headers["User-Agent"] = "AidenFF-data-pipeline/1.0"
-if os.environ.get("REQUESTS_CA_BUNDLE") is None and Path("/root/.ccr/ca-bundle.crt").exists():
-    session.verify = "/root/.ccr/ca-bundle.crt"
 
 status = {}
 

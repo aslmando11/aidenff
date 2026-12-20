@@ -58,6 +58,7 @@ jobs:
         run: pip install -r pipeline/requirements.txt
 
       - name: Run the data pipeline
+        id: pipeline
         # If a source is down the pipeline keeps the last good files, so this never blocks a deploy.
         continue-on-error: true
         env:
@@ -97,3 +98,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy public --project-name=aidenff --branch=main --commit-dirty=true
+
+      - name: Warn if the data wasn't updated
+        if: steps.pipeline.outcome == 'failure'
+        run: echo "::warning title=Data not updated::The data pipeline failed, so the site kept its last good data files. Open the 'Run the data pipeline' step to see why."
