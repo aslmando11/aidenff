@@ -78,7 +78,6 @@ export async function openPlayerCard(id) {
 
   body.innerHTML = `
     <div class="pc-head">
-      ${p.headshot ? `<img class="headshot" src="${esc(p.headshot)}" alt="" width="72" height="72" loading="lazy" referrerpolicy="no-referrer">` : ''}
       <div>
         <p>${posBadge(p.pos)} ${facts}</p>
         ${p.injury ? `<p>${injuryBadge(p.injury)} ${esc(p.injury)}${p.injury_detail ? ` (${esc(p.injury_detail)})` : ''}${p.practice ? ` · ${esc(p.practice)}` : ''}</p>` : ''}
@@ -96,7 +95,6 @@ export async function openPlayerCard(id) {
     <div class="card-sub"><h3>Season stats</h3><div id="pc-adv">${skeletonLines(2)}</div></div>
     <div class="card-sub"><h3>Game log</h3><div id="pc-log" class="table-wrap">${skeletonLines(3)}</div></div>`;
 
-  body.querySelector('.headshot')?.addEventListener('error', (e) => e.target.remove());
   const [weekly, adv] = await Promise.all([loadWeekly(), loadAdvanced()]);
   if (!dlg.open) return;
   const rows = (weekly.players?.[p.id] || []).slice().sort((a, b) => a.w - b.w);

@@ -1,5 +1,5 @@
 // Fantasy scoring: default PPR / half / standard tables, a forgiving parser for
-// league stat values (Yahoo, Sleeper or ESPN wording), and point calculation.
+// league stat values (Yahoo's wording, short stat keys or plain English), and point calculation.
 
 export const FORMATS = {
   PPR: { code: 'PPR', label: 'PPR', rec: 1 },

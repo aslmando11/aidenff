@@ -265,8 +265,7 @@ def build_players(roster, cur_lines, prev_lines, injuries, idmap, byes, cur_week
                 "id": pid, "name": p.full_name, "pos": p.position, "team": team, "status": st,
                 "age": age, "exp": None if pd.isna(p.years_exp) else int(p.years_exp),
                 "number": None if pd.isna(p.jersey_number) else int(p.jersey_number),
-                "headshot": p.headshot_url if isinstance(p.headshot_url, str) else None,
-                "sleeper_id": sid(p.sleeper_id), "yahoo_id": sid(p.yahoo_id), "espn_id": sid(p.espn_id),
+                "sleeper_id": sid(p.sleeper_id), "yahoo_id": sid(p.yahoo_id),
                 "pfr_id": sid(p.pfr_id),
                 "injury": "IR" if st == "RES" else None, "injury_detail": None, "practice": None,
             }
@@ -275,8 +274,8 @@ def build_players(roster, cur_lines, prev_lines, injuries, idmap, byes, cur_week
         if row.player_id not in players and row.pos in FANTASY_POS:
             players[row.player_id] = {
                 "id": row.player_id, "name": row.name, "pos": row.pos, "team": row.team if row.player_id in recent else None,
-                "status": "ACT", "age": None, "exp": None, "number": None, "headshot": None,
-                "sleeper_id": None, "yahoo_id": None, "espn_id": None, "pfr_id": None, "injury": None,
+                "status": "ACT", "age": None, "exp": None, "number": None,
+                "sleeper_id": None, "yahoo_id": None, "pfr_id": None, "injury": None,
                 "injury_detail": None, "practice": None,
             }
     # Fill missing ids from the dynastyprocess crosswalk.
@@ -285,7 +284,7 @@ def build_players(roster, cur_lines, prev_lines, injuries, idmap, byes, cur_week
         for pid, p in players.items():
             if pid in im.index:
                 row = im.loc[pid]
-                for col in ("sleeper_id", "yahoo_id", "espn_id"):
+                for col in ("sleeper_id", "yahoo_id"):
                     if not p.get(col) and not pd.isna(row.get(col)):
                         v = str(row.get(col))
                         p[col] = v[:-2] if v.endswith(".0") else v
@@ -308,7 +307,7 @@ def build_players(roster, cur_lines, prev_lines, injuries, idmap, byes, cur_week
         tid = TEAM_IDS[team]
         players[f"DEF-{team}"] = {
             "id": f"DEF-{team}", "name": name, "pos": "DEF", "team": team, "status": "ACT", "age": None, "exp": None,
-            "number": None, "headshot": None, "sleeper_id": team, "yahoo_id": str(100000 + tid), "espn_id": str(-16000 - tid),
+            "number": None, "sleeper_id": team, "yahoo_id": str(100000 + tid),
             "pfr_id": None, "injury": None, "injury_detail": None, "practice": None,
         }
     for p in players.values():

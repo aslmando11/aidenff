@@ -34,7 +34,7 @@ test('points follow the scoring values', () => {
   assert.equal(Math.round(points(line, formatScoring('STD').values) * 10) / 10, 12);
 });
 
-test('Sleeper scoring keys parse', () => {
+test('short stat keys parse', () => {
   const { values } = parseStatValues({ rec: 0.5, pass_yd: 0.04, pass_td: 4, rush_yd: 0.1, rec_td: 6, fum_lost: -2 });
   assert.equal(values.rec, 0.5);
   assert.equal(values.pass_td, 4);
@@ -43,8 +43,8 @@ test('Sleeper scoring keys parse', () => {
   assert.equal(values.fum_lost, -2);
 });
 
-test('a real Sleeper league scoring set maps without zero aliases wiping values', () => {
-  // scoring_settings from Sleeper's public sample league (the docs' example).
+test('a long list of short stat keys maps without zero entries wiping values', () => {
+  // A real league's full scoring list in short-key form (from Sleeper's public sample league).
   const sc = {"sack":1,"qb_hit":0,"fgm_40_49":4,"bonus_rec_yd_100":0,"bonus_rush_yd_100":0,"pass_int":-2,"pts_allow_0":10,"bonus_pass_yd_400":0,"pass_2pt":2,"blk_kick_ret_yd":0,"st_td":6,"sack_yd":0,"pr_td":0,"rec_td":6,"tkl_ast":0,"fgm_30_39":3,"kr_td":0,"xpmiss":-1,"rush_td":6,"fg_ret_yd":0,"idp_tkl":0,"fgm":0,"idp_blk":0,"rec_2pt":2,"int_ret_yd":0,"idp_tkl_solo":0,"pass_att":0,"st_fum_rec":1,"ff":1,"idp_int":0,"fgmiss_30_39":-1,"rec":1,"idp_safe":0,"pts_allow_14_20":1,"def_2pt":0,"fgm_0_19":3,"int":2,"def_st_fum_rec":0,"fum_lost":-2,"pts_allow_1_6":7,"kr_yd":0,"fgmiss_20_29":-1,"rush_att":0,"st_tkl_solo":0,"idp_sack":0,"fgm_20_29":3,"pts_allow_21_27":0,"bonus_pass_yd_300":0,"xpm":1,"pass_sack":0,"fgmiss_0_19":-1,"pass_cmp":0,"tkl_loss":0,"rush_2pt":2,"def_pass_def":0,"fum_rec":2,"idp_pass_def":0,"bonus_rec_yd_200":0,"def_st_td":0,"tkl":0,"fgm_50p":5,"def_td":6,"idp_fum_rec":0,"bonus_rush_yd_200":0,"safe":2,"pass_yd":0.04,"blk_kick":2,"pass_td":6,"tkl_solo":0,"rush_yd":0.1,"pr_yd":0,"fum":0,"pts_allow_28_34":-1,"pts_allow_35p":-4,"rec_yd":0.1,"fum_ret_yd":0,"def_st_ff":0,"pts_allow_7_13":4,"idp_ff":0,"st_ff":1,"idp_tkl_ast":0};
   const { values } = parseStatValues(sc);
   assert.equal(values.def_sack, 1, 'sack');

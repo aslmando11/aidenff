@@ -6,7 +6,6 @@ import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
-import { sleeperFixture, espnFixture } from '../fixtures.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -177,9 +176,11 @@ async function main() {
       const page = await newPage(browser);
       await importExample(page);
       await go(page, 'myteams', '#myteams-league-card');
-      for (const id of ['league-card', 'roster', 'lineup', 'standings', 'power', 'others', 'waivers', 'transactions', 'draft', 'portfolio', 'import']) {
+      for (const id of ['league-card', 'roster', 'lineup', 'standings', 'power', 'others', 'waivers', 'transactions', 'draft', 'portfolio']) {
         assert.ok(await page.$(`#myteams-${id}`), `#myteams-${id}`);
       }
+      assert.equal(await page.$('#myteams-import'), null, 'no Sleeper/ESPN import section');
+      assert.doesNotMatch(await text(page, 'main'), /Sleeper league|ESPN/);
       await page.waitForSelector('#myteams-standings-table');
       await page.waitForSelector('#myteams-draft-table');
       assert.equal(await page.locator('#myteams-standings-table tbody tr').count(), 12);
@@ -306,69 +307,6 @@ async function main() {
       await page.waitForTimeout(1500);
       const back = await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('aidenff:v1')).leagues));
       assert.deepEqual(back, ['yahoo:424242']);
-      assert.deepEqual(page.errors, []);
-      await page.context().close();
-    });
-
-    await run('Sleeper import by username (faked Sleeper API)', async () => {
-      const page = await newPage(browser);
-      const fx = sleeperFixture();
-      await page.route('https://api.sleeper.app/v1/**', (route) => {
-        const path = new URL(route.request().url()).pathname.replace('/v1', '');
-        const body = fx.routes[path];
-        return body === undefined ? route.fulfill({ status: 404, body: 'null' }) : route.fulfill({ json: body });
-      });
-      await go(page, 'myteams', '#sleeper-username');
-      await page.fill('#sleeper-username', 'sleeper_fan_1');
-      await page.click('#sleeper-find-btn');
-      await page.waitForSelector('[data-sleeper]');
-      await page.click('[data-sleeper]');
-      await page.waitForSelector('#myteams-league-card', { timeout: 10000 });
-      await page.waitForSelector('#myteams-standings-table');
-      assert.match(await text(page, 'main'), /Couch Coaches \(test\)/);
-      assert.match(await text(page, '#myteams-league-card'), /Sleeper Team 1/, 'my team found from the username');
-      assert.match(await text(page, '#myteams-last-synced'), /Last synced from Sleeper/);
-      assert.equal(await page.locator('#myteams-roster-table tbody tr').count(), 9);
-      assert.doesNotMatch(await text(page, '#myteams-roster'), /Not matched/, 'every player matched by Sleeper id');
-      assert.ok(await page.$('#myteams-refresh-btn'), 'Sleeper leagues refresh in place');
-      const lg = await page.evaluate(() => JSON.parse(localStorage.getItem('aidenff:v1')).leagues['sleeper:1048000000000000001']);
-      assert.equal(lg.teams.length, 4);
-      assert.equal(lg.matchups.length, 30, '2 matchups a week for 15 weeks');
-      assert.equal(lg.draft.length, 36);
-      assert.equal(lg.league.scoring_format, 'PPR');
-      // Refresh replaces the league in place.
-      await page.click('#myteams-refresh-btn');
-      await page.waitForTimeout(1500);
-      const keys = await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('aidenff:v1')).leagues));
-      assert.deepEqual(keys, ['sleeper:1048000000000000001']);
-      assert.deepEqual(page.errors, []);
-      await page.context().close();
-    });
-
-    await run('ESPN public league import (faked /api/espn)', async () => {
-      const page = await newPage(browser);
-      const fx = espnFixture();
-      await page.route('**/api/espn?**', (route) => {
-        const u = new URL(route.request().url());
-        return u.searchParams.get('league') === fx.leagueId ? route.fulfill({ json: fx.body })
-          : route.fulfill({ status: 403, json: { error: 'private', message: 'This ESPN league is private. Only public leagues can be imported.' } });
-      });
-      await go(page, 'myteams', '#espn-league-id');
-      await page.fill('#espn-league-id', '1111');
-      await page.click('#espn-import-btn');
-      await page.waitForFunction(() => /private/.test(document.querySelector('#extra-import-result')?.textContent || ''));
-      await page.fill('#espn-league-id', fx.leagueId);
-      await page.click('#espn-import-btn');
-      await page.waitForSelector('#myteams-myteam', { timeout: 10000 });
-      await page.selectOption('#myteams-myteam', '2');
-      await page.waitForSelector('#myteams-roster-table');
-      assert.match(await text(page, '#myteams-league-card'), /ESPN Squad 2/);
-      assert.equal(await page.locator('#myteams-roster-table tbody tr').count(), 9);
-      assert.doesNotMatch(await text(page, '#myteams-roster'), /Not matched/, 'every player matched by ESPN id');
-      const lg = await page.evaluate(() => JSON.parse(localStorage.getItem('aidenff:v1')).leagues['espn:7654321']);
-      assert.equal(lg.league.scoring_format, 'Half PPR');
-      assert.equal(lg.matchups.length, 30);
-      assert.deepEqual(lg.league.playoff_weeks, [15]);
       assert.deepEqual(page.errors, []);
       await page.context().close();
     });

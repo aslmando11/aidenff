@@ -20,7 +20,7 @@ export async function render(root) {
   root.innerHTML = `<div class="page stack">
     <div class="page-head"><div><h1>This week at a glance</h1><p>Week ${esc(week)} · ${esc(db.season)} season · Projections updated ${esc(timeAgo(meta.generated_at))} ago</p></div></div>
     ${yahooSyncLine(yahoo)}
-    ${leagues.length ? '' : emptyState(MSG.noLeagues, '<div class="row" style="justify-content:center"><a class="btn btn-primary" href="#import-yahoo">Import Yahoo league</a><a class="btn" href="#myteams">Add Sleeper or ESPN</a></div>')}
+    ${leagues.length ? '' : emptyState(MSG.noLeagues, '<div class="row" style="justify-content:center"><a class="btn btn-primary" href="#import-yahoo">Import Yahoo league</a></div>')}
     <div class="grid grid-2">
       ${leagues.length ? `<section class="card span-2" id="home-matchups" aria-labelledby="home-matchups-h"><h2 id="home-matchups-h">My matchups</h2>${matchupsHTML(leagues, db)}</section>` : ''}
       ${leagues.length ? `<section class="card" id="home-warnings" aria-labelledby="home-warnings-h"><h2 id="home-warnings-h">Lineup warnings</h2>${warningsHTML(leagues, db)}</section>` : ''}

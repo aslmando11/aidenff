@@ -1,4 +1,4 @@
-"""NFL team reference data: names, Yahoo/ESPN team ids, stadium locations."""
+"""NFL team reference data: names, Yahoo team ids, stadium locations."""
 
 TEAM_NAMES = {
     "ARI": "Arizona Cardinals", "ATL": "Atlanta Falcons", "BAL": "Baltimore Ravens", "BUF": "Buffalo Bills",
@@ -11,8 +11,7 @@ TEAM_NAMES = {
     "SF": "San Francisco 49ers", "TB": "Tampa Bay Buccaneers", "TEN": "Tennessee Titans", "WAS": "Washington Commanders",
 }
 
-# Yahoo and ESPN share the same numeric team ids.
-# Yahoo defense player id = 100000 + id; ESPN D/ST player id = -16000 - id.
+# Yahoo's numeric team ids. Yahoo defense player id = 100000 + id.
 TEAM_IDS = {
     "ATL": 1, "BUF": 2, "CHI": 3, "CIN": 4, "CLE": 5, "DAL": 6, "DEN": 7, "DET": 8, "GB": 9, "TEN": 10,
     "IND": 11, "KC": 12, "LV": 13, "LA": 14, "MIA": 15, "MIN": 16, "NE": 17, "NO": 18, "NYG": 19, "NYJ": 20,

@@ -75,21 +75,17 @@ export function normName(name) {
 
 function buildIndex(players) {
   const byId = new Map();
-  const bySleeper = new Map();
   const byYahoo = new Map();
-  const byEspn = new Map();
   const byName = new Map();
   for (const p of players) {
     p.norm = normName(p.name);
     byId.set(p.id, p);
-    if (p.sleeper_id) bySleeper.set(String(p.sleeper_id), p);
     if (p.yahoo_id) byYahoo.set(String(p.yahoo_id), p);
-    if (p.espn_id) byEspn.set(String(p.espn_id), p);
     const list = byName.get(p.norm) || [];
     list.push(p);
     byName.set(p.norm, list);
   }
-  return { byId, bySleeper, byYahoo, byEspn, byName };
+  return { byId, byYahoo, byName };
 }
 
 /** Build the in-memory player database (exported for tests). */

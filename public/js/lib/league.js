@@ -1,10 +1,10 @@
-// Helpers for working with an imported league (Yahoo, Sleeper or ESPN — all
-// stored in the same shape as schema/yahoo-league.schema.json).
+// Helpers for working with an imported Yahoo league (stored in the shape of
+// schema/yahoo-league.schema.json).
 import { store } from './store.js';
 import { leagueScoring, formatScoring, formatLabel } from './scoring.js';
 import { esc } from './ui.js';
 
-const SOURCE_NAMES = { yahoo: 'Yahoo', sleeper: 'Sleeper', espn: 'ESPN' };
+const SOURCE_NAMES = { yahoo: 'Yahoo' };
 export const sourceName = (s) => SOURCE_NAMES[s] || s;
 
 export function listLeagues() {

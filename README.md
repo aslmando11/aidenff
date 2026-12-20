@@ -35,7 +35,6 @@ A free, personal fantasy football web app. Live at **https://aidenff.pages.dev**
 | `pipeline/` | Python data pipeline: downloads nflverse and Sleeper data, computes fantasy points and projections. |
 | `schema/` | The Yahoo league data format (`yahoo-league.schema.json`) and a made-up 12-team example league. |
 | `supabase/schema.sql` | Database tables, security rules and functions. Run once in Supabase. |
-| `functions/api/espn.js` | A tiny Cloudflare Pages Function used only to read public ESPN leagues. |
 | `CLAUDE_IN_CHROME_SYNC.md` | The messages you paste into Claude in Chrome to sync Yahoo. |
 | `.github/workflows/` | Automatic data updates, deploys and the daily Supabase keep-alive ping. |
 | `tests/` | Unit tests (`node --test`) and browser tests (Playwright). |
@@ -66,22 +65,27 @@ python3 pipeline/run.py
 
 ## Put it online (Cloudflare Pages)
 
-You'll do this once. It takes about 10 minutes.
+You'll do this once. It takes about 10 minutes. The code is already on GitHub (starting from a copy? push this folder to a GitHub repository first), and the deploy workflow creates the Cloudflare Pages project for you the first time it runs.
 
-1. **Put the code on GitHub.** Create a GitHub repository (private is fine) and push this folder to it.
-2. **Create a Cloudflare account** at https://dash.cloudflare.com/sign-up (free).
-3. **Create the Pages project** named exactly `aidenff`, so the site lives at `https://aidenff.pages.dev`:
-   - In Cloudflare, go to **Workers & Pages → Create → Pages → Upload assets** (also called "Direct Upload").
-   - Project name: `aidenff`. Upload the `public` folder once (drag and drop) to create it. The GitHub Action will take over from here.
-   - If the name `aidenff` is already taken on Cloudflare, pick another name and replace `aidenff` in `.github/workflows/*.yml`, `public/config.js`, Supabase's redirect URLs and `CLAUDE_IN_CHROME_SYNC.md`.
-4. **Make a Cloudflare API token:** **My Profile → API Tokens → Create Token → "Edit Cloudflare Workers"** template, or a custom token with the permission **Account → Cloudflare Pages → Edit**. Copy the token.
-5. **Find your Cloudflare Account ID:** it's shown on the right side of **Workers & Pages** (or in the URL after `dash.cloudflare.com/`).
-6. **Add them to GitHub:** in your repository go to **Settings → Secrets and variables → Actions → New repository secret** and add:
-   - `CLOUDFLARE_API_TOKEN`: the token from step 4
-   - `CLOUDFLARE_ACCOUNT_ID`: the ID from step 5
-7. **Deploy:** push to the `main` branch, or open the **Actions** tab, pick **Data and deploy** and click **Run workflow**. When it finishes, open https://aidenff.pages.dev.
+1. **Create a Cloudflare account** at https://dash.cloudflare.com/sign-up. It's free, and you don't need a domain or a credit card.
+2. **Make an API token** so GitHub can upload the site:
+   - Open **Account API tokens**: https://dash.cloudflare.com/?to=/:account/api-tokens and click **Create Token**.
+   - Under **Custom Token**, click **Get started**.
+   - **Token name:** `aidenff deploy`.
+   - **Permissions:** choose **Account**, then **Cloudflare Pages**, then **Edit**.
+   - Click **Continue to summary**, then **Create Token**. Copy the token now: Cloudflare shows it only once.
+3. **Copy your Account ID:** open **Workers & Pages** (https://dash.cloudflare.com/?to=/:account/workers-and-pages) and click the copy button next to **Account ID** under **Account Details**. You can also press Ctrl+K (Cmd+K on a Mac) anywhere in the dashboard and search for "Copy account ID".
+4. **Add both to GitHub:** in your repository, open **Settings → Secrets and variables → Actions**. On the **Secrets** tab, click **New repository secret** and add:
+   - Name `CLOUDFLARE_API_TOKEN`, with the token from step 2
+   - Name `CLOUDFLARE_ACCOUNT_ID`, with the ID from step 3
+5. **Deploy:** open the **Actions** tab, click **Data and deploy** in the list on the left, then **Run workflow** → **Run workflow**. It takes a minute or two. When the run has a green check, open https://aidenff.pages.dev (a brand-new address can take a few minutes to start working).
 
-Every push to `main` redeploys. During the season the site also refreshes its data and redeploys every 6 hours.
+Every push to `main` redeploys. During the season the data also refreshes and the site redeploys every 6 hours.
+
+**If the deploy fails**, open the failed run and click the red step:
+- **Authentication error** in "Create the Cloudflare Pages project" or "Deploy to Cloudflare Pages": the token is wrong or doesn't have **Cloudflare Pages: Edit**. Make a new token (step 2) and paste it over the old `CLOUDFLARE_API_TOKEN` secret.
+- **Could not route to /accounts/...** or **account not found**: the Account ID is wrong. Copy it again (step 3) and update `CLOUDFLARE_ACCOUNT_ID`.
+- After fixing a secret, run the workflow again (step 5).
 
 ---
 
@@ -164,8 +168,6 @@ Paste the **Quick sync** message from the same file. It updates standings, roste
 - Want to look around first? Click **Try the example league** on the Import page to load a made-up 12-team PPR league.
 - The data format is documented in [`schema/yahoo-league.schema.json`](schema/yahoo-league.schema.json), with a full example in [`schema/example-league.json`](schema/example-league.json).
 
-**Sleeper and ESPN leagues** are added on **My Teams**. For Sleeper, enter your username or a league ID. For ESPN, enter a public league's ID and season. They refresh with the **Refresh** button on My Teams.
-
 ## User guide
 
 Everything is on the tabs at the top. Press **Ctrl+K** (or the search button) anywhere to find a player and open their card.
@@ -173,7 +175,7 @@ Everything is on the tabs at the top. Press **Ctrl+K** (or the search button) an
 | Page | What you can do there |
 |---|---|
 | **Home** | This week at a glance: your matchup in every league with live and projected scores and win chance, lineup warnings (injured, bye-week or empty starter slots and better options on your bench), the top waiver adds for your roster, injury news (your players first), and when Yahoo was last synced. |
-| **My Teams** | One page per league, built from the import: league card and record, your roster in its real slots with projections, matchups and injury/bye flags (plus Yahoo's rest-of-season rank when you're logged in), the lineup check, standings with playoff odds simulated over the real schedule, power rankings (all-play record and rest-of-season strength), every other roster with **Trade with this team**, waivers with FAAB bids, transactions, draft grades and your players across all leagues. Add Sleeper and ESPN leagues at the bottom. |
+| **My Teams** | One page per league, built from the import: league card and record, your roster in its real slots with projections, matchups and injury/bye flags (plus Yahoo's rest-of-season rank when you're logged in), the lineup check, standings with playoff odds simulated over the real schedule, power rankings (all-play record and rest-of-season strength), every other roster with **Trade with this team**, waivers with FAAB bids, transactions, draft grades and your players across all leagues. |
 | **Import Yahoo** | Where Claude in Chrome pastes your Yahoo league. You can also paste JSON yourself, all at once or section by section, or load the made-up example league. |
 | **Rankings** | Rank players by my projections, Yahoo's ranks (logged in only), Sleeper ADP or your own saved lists. Filter by position, switch between this week and rest of season, use auto tiers or add tier breaks, drag (or use the arrow keys on the handle) to reorder, save lists, copy or export to CSV. |
 | **Start/Sit** | Compare up to four players for this week: projection, floor and ceiling, matchup, Vegas line and weather. The **Lineup Optimizer** below picks your best legal lineup and lists the swaps to make. |
@@ -196,13 +198,13 @@ Everything is on the tabs at the top. Press **Ctrl+K** (or the search button) an
 npm test
 ```
 
-Unit tests (Node's built-in runner): scoring parsing (Yahoo and Sleeper), tiers, the lineup optimizer, Yahoo JSON parsing, merging and player matching, the playoff simulation, and the ESPN server function.
+Unit tests (Node's built-in runner): scoring parsing, tiers, the lineup optimizer, Yahoo JSON parsing, merging and player matching, and the playoff simulation.
 
 ```bash
 npm run e2e
 ```
 
-Browser tests (Playwright with Chromium): every page on desktop and phone sizes, importing the example league in one piece and section by section, re-syncing without duplicates, the player fix screen, every tool with the example league, Sleeper and ESPN imports (against faked APIs), and logging in and out (with a fake Supabase account), including that Yahoo's rankings only appear while logged in. Install Playwright once with `npm install --no-save playwright` and `npx playwright install chromium` if you don't have it.
+Browser tests (Playwright with Chromium): every page on desktop and phone sizes, importing the example league in one piece and section by section, re-syncing without duplicates, the player fix screen, every tool with the example league, and logging in and out (with a fake Supabase account), including that Yahoo's rankings only appear while logged in. Install Playwright once with `npm install --no-save playwright` and `npx playwright install chromium` if you don't have it.
 
 ```bash
 npm run test:sql
@@ -220,4 +222,4 @@ The **Tests** GitHub Action runs all three on every push.
 - **API keys stay in your browser.** Optional keys (Claude, Odds API) are saved only in this browser's storage, are never synced to the database, and are sent only to their own service.
 - **No tracking, ads or payments.** The site uses no analytics or third-party trackers.
 - The example league and its "Yahoo" ranks are made up.
-- Player stats come from [nflverse](https://github.com/nflverse/nflverse-data) (CC-BY 4.0) and the [Sleeper](https://docs.sleeper.com) public API. AidenFF isn't affiliated with Yahoo, Sleeper, ESPN or the NFL.
+- Player stats come from [nflverse](https://github.com/nflverse/nflverse-data) (CC-BY 4.0) and the [Sleeper](https://docs.sleeper.com) public API. AidenFF isn't affiliated with Yahoo, Sleeper or the NFL.

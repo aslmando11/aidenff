@@ -1,9 +1,8 @@
 // My Teams: every imported league, built automatically from the synced data.
 import { loadCore, loadWeekly } from '../lib/data.js';
 import { store } from '../lib/store.js';
-import { auth } from '../lib/auth.js';
 import { MSG } from '../lib/messages.js';
-import { esc, fmt, pct, posBadge, injuryBadge, playerLink, skeleton, emptyState, timeAgo, toast } from '../lib/ui.js';
+import { esc, fmt, pct, posBadge, injuryBadge, playerLink, skeleton, emptyState, timeAgo } from '../lib/ui.js';
 import { listLeagues, leagueName, sourceName, toolContext, myTeamId, teamName, slotStatus, staleDays, ownerMap, isStarting } from '../lib/league.js';
 import { enrichRoster, lineupCheck, waiverList, weekOf } from '../lib/analysis.js';
 import { allValues } from '../lib/proj.js';
@@ -11,7 +10,6 @@ import { gameInfo, matchupTone } from '../lib/matchup.js';
 import { simulateSeason, powerRankings, draftGrades, currentMatchup } from '../lib/sim.js';
 import { yahooRankMap, yahooRanksVisible } from '../lib/boards.js';
 import { matchLeague } from '../lib/yahoo.js';
-import { importSleeperLeague, sleeperLeaguesForUser, importEspnLeague } from '../lib/imports.js';
 
 const ui = { key: null };
 
@@ -28,9 +26,7 @@ function draw(root, db, weekly) {
     root.innerHTML = `<div class="page stack">
       <div class="page-head"><div><h1>My Teams</h1></div></div>
       ${emptyState(MSG.noLeagues, '<div class="row" style="justify-content:center"><a class="btn btn-primary" href="#import-yahoo">Import Yahoo league</a></div>')}
-      ${importCardHTML()}
     </div>`;
-    bindImports(root, db, weekly);
     return;
   }
   let lg = leagues.find((l) => l.key === ui.key) || leagues.find((l) => l.key === store.get().activeLeague) || leagues[0];
@@ -46,7 +42,7 @@ function draw(root, db, weekly) {
 
   root.innerHTML = `<div class="page stack">
     <div class="page-head"><div><h1>My Teams</h1><p>${esc(leagueName(lg))} · ${esc(src)} · ${esc(ctx.formatName)}</p></div>
-      <div class="row">${lg.source === 'yahoo' ? '<a class="btn btn-sm" href="#import-yahoo">Sync from Yahoo</a>' : '<button type="button" class="btn btn-sm" id="myteams-refresh-btn">Refresh</button>'}<button type="button" class="btn btn-sm btn-ghost" id="myteams-remove-btn">Remove league</button></div></div>
+      <div class="row">${lg.source === 'yahoo' ? '<a class="btn btn-sm" href="#import-yahoo">Sync from Yahoo</a>' : ''}<button type="button" class="btn btn-sm btn-ghost" id="myteams-remove-btn">Remove league</button></div></div>
     ${leagues.length > 1 ? `<nav class="subnav" aria-label="Leagues">${leagues.map((l) => `<a href="#myteams/${encodeURIComponent(l.key)}" aria-current="${l.key === lg.key}">${esc(leagueName(l))}</a>`).join('')}</nav>` : ''}
     ${days !== null && days > 7 && lg.source === 'yahoo' ? `<p class="msg warn">${esc(MSG.staleData)} <a href="#import-yahoo">Sync now</a></p>` : ''}
     ${unmatched.length ? `<p class="msg warn">${esc(MSG.unmatchedPlayers(unmatched.length))} <button type="button" class="link-btn" id="myteams-match-btn">${esc(MSG.unmatchedLink)}</button></p>` : ''}
@@ -64,7 +60,6 @@ function draw(root, db, weekly) {
       <section class="card span-2" id="myteams-draft" aria-labelledby="myteams-draft-h"><h2 id="myteams-draft-h">Draft recap</h2><div id="myteams-draft-body">${skeletonRows()}</div></section>
       <section class="card span-2" id="myteams-portfolio" aria-labelledby="myteams-portfolio-h">${portfolioHTML(db, ctx)}</section>
     </div>
-    ${importCardHTML()}
   </div>`;
 
   root.querySelectorAll('img.team-logo').forEach((img) => img.addEventListener('error', () => img.remove()));
@@ -103,21 +98,6 @@ function draw(root, db, weekly) {
     ui.key = null;
     draw(root, db, weekly);
   });
-  root.querySelector('#myteams-refresh-btn')?.addEventListener('click', async (e) => {
-    e.target.disabled = true;
-    try {
-      const fresh = lg.source === 'sleeper' ? await importSleeperLeague(lg.league.league_id, db) : await importEspnLeague(lg.league.league_id, lg.league.season, db);
-      if (lg.league.my_team_id && !fresh.league.my_team_id) fresh.league.my_team_id = lg.league.my_team_id;
-      fresh.matches = lg.matches || {};
-      store.saveLeague(fresh);
-      toast(MSG.resynced(leagueName(fresh)).replace('from Yahoo', `from ${sourceName(fresh.source)}`));
-      draw(root, db, weekly);
-    } catch (err) {
-      toast(err.friendly ? err.message : MSG.generalError, 'bad');
-      e.target.disabled = false;
-    }
-  });
-  bindImports(root, db, weekly);
 }
 
 function skeletonRows() { return '<div aria-busy="true"><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line"></div></div>'; }
@@ -301,60 +281,4 @@ function portfolioHTML(db, ctx) {
     <p class="muted small">${leagues.length > 1 ? `Players you own across your ${leagues.length} leagues.` : 'Import more leagues to see which players you own across all of them.'}</p>
     ${rows.length ? `<div class="table-wrap"><table id="myteams-portfolio-table"><caption class="visually-hidden">Players I own across leagues</caption><thead><tr><th scope="col">Player</th><th scope="col">Pos</th><th scope="col" class="num">Leagues</th><th scope="col">Where</th></tr></thead>
     <tbody>${rows.slice(0, 60).map((r) => `<tr><td>${playerLink(r.p)} ${injuryBadge(r.p.injury)}</td><td>${esc(r.p.pos)}</td><td class="num">${r.names.length}</td><td><small>${r.names.map(esc).join(', ')}</small></td></tr>`).join('')}</tbody></table></div>` : ''}`;
-}
-
-// Extra imports ------------------------------------------------------------------
-function importCardHTML() {
-  const season = new Date().getMonth() < 2 ? new Date().getFullYear() - 1 : new Date().getFullYear();
-  return `<section class="card stack" id="myteams-import" aria-labelledby="myteams-import-h">
-    <h2 id="myteams-import-h">Add a Sleeper or ESPN league</h2>
-    <p class="muted small">Yahoo leagues always come in through <a href="#import-yahoo">Import Yahoo</a> with Claude in Chrome.</p>
-    <div class="grid grid-2">
-      <form class="stack" id="sleeper-user-form"><div class="field"><label for="sleeper-username">Sleeper username</label><input id="sleeper-username" type="text" autocomplete="off" placeholder="your_sleeper_name"></div><div class="row"><button type="submit" class="btn" id="sleeper-find-btn">Find my leagues</button></div><div id="sleeper-league-list"></div></form>
-      <form class="stack" id="sleeper-id-form"><div class="field"><label for="sleeper-league-id">Sleeper league ID</label><input id="sleeper-league-id" type="text" inputmode="numeric" autocomplete="off" placeholder="1048123456789012345"></div><div class="row"><button type="submit" class="btn" id="sleeper-import-btn">Import Sleeper league</button></div></form>
-      <form class="stack" id="espn-form"><div class="inline-fields"><div class="field"><label for="espn-league-id">ESPN league ID (public leagues)</label><input id="espn-league-id" type="text" inputmode="numeric" autocomplete="off" placeholder="12345678"></div><div class="field"><label for="espn-season">Season</label><input id="espn-season" type="number" value="${season}" min="2018" max="2100"></div></div><div class="row"><button type="submit" class="btn" id="espn-import-btn">Import ESPN league</button></div></form>
-    </div>
-    <p class="result-line" id="extra-import-result" aria-live="polite"></p>
-  </section>`;
-}
-
-function bindImports(root, db, weekly) {
-  const out = root.querySelector('#extra-import-result');
-  const done = (lg, note = '') => {
-    const existing = store.getLeague(lg.key);
-    if (existing) { lg.matches = existing.matches || {}; if (!lg.league.my_team_id) lg.league.my_team_id = existing.league?.my_team_id || ''; }
-    const { unmatched } = matchLeague(lg, db);
-    store.saveLeague(lg);
-    ui.key = lg.key;
-    out.textContent = `${existing ? MSG.resynced(leagueName(lg)).replace('from Yahoo', `from ${sourceName(lg.source)}`) : `Imported ${leagueName(lg)}: ${(lg.teams || []).length} teams.`}${unmatched.length ? ` ${MSG.unmatchedPlayers(unmatched.length)}` : ''}${!auth.user ? ` ${MSG.savedBeforeLogin}` : ''}${note}`;
-    setTimeout(() => draw(root, db, weekly), 900);
-  };
-  const fail = (err) => { if (!err.friendly) console.error(err); out.textContent = err.friendly ? err.message : "Couldn't import that league. Check the ID and try again."; };
-  const season = () => Number(root.querySelector('#espn-season')?.value) || db.season;
-  root.querySelector('#sleeper-user-form')?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const name = root.querySelector('#sleeper-username').value.trim();
-    if (!name) return;
-    out.textContent = 'Looking up Sleeper leagues…';
-    try {
-      const { user, leagues } = await sleeperLeaguesForUser(name, db.season);
-      const list = root.querySelector('#sleeper-league-list');
-      out.textContent = leagues.length ? '' : `No ${db.season} Sleeper leagues for ${name}.`;
-      list.innerHTML = leagues.map((l) => `<div class="row"><span>${esc(l.name)}</span><span class="spacer"></span><button type="button" class="btn btn-sm" data-sleeper="${esc(l.league_id)}">Import</button></div>`).join('');
-      list.querySelectorAll('[data-sleeper]').forEach((b) => b.addEventListener('click', async () => {
-        out.textContent = 'Importing from Sleeper…';
-        try { done(await importSleeperLeague(b.dataset.sleeper, db, { userId: user.user_id })); } catch (err) { fail(err); }
-      }));
-    } catch (err) { fail(err.status === 404 ? Object.assign(new Error('No Sleeper user with that name.'), { friendly: true }) : err); }
-  });
-  root.querySelector('#sleeper-id-form')?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    out.textContent = 'Importing from Sleeper…';
-    try { done(await importSleeperLeague(root.querySelector('#sleeper-league-id').value, db), ' Pick your team on My Teams.'); } catch (err) { fail(err); }
-  });
-  root.querySelector('#espn-form')?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    out.textContent = 'Importing from ESPN…';
-    try { done(await importEspnLeague(root.querySelector('#espn-league-id').value, season(), db), ' Pick your team on My Teams.'); } catch (err) { fail(err); }
-  });
 }

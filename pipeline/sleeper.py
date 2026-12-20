@@ -42,8 +42,6 @@ def merge(players: dict, sl: dict) -> dict:
         by_sleeper[sid] = pid
         if not p.get("yahoo_id") and info.get("yahoo_id"):
             p["yahoo_id"] = str(info["yahoo_id"])
-        if not p.get("espn_id") and info.get("espn_id"):
-            p["espn_id"] = str(info["espn_id"])
         status = info.get("injury_status")
         if status:
             from build import norm_injury  # local import avoids a cycle at module load

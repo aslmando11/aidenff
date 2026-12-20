@@ -21,7 +21,7 @@ create table if not exists public.profiles (
 create table if not exists public.leagues (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null default auth.uid() references auth.users (id) on delete cascade,
-  source text not null default 'yahoo',          -- yahoo | sleeper | espn
+  source text not null default 'yahoo',          -- always 'yahoo'
   external_id text not null,                      -- the league ID on that site
   name text,
   season int,
