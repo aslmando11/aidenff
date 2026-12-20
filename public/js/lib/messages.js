@@ -28,6 +28,8 @@ export const MSG = {
   lastSynced: (ago, source = 'Yahoo') => `Last synced from ${source}: ${ago} ago`,
   staleData: 'Your Yahoo data is over 7 days old. Sync again to update rosters and scores.',
   lineupWarning: (player, status) => `${player} is ${status} and in your starting lineup.`,
+  lineupEmpty: (player, gain) => `Start ${player} in your empty slot: +${gain} projected points.`,
+  lineupEmptyWarning: (n) => `You have ${n} empty starting ${n === 1 ? 'slot' : 'slots'}.`,
   lineupGood: 'Your lineup looks good.',
   optimizerSwap: (bench, starter, points) => `Swap ${bench} in for ${starter}: +${points} projected points.`,
 

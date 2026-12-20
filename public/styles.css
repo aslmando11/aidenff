@@ -332,3 +332,9 @@ table.compact th, table.compact td { padding: .3rem .45rem; }
 .list > li.tone-good { border-left: 3px solid var(--good); padding-left: .6rem; }
 .tone-bad { color: var(--bad); }
 tr.mine-row td { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.section-box textarea { min-height: 5.5rem; }
+.section-box small { margin-top: -.2rem; }
+.team-details { border-top: 1px solid var(--border); padding: .5rem 0; }
+.team-details > summary small { font-weight: 400; margin-left: .4rem; }
+tr.bench-row td { color: var(--muted); }
+tr.bench-row td .player-name { color: var(--text); font-weight: 500; }

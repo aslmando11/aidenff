@@ -139,7 +139,32 @@ In the site itself, **Settings → Optional API keys** lets you paste a Claude A
 
 ## Syncing your Yahoo league
 
-Coming in Phase 4.
+Yahoo leagues (including private ones) come in through **Claude in Chrome**, Anthropic's browser extension. You don't install anything custom, create a Yahoo developer app or log in with OAuth. Claude reads your league from the Yahoo pages you're already logged in to and pastes it into AidenFF.
+
+**First sync (Full sync)**
+
+1. Install **Claude in Chrome** from the Chrome Web Store and sign in to it with your Claude account.
+2. In the same Chrome window, log in to **Yahoo Fantasy Football**.
+3. Open your league, so the address bar shows something like `football.fantasysports.yahoo.com/f1/123456/7` (league ID, then your team ID).
+4. Open Claude in Chrome (click its icon in the toolbar).
+5. Open [`CLAUDE_IN_CHROME_SYNC.md`](CLAUDE_IN_CHROME_SYNC.md), copy the whole **Full sync** message and paste it into Claude in Chrome.
+6. Wait. Claude reads the league, opens `https://aidenff.pages.dev/#import-yahoo`, pastes the data and clicks the buttons. When it's done it reads you the result line, for example: *"Imported: 12 teams, 181 players, 15 weeks, 260 ranked players. 0 players need matching."*
+7. Click **Open My Teams**.
+
+**Every week (Quick sync)**
+
+Paste the **Quick sync** message from the same file. It updates standings, rosters, this week's matchup and Yahoo's rest-of-season ranks. Syncing again never creates a duplicate: the league is updated in place. Home and My Teams show "Last synced from Yahoo" with a **Sync** link, and a reminder when the data is more than 7 days old.
+
+**Good to know**
+
+- Claude in Chrome only reads Yahoo. The sync messages tell it never to click add, drop, trade, lineup or settings buttons.
+- A big league can be pasted **one section at a time**. Each box on the Import page has its own **Save section** button, and anything missing is listed so you can paste just that part.
+- If a player can't be matched to AidenFF's player list (a brand-new rookie, for example), the result line says so. Click **Match them now** and pick the right player.
+- Not logged in? The league is saved on your device and moves to your account the next time you log in.
+- Want to look around first? Click **Try the example league** on the Import page to load a made-up 12-team PPR league.
+- The data format is documented in [`schema/yahoo-league.schema.json`](schema/yahoo-league.schema.json), with a full example in [`schema/example-league.json`](schema/example-league.json).
+
+**Sleeper and ESPN leagues** are added on **My Teams**. For Sleeper, enter your username or a league ID. For ESPN, enter a public league's ID and season. They refresh with the **Refresh** button on My Teams.
 
 ## User guide
 

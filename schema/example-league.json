@@ -1,0 +1,10392 @@
+{
+ "league": {
+  "league_id": "424242",
+  "name": "Sunday Funday League (example)",
+  "season": 2026,
+  "current_week": 15,
+  "scoring_format": "PPR",
+  "stat_values": {
+   "Offense": {
+    "Passing Yards": "25 yards per point",
+    "Passing Touchdowns": 4,
+    "Interceptions": -1,
+    "Rushing Yards": "10 yards per point",
+    "Rushing Touchdowns": 6,
+    "Receptions": 1,
+    "Receiving Yards": "10 yards per point",
+    "Receiving Touchdowns": 6,
+    "Return Touchdowns": 6,
+    "2-Point Conversions": 2,
+    "Fumbles Lost": -2,
+    "Offensive Fumble Return TD": 6
+   },
+   "Kickers": {
+    "Field Goals 0-19 Yards": 3,
+    "Field Goals 20-29 Yards": 3,
+    "Field Goals 30-39 Yards": 3,
+    "Field Goals 40-49 Yards": 4,
+    "Field Goals 50+ Yards": 5,
+    "Point After Attempt Made": 1
+   },
+   "Defense/Special Teams": {
+    "Sack": 1,
+    "Interception": 2,
+    "Fumble Recovery": 2,
+    "Touchdown": 6,
+    "Safety": 2,
+    "Block Kick": 2,
+    "Kickoff and Punt Return Touchdowns": 6,
+    "Points Allowed 0 points": 10,
+    "Points Allowed 1-6 points": 7,
+    "Points Allowed 7-13 points": 4,
+    "Points Allowed 14-20 points": 1,
+    "Points Allowed 21-27 points": 0,
+    "Points Allowed 28-34 points": -1,
+    "Points Allowed 35+ points": -4
+   }
+  },
+  "roster_slots": [
+   "QB",
+   "WR",
+   "WR",
+   "RB",
+   "RB",
+   "TE",
+   "W/R/T",
+   "K",
+   "DEF",
+   "BN",
+   "BN",
+   "BN",
+   "BN",
+   "BN",
+   "BN",
+   "IR"
+  ],
+  "num_teams": 12,
+  "faab_budget": 100,
+  "trade_deadline": "2026-11-21",
+  "playoff_weeks": [
+   16,
+   17
+  ],
+  "my_team_id": "1"
+ },
+ "teams": [
+  {
+   "team_id": "1",
+   "name": "Gridiron Gurus",
+   "manager": "Aiden",
+   "logo_url": "",
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "points_for": 1534.45,
+   "points_against": 1541.72,
+   "rank": 8,
+   "streak": "L-1",
+   "waiver_priority": 5,
+   "faab_left": 73
+  },
+  {
+   "team_id": "2",
+   "name": "Fourth and Long",
+   "manager": "Maya",
+   "logo_url": "",
+   "wins": 9,
+   "losses": 5,
+   "ties": 0,
+   "points_for": 1458.88,
+   "points_against": 1411.95,
+   "rank": 2,
+   "streak": "W-3",
+   "waiver_priority": 11,
+   "faab_left": 63
+  },
+  {
+   "team_id": "3",
+   "name": "Red Zone Rascals",
+   "manager": "Jordan",
+   "logo_url": "",
+   "wins": 8,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1611.42,
+   "points_against": 1534.73,
+   "rank": 3,
+   "streak": "L-1",
+   "waiver_priority": 10,
+   "faab_left": 48
+  },
+  {
+   "team_id": "4",
+   "name": "Hail Mary Heroes",
+   "manager": "Priya",
+   "logo_url": "",
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "points_for": 1583.27,
+   "points_against": 1595.3,
+   "rank": 7,
+   "streak": "W-2",
+   "waiver_priority": 6,
+   "faab_left": 61
+  },
+  {
+   "team_id": "5",
+   "name": "Blitz Brigade",
+   "manager": "Sam",
+   "logo_url": "",
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "points_for": 1605.17,
+   "points_against": 1455.74,
+   "rank": 5,
+   "streak": "L-1",
+   "waiver_priority": 8,
+   "faab_left": 19
+  },
+  {
+   "team_id": "6",
+   "name": "Pocket Passers",
+   "manager": "Leo",
+   "logo_url": "",
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "points_for": 1638.08,
+   "points_against": 1501.38,
+   "rank": 4,
+   "streak": "W-1",
+   "waiver_priority": 9,
+   "faab_left": 23
+  },
+  {
+   "team_id": "7",
+   "name": "Two-Minute Drill",
+   "manager": "Nora",
+   "logo_url": "",
+   "wins": 4,
+   "losses": 10,
+   "ties": 0,
+   "points_for": 1439.36,
+   "points_against": 1723.65,
+   "rank": 12,
+   "streak": "L-3",
+   "waiver_priority": 1,
+   "faab_left": 97
+  },
+  {
+   "team_id": "8",
+   "name": "Screen Pass Society",
+   "manager": "Eli",
+   "logo_url": "",
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1417.68,
+   "points_against": 1580.1,
+   "rank": 11,
+   "streak": "W-1",
+   "waiver_priority": 2,
+   "faab_left": 95
+  },
+  {
+   "team_id": "9",
+   "name": "Audible Alerts",
+   "manager": "Tess",
+   "logo_url": "",
+   "wins": 10,
+   "losses": 4,
+   "ties": 0,
+   "points_for": 1564.27,
+   "points_against": 1447.65,
+   "rank": 1,
+   "streak": "W-1",
+   "waiver_priority": 12,
+   "faab_left": 43
+  },
+  {
+   "team_id": "10",
+   "name": "Pick Six Posse",
+   "manager": "Omar",
+   "logo_url": "",
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1519.75,
+   "points_against": 1611.72,
+   "rank": 9,
+   "streak": "W-2",
+   "waiver_priority": 4,
+   "faab_left": 23
+  },
+  {
+   "team_id": "11",
+   "name": "Goal Line Stand",
+   "manager": "Ivy",
+   "logo_url": "",
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1466.92,
+   "points_against": 1439.29,
+   "rank": 10,
+   "streak": "L-3",
+   "waiver_priority": 3,
+   "faab_left": 98
+  },
+  {
+   "team_id": "12",
+   "name": "Fair Catch Club",
+   "manager": "Ben",
+   "logo_url": "",
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "points_for": 1585.43,
+   "points_against": 1581.45,
+   "rank": 6,
+   "streak": "L-4",
+   "waiver_priority": 7,
+   "faab_left": 15
+  }
+ ],
+ "rosters": [
+  {
+   "team_id": "1",
+   "players": [
+    {
+     "yahoo_id": "33740",
+     "name": "Cam Ward",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "TEN",
+     "slot": "QB",
+     "injury": "",
+     "bye": 9,
+     "points_week": 0,
+     "points_season": 219.94
+    },
+    {
+     "yahoo_id": "33965",
+     "name": "Garrett Wilson",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NYJ",
+     "slot": "WR",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 157.2
+    },
+    {
+     "yahoo_id": "41293",
+     "name": "Jalen Coker",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "CAR",
+     "slot": "WR",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 144.2
+    },
+    {
+     "yahoo_id": "40059",
+     "name": "Jahmyr Gibbs",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "DET",
+     "slot": "RB",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 352.9
+    },
+    {
+     "yahoo_id": "40962",
+     "name": "Blake Corum",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "LAR",
+     "slot": "RB",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 169.1
+    },
+    {
+     "yahoo_id": "34062",
+     "name": "Cade Otton",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "TB",
+     "slot": "TE",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 88.2
+    },
+    {
+     "yahoo_id": "35261",
+     "name": "Dominic Zvada",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "NYG",
+     "slot": "K",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 117.0
+    },
+    {
+     "yahoo_id": "100026",
+     "name": "Seattle",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "SEA",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 11,
+     "points_week": 7.0,
+     "points_season": 116.0
+    },
+    {
+     "yahoo_id": "40114",
+     "name": "Tre Tucker",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "LV",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 141.3
+    },
+    {
+     "yahoo_id": "40896",
+     "name": "Jayden Daniels",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "Was",
+     "slot": "BN",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 178.18
+    },
+    {
+     "yahoo_id": "",
+     "name": "Joe Milton",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "PHI",
+     "slot": "BN",
+     "injury": "",
+     "bye": 10,
+     "points_week": 22.8,
+     "points_season": 88.8
+    },
+    {
+     "yahoo_id": "33394",
+     "name": "Jaylen Waddle",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "DEN",
+     "slot": "BN",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 121.7
+    },
+    {
+     "yahoo_id": "35686",
+     "name": "Reggie Virgil",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "ARI",
+     "slot": "BN",
+     "injury": "",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 33.8
+    },
+    {
+     "yahoo_id": "41097",
+     "name": "Devaughn Vele",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NO",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 137.3
+    },
+    {
+     "yahoo_id": "31856",
+     "name": "Josh Jacobs",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "GB",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 72.6
+    },
+    {
+     "yahoo_id": "40999",
+     "name": "Jordan Example",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NYJ",
+     "slot": "BN",
+     "injury": "",
+     "bye": 9,
+     "points_week": 0,
+     "points_season": 3.2
+    }
+   ]
+  },
+  {
+   "team_id": "2",
+   "players": [
+    {
+     "yahoo_id": "9265",
+     "name": "Matthew Stafford",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "LAR",
+     "slot": "QB",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 194.5
+    },
+    {
+     "yahoo_id": "40041",
+     "name": "Jaxon Smith-Njigba",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "SEA",
+     "slot": "WR",
+     "injury": "",
+     "bye": 11,
+     "points_week": 17.5,
+     "points_season": 354.76
+    },
+    {
+     "yahoo_id": "30994",
+     "name": "DJ Moore",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "BUF",
+     "slot": "WR",
+     "injury": "",
+     "bye": 7,
+     "points_week": 29.3,
+     "points_season": 162.3
+    },
+    {
+     "yahoo_id": "38853",
+     "name": "Omarion Hampton",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "LAC",
+     "slot": "RB",
+     "injury": "",
+     "bye": 7,
+     "points_week": 8.6,
+     "points_season": 142.3
+    },
+    {
+     "yahoo_id": "30972",
+     "name": "Saquon Barkley",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "PHI",
+     "slot": "RB",
+     "injury": "",
+     "bye": 10,
+     "points_week": 7.6,
+     "points_season": 110.4
+    },
+    {
+     "yahoo_id": "40878",
+     "name": "Brock Bowers",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "LV",
+     "slot": "TE",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 158.3
+    },
+    {
+     "yahoo_id": "28227",
+     "name": "Cairo Santos",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "CHI",
+     "slot": "K",
+     "injury": "",
+     "bye": 10,
+     "points_week": 4.0,
+     "points_season": 127.0
+    },
+    {
+     "yahoo_id": "100009",
+     "name": "Green Bay",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "GB",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 86.0
+    },
+    {
+     "yahoo_id": "32425",
+     "name": "Pat Bryant",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "DEN",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 111.3
+    },
+    {
+     "yahoo_id": "",
+     "name": "Harold Fannin",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "CLE",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 156.9
+    },
+    {
+     "yahoo_id": "28390",
+     "name": "Marcus Mariota",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "Was",
+     "slot": "BN",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 53.7
+    },
+    {
+     "yahoo_id": "40908",
+     "name": "Ladd McConkey",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "LAC",
+     "slot": "BN",
+     "injury": "",
+     "bye": 7,
+     "points_week": 4.3,
+     "points_season": 117.6
+    },
+    {
+     "yahoo_id": "31868",
+     "name": "Deebo Samuel Sr.",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "SF",
+     "slot": "BN",
+     "injury": "Q",
+     "bye": 8,
+     "points_week": 9.5,
+     "points_season": 134.6
+    },
+    {
+     "yahoo_id": "41476",
+     "name": "Kedon Slovis",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "ARI",
+     "slot": "BN",
+     "injury": "",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 30.18
+    },
+    {
+     "yahoo_id": "36002",
+     "name": "Caleb Douglas",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "MIA",
+     "slot": "BN",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 107.0
+    }
+   ]
+  },
+  {
+   "team_id": "3",
+   "players": [
+    {
+     "yahoo_id": "26483",
+     "name": "Case Keenum",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "CHI",
+     "slot": "QB",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 26.2
+    },
+    {
+     "yahoo_id": "28534",
+     "name": "Stefon Diggs",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "Was",
+     "slot": "WR",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 147.5
+    },
+    {
+     "yahoo_id": "",
+     "name": "Harrison Wallace",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "ARI",
+     "slot": "WR",
+     "injury": "",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 38.9
+    },
+    {
+     "yahoo_id": "33514",
+     "name": "Chuba Hubbard",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "CAR",
+     "slot": "RB",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 303.5
+    },
+    {
+     "yahoo_id": "34019",
+     "name": "James Cook",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "BUF",
+     "slot": "RB",
+     "injury": "",
+     "bye": 7,
+     "points_week": 11.5,
+     "points_season": 259.3
+    },
+    {
+     "yahoo_id": "34010",
+     "name": "Trey McBride",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "ARI",
+     "slot": "TE",
+     "injury": "",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 218.4
+    },
+    {
+     "yahoo_id": "34143",
+     "name": "Spencer Shrader",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "IND",
+     "slot": "K",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 140.0
+    },
+    {
+     "yahoo_id": "100023",
+     "name": "Pittsburgh",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "PIT",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 9,
+     "points_week": 0,
+     "points_season": 110.0
+    },
+    {
+     "yahoo_id": "31960",
+     "name": "Tony Pollard",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "TEN",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 9,
+     "points_week": 0,
+     "points_season": 202.1
+    },
+    {
+     "yahoo_id": "34107",
+     "name": "Tyler Allgeier",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "ARI",
+     "slot": "BN",
+     "injury": "",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 132.8
+    },
+    {
+     "yahoo_id": "37792",
+     "name": "Fernando Mendoza",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "LV",
+     "slot": "BN",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 62.32
+    },
+    {
+     "yahoo_id": "40042",
+     "name": "Jordan Addison",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "MIN",
+     "slot": "BN",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 70.0
+    },
+    {
+     "yahoo_id": "40224",
+     "name": "Kayshon Boutte",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "HOU",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 74.9
+    },
+    {
+     "yahoo_id": "33996",
+     "name": "Elic Ayomanor",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "TEN",
+     "slot": "BN",
+     "injury": "",
+     "bye": 9,
+     "points_week": 0,
+     "points_season": 87.8
+    },
+    {
+     "yahoo_id": "30125",
+     "name": "Deshaun Watson",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "CLE",
+     "slot": "IR",
+     "injury": "IR",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 160.72
+    }
+   ]
+  },
+  {
+   "team_id": "4",
+   "players": [
+    {
+     "yahoo_id": "32696",
+     "name": "Jordan Love",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "GB",
+     "slot": "QB",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 267.48
+    },
+    {
+     "yahoo_id": "31720",
+     "name": "Tetairoa McMillan",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "CAR",
+     "slot": "WR",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 204.3
+    },
+    {
+     "yahoo_id": "40915",
+     "name": "Adonai Mitchell",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NYJ",
+     "slot": "WR",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 85.0
+    },
+    {
+     "yahoo_id": "",
+     "name": "Kenneth Walker",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "KC",
+     "slot": "RB",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 225.9
+    },
+    {
+     "yahoo_id": "32642",
+     "name": "Jacory Croskey-Merritt",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "Was",
+     "slot": "RB",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 102.6
+    },
+    {
+     "yahoo_id": "30259",
+     "name": "George Kittle",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "SF",
+     "slot": "TE",
+     "injury": "",
+     "bye": 8,
+     "points_week": 13.8,
+     "points_season": 199.2
+    },
+    {
+     "yahoo_id": "31199",
+     "name": "Jason Sanders",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "NYJ",
+     "slot": "K",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 145.0
+    },
+    {
+     "yahoo_id": "100016",
+     "name": "Minnesota",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "MIN",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 134.0
+    },
+    {
+     "yahoo_id": "30295",
+     "name": "Aaron Jones",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "MIN",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 147.2
+    },
+    {
+     "yahoo_id": "40029",
+     "name": "Bryce Young",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "CAR",
+     "slot": "BN",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 246.18
+    },
+    {
+     "yahoo_id": "38356",
+     "name": "Kyle Monangai",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "CHI",
+     "slot": "BN",
+     "injury": "",
+     "bye": 10,
+     "points_week": 12.9,
+     "points_season": 113.9
+    },
+    {
+     "yahoo_id": "33413",
+     "name": "Travis Etienne",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "NO",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 85.1
+    },
+    {
+     "yahoo_id": "31838",
+     "name": "Daniel Jones",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "ATL",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 103.76
+    },
+    {
+     "yahoo_id": "40097",
+     "name": "Tank Dell",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "HOU",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 59.7
+    },
+    {
+     "yahoo_id": "36469",
+     "name": "Max Hurleman",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "PIT",
+     "slot": "BN",
+     "injury": "",
+     "bye": 9,
+     "points_week": 0,
+     "points_season": 25.7
+    }
+   ]
+  },
+  {
+   "team_id": "5",
+   "players": [
+    {
+     "yahoo_id": "34218",
+     "name": "Brock Purdy",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "SF",
+     "slot": "QB",
+     "injury": "",
+     "bye": 8,
+     "points_week": 23.58,
+     "points_season": 302.54
+    },
+    {
+     "yahoo_id": "33989",
+     "name": "Christian Watson",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "GB",
+     "slot": "WR",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 237.2
+    },
+    {
+     "yahoo_id": "34104",
+     "name": "Khalil Shakir",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "BUF",
+     "slot": "WR",
+     "injury": "",
+     "bye": 7,
+     "points_week": 25.0,
+     "points_season": 171.6
+    },
+    {
+     "yahoo_id": "33423",
+     "name": "Javonte Williams",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "DAL",
+     "slot": "RB",
+     "injury": "",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 232.3
+    },
+    {
+     "yahoo_id": "34120",
+     "name": "Kyren Williams",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "LAR",
+     "slot": "RB",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 186.8
+    },
+    {
+     "yahoo_id": "32099",
+     "name": "Tyler Warren",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "IND",
+     "slot": "TE",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 108.4
+    },
+    {
+     "yahoo_id": "32858",
+     "name": "Tyler Bass",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "BUF",
+     "slot": "K",
+     "injury": "",
+     "bye": 7,
+     "points_week": 9.0,
+     "points_season": 147.0
+    },
+    {
+     "yahoo_id": "100012",
+     "name": "Kansas City",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "KC",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 90.0
+    },
+    {
+     "yahoo_id": "32231",
+     "name": "Jakobi Meyers",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "JAX",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 147.6
+    },
+    {
+     "yahoo_id": "25812",
+     "name": "Kirk Cousins",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "MIN",
+     "slot": "BN",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 244.54
+    },
+    {
+     "yahoo_id": "40232",
+     "name": "Xavier Hutchinson",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "HOU",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 116.5
+    },
+    {
+     "yahoo_id": "30423",
+     "name": "Austin Ekeler",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "Was",
+     "slot": "BN",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 57.6
+    },
+    {
+     "yahoo_id": "40064",
+     "name": "Sam LaPorta",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "DET",
+     "slot": "BN",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 130.4
+    },
+    {
+     "yahoo_id": "30231",
+     "name": "Mack Hollins",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NE",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 83.1
+    },
+    {
+     "yahoo_id": "40222",
+     "name": "DeMario Douglas",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NE",
+     "slot": "BN",
+     "injury": "Q",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 122.5
+    }
+   ]
+  },
+  {
+   "team_id": "6",
+   "players": [
+    {
+     "yahoo_id": "30977",
+     "name": "Josh Allen",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "BUF",
+     "slot": "QB",
+     "injury": "",
+     "bye": 7,
+     "points_week": 33.54,
+     "points_season": 342.08
+    },
+    {
+     "yahoo_id": "33963",
+     "name": "Drake London",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "ATL",
+     "slot": "WR",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 204.7
+    },
+    {
+     "yahoo_id": "40039",
+     "name": "Zay Flowers",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "BAL",
+     "slot": "WR",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 196.1
+    },
+    {
+     "yahoo_id": "32705",
+     "name": "D'Andre Swift",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "CHI",
+     "slot": "RB",
+     "injury": "",
+     "bye": 10,
+     "points_week": 16.5,
+     "points_season": 214.9
+    },
+    {
+     "yahoo_id": "29279",
+     "name": "Derrick Henry",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "BAL",
+     "slot": "RB",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 198.58
+    },
+    {
+     "yahoo_id": "33113",
+     "name": "Juwan Johnson",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "NO",
+     "slot": "TE",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 98.0
+    },
+    {
+     "yahoo_id": "38130",
+     "name": "Drew Stevens",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "Was",
+     "slot": "K",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 130.0
+    },
+    {
+     "yahoo_id": "100020",
+     "name": "New York",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "NYJ",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 69.0
+    },
+    {
+     "yahoo_id": "",
+     "name": "Luther Burden",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "CHI",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 10,
+     "points_week": 21.2,
+     "points_season": 190.9
+    },
+    {
+     "yahoo_id": "29325",
+     "name": "Jacoby Brissett",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "BAL",
+     "slot": "BN",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 182.66
+    },
+    {
+     "yahoo_id": "30634",
+     "name": "Emmett Johnson",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "KC",
+     "slot": "BN",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 146.2
+    },
+    {
+     "yahoo_id": "33508",
+     "name": "Rhamondre Stevenson",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "NE",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 180.3
+    },
+    {
+     "yahoo_id": "41043",
+     "name": "Spencer Rattler",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "NO",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 46.94
+    },
+    {
+     "yahoo_id": "37237",
+     "name": "Antonio Williams",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "Was",
+     "slot": "BN",
+     "injury": "Q",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 101.0
+    },
+    {
+     "yahoo_id": "41087",
+     "name": "Ryan Flournoy",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "DAL",
+     "slot": "BN",
+     "injury": "",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 112.3
+    }
+   ]
+  },
+  {
+   "team_id": "7",
+   "players": [
+    {
+     "yahoo_id": "29369",
+     "name": "Dak Prescott",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "DAL",
+     "slot": "QB",
+     "injury": "",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 280.12
+    },
+    {
+     "yahoo_id": "38052",
+     "name": "Carnell Tate",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "TEN",
+     "slot": "WR",
+     "injury": "",
+     "bye": 9,
+     "points_week": 0,
+     "points_season": 167.1
+    },
+    {
+     "yahoo_id": "",
+     "name": "Omar Cooper",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NYJ",
+     "slot": "WR",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 67.5
+    },
+    {
+     "yahoo_id": "35793",
+     "name": "Jonah Coleman",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "DEN",
+     "slot": "RB",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 140.2
+    },
+    {
+     "yahoo_id": "33991",
+     "name": "Breece Hall",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "NYJ",
+     "slot": "RB",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 98.9
+    },
+    {
+     "yahoo_id": "36703",
+     "name": "Mason Taylor",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "NYJ",
+     "slot": "TE",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 74.6
+    },
+    {
+     "yahoo_id": "41062",
+     "name": "Cam Little",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "JAX",
+     "slot": "K",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 139.0
+    },
+    {
+     "yahoo_id": "100025",
+     "name": "San Francisco",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "SF",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 8,
+     "points_week": 8.0,
+     "points_season": 108.0
+    },
+    {
+     "yahoo_id": "34007",
+     "name": "George Pickens",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "DAL",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 188.6
+    },
+    {
+     "yahoo_id": "29235",
+     "name": "Jared Goff",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "DET",
+     "slot": "BN",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 250.12
+    },
+    {
+     "yahoo_id": "37375",
+     "name": "Cam Skattebo",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "NYG",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 116.9
+    },
+    {
+     "yahoo_id": "40126",
+     "name": "Josh Downs",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "KC",
+     "slot": "BN",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 122.9
+    },
+    {
+     "yahoo_id": "32150",
+     "name": "Eli Raridon",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "NE",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 76.1
+    },
+    {
+     "yahoo_id": "40877",
+     "name": "Xavier Worthy",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "KC",
+     "slot": "BN",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 87.1
+    },
+    {
+     "yahoo_id": "32759",
+     "name": "Tyler Shough",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "NO",
+     "slot": "BN",
+     "injury": "O",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 192.12
+    }
+   ]
+  },
+  {
+   "team_id": "8",
+   "players": [
+    {
+     "yahoo_id": "32671",
+     "name": "Joe Burrow",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "CIN",
+     "slot": "QB",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 303.26
+    },
+    {
+     "yahoo_id": "34227",
+     "name": "Matthew Golden",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "GB",
+     "slot": "WR",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 231.8
+    },
+    {
+     "yahoo_id": "32703",
+     "name": "Tee Higgins",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "CIN",
+     "slot": "WR",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 191.3
+    },
+    {
+     "yahoo_id": "30226",
+     "name": "RJ Harvey",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "DEN",
+     "slot": "RB",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 100.1
+    },
+    {
+     "yahoo_id": "34063",
+     "name": "Dameon Pierce",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "CHI",
+     "slot": "RB",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 30.0
+    },
+    {
+     "yahoo_id": "33392",
+     "name": "Kyle Pitts",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "ATL",
+     "slot": "TE",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 97.1
+    },
+    {
+     "yahoo_id": "33537",
+     "name": "Evan McPherson",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "CIN",
+     "slot": "K",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 124.0
+    },
+    {
+     "yahoo_id": "100034",
+     "name": "Houston",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "HOU",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 84.0
+    },
+    {
+     "yahoo_id": "38405",
+     "name": "KC Concepcion",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "CLE",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 145.7
+    },
+    {
+     "yahoo_id": "40875",
+     "name": "Bo Nix",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "DEN",
+     "slot": "BN",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 191.34
+    },
+    {
+     "yahoo_id": "27535",
+     "name": "Mike Evans",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "SF",
+     "slot": "BN",
+     "injury": "Q",
+     "bye": 8,
+     "points_week": 15.6,
+     "points_season": 145.6
+    },
+    {
+     "yahoo_id": "31896",
+     "name": "DK Metcalf",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "PIT",
+     "slot": "BN",
+     "injury": "",
+     "bye": 9,
+     "points_week": 0,
+     "points_season": 129.1
+    },
+    {
+     "yahoo_id": "26699",
+     "name": "Keenan Allen",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "SF",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 3.3,
+     "points_season": 134.4
+    },
+    {
+     "yahoo_id": "",
+     "name": "Tyrone Tracy",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "NYG",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 34.1
+    },
+    {
+     "yahoo_id": "34126",
+     "name": "Teagan Quitoriano",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "ARI",
+     "slot": "BN",
+     "injury": "Q",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 17.3
+    }
+   ]
+  },
+  {
+   "team_id": "9",
+   "players": [
+    {
+     "yahoo_id": "31833",
+     "name": "Kyler Murray",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "MIN",
+     "slot": "QB",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 76.58
+    },
+    {
+     "yahoo_id": "33966",
+     "name": "Chris Olave",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NO",
+     "slot": "WR",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 216.0
+    },
+    {
+     "yahoo_id": "40234",
+     "name": "Parker Washington",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "JAX",
+     "slot": "WR",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 156.1
+    },
+    {
+     "yahoo_id": "30121",
+     "name": "Christian McCaffrey",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "SF",
+     "slot": "RB",
+     "injury": "",
+     "bye": 8,
+     "points_week": 28.2,
+     "points_season": 312.9
+    },
+    {
+     "yahoo_id": "32711",
+     "name": "Jonathan Taylor",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "IND",
+     "slot": "RB",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 229.0
+    },
+    {
+     "yahoo_id": "31840",
+     "name": "T.J. Hockenson",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "MIN",
+     "slot": "TE",
+     "injury": "Q",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 136.2
+    },
+    {
+     "yahoo_id": "38457",
+     "name": "Trey Smack",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "GB",
+     "slot": "K",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 112.0
+    },
+    {
+     "yahoo_id": "100007",
+     "name": "Denver",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "DEN",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 91.0
+    },
+    {
+     "yahoo_id": "40899",
+     "name": "Malik Nabers",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NYG",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 185.7
+    },
+    {
+     "yahoo_id": "26662",
+     "name": "Geno Smith",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "NYJ",
+     "slot": "BN",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 185.84
+    },
+    {
+     "yahoo_id": "40040",
+     "name": "Anthony Richardson",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "IND",
+     "slot": "BN",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 45.84
+    },
+    {
+     "yahoo_id": "32279",
+     "name": "Jordyn Tyson",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NO",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 50.2
+    },
+    {
+     "yahoo_id": "40048",
+     "name": "Dalton Kincaid",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "BUF",
+     "slot": "BN",
+     "injury": "",
+     "bye": 7,
+     "points_week": 1.6,
+     "points_season": 119.5
+    },
+    {
+     "yahoo_id": "35313",
+     "name": "Malachi Fields",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "NYG",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 95.9
+    },
+    {
+     "yahoo_id": "30180",
+     "name": "Alvin Kamara",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "NO",
+     "slot": "BN",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 102.6
+    }
+   ]
+  },
+  {
+   "team_id": "10",
+   "players": [
+    {
+     "yahoo_id": "32676",
+     "name": "Justin Herbert",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "LAC",
+     "slot": "QB",
+     "injury": "",
+     "bye": 7,
+     "points_week": 22.44,
+     "points_season": 193.32
+    },
+    {
+     "yahoo_id": "33393",
+     "name": "Ja'Marr Chase",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "CIN",
+     "slot": "WR",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 248.6
+    },
+    {
+     "yahoo_id": "32692",
+     "name": "Justin Jefferson",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "MIN",
+     "slot": "WR",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 196.9
+    },
+    {
+     "yahoo_id": "40075",
+     "name": "Zach Charbonnet",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "SEA",
+     "slot": "RB",
+     "injury": "Q",
+     "bye": 11,
+     "points_week": 7.7,
+     "points_season": 86.0
+    },
+    {
+     "yahoo_id": "30227",
+     "name": "Samaje Perine",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "CIN",
+     "slot": "RB",
+     "injury": "Q",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 87.7
+    },
+    {
+     "yahoo_id": "26686",
+     "name": "Travis Kelce",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "KC",
+     "slot": "TE",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 170.2
+    },
+    {
+     "yahoo_id": "31977",
+     "name": "Matt Gay",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "LV",
+     "slot": "K",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 131.0
+    },
+    {
+     "yahoo_id": "100005",
+     "name": "Cleveland",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "CLE",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 86.0
+    },
+    {
+     "yahoo_id": "33500",
+     "name": "Amon-Ra St. Brown",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "DET",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 257.0
+    },
+    {
+     "yahoo_id": "30973",
+     "name": "Sam Darnold",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "SEA",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 16.74,
+     "points_season": 170.74
+    },
+    {
+     "yahoo_id": "34724",
+     "name": "Athan Kaliakmanis",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "Was",
+     "slot": "BN",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 12.04
+    },
+    {
+     "yahoo_id": "33398",
+     "name": "DeVonta Smith",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "PHI",
+     "slot": "BN",
+     "injury": "",
+     "bye": 10,
+     "points_week": 19.9,
+     "points_season": 157.0
+    },
+    {
+     "yahoo_id": "33967",
+     "name": "Jameson Williams",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "DET",
+     "slot": "BN",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 182.9
+    },
+    {
+     "yahoo_id": "36349",
+     "name": "Emeka Egbuka",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "TB",
+     "slot": "BN",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 121.8
+    },
+    {
+     "yahoo_id": "40926",
+     "name": "Jonathon Brooks",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "CAR",
+     "slot": "BN",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 27.0
+    }
+   ]
+  },
+  {
+   "team_id": "11",
+   "players": [
+    {
+     "yahoo_id": "40030",
+     "name": "C.J. Stroud",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "HOU",
+     "slot": "QB",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 260.56
+    },
+    {
+     "yahoo_id": "32687",
+     "name": "CeeDee Lamb",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "DAL",
+     "slot": "WR",
+     "injury": "",
+     "bye": 14,
+     "points_week": 0,
+     "points_season": 293.5
+    },
+    {
+     "yahoo_id": "40084",
+     "name": "Rashee Rice",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "KC",
+     "slot": "WR",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 109.3
+    },
+    {
+     "yahoo_id": "40196",
+     "name": "Chase Brown",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "CIN",
+     "slot": "RB",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 173.6
+    },
+    {
+     "yahoo_id": "38405",
+     "name": "Ashton Jeanty",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "LV",
+     "slot": "RB",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 203.9
+    },
+    {
+     "yahoo_id": "41093",
+     "name": "Will Reichard",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "MIN",
+     "slot": "K",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 132.0
+    },
+    {
+     "yahoo_id": "100002",
+     "name": "Buffalo",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "BUF",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 7,
+     "points_week": 4.0,
+     "points_season": 80.0
+    },
+    {
+     "yahoo_id": "34447",
+     "name": "Jaylen Warren",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "PIT",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 9,
+     "points_week": 0,
+     "points_season": 181.5
+    },
+    {
+     "yahoo_id": "30123",
+     "name": "Patrick Mahomes",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "KC",
+     "slot": "BN",
+     "injury": "",
+     "bye": 5,
+     "points_week": 0,
+     "points_season": 244.64
+    },
+    {
+     "yahoo_id": "40707",
+     "name": "Emanuel Wilson",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "SEA",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 11.6,
+     "points_season": 104.8
+    },
+    {
+     "yahoo_id": "",
+     "name": "Ollie Gordon",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "MIA",
+     "slot": "BN",
+     "injury": "Q",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 127.7
+    },
+    {
+     "yahoo_id": "30182",
+     "name": "Cooper Kupp",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "SEA",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 16.6,
+     "points_season": 108.0
+    },
+    {
+     "yahoo_id": "32685",
+     "name": "Jerry Jeudy",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "CLE",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 78.9
+    },
+    {
+     "yahoo_id": "40993",
+     "name": "Bucky Irving",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "TB",
+     "slot": "BN",
+     "injury": "O",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 238.4
+    },
+    {
+     "yahoo_id": "34042",
+     "name": "Malik Willis",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "MIA",
+     "slot": "IR",
+     "injury": "IR",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 111.04
+    }
+   ]
+  },
+  {
+   "team_id": "12",
+   "players": [
+    {
+     "yahoo_id": "40900",
+     "name": "Caleb Williams",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "CHI",
+     "slot": "QB",
+     "injury": "",
+     "bye": 10,
+     "points_week": 32.54,
+     "points_season": 227.56
+    },
+    {
+     "yahoo_id": "40901",
+     "name": "Rome Odunze",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "CHI",
+     "slot": "WR",
+     "injury": "",
+     "bye": 10,
+     "points_week": 15.2,
+     "points_season": 179.4
+    },
+    {
+     "yahoo_id": "33477",
+     "name": "Nico Collins",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "HOU",
+     "slot": "WR",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 166.8
+    },
+    {
+     "yahoo_id": "40055",
+     "name": "Bijan Robinson",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "ATL",
+     "slot": "RB",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 253.6
+    },
+    {
+     "yahoo_id": "36364",
+     "name": "Bhayshul Tuten",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "JAX",
+     "slot": "RB",
+     "injury": "",
+     "bye": 7,
+     "points_week": 0,
+     "points_season": 169.7
+    },
+    {
+     "yahoo_id": "34095",
+     "name": "Isaiah Likely",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "NYG",
+     "slot": "TE",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 203.3
+    },
+    {
+     "yahoo_id": "29792",
+     "name": "Ka'imi Fairbairn",
+     "positions": [
+      "K"
+     ],
+     "nfl_team": "HOU",
+     "slot": "K",
+     "injury": "",
+     "bye": 8,
+     "points_week": 0,
+     "points_season": 143.0
+    },
+    {
+     "yahoo_id": "100008",
+     "name": "Detroit",
+     "positions": [
+      "DEF"
+     ],
+     "nfl_team": "DET",
+     "slot": "DEF",
+     "injury": "",
+     "bye": 6,
+     "points_week": 0,
+     "points_season": 77.0
+    },
+    {
+     "yahoo_id": "40981",
+     "name": "Braelon Allen",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "NYJ",
+     "slot": "W/R/T",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 136.7
+    },
+    {
+     "yahoo_id": "30971",
+     "name": "Baker Mayfield",
+     "positions": [
+      "QB"
+     ],
+     "nfl_team": "TB",
+     "slot": "BN",
+     "injury": "",
+     "bye": 10,
+     "points_week": 0,
+     "points_season": 139.48
+    },
+    {
+     "yahoo_id": "33443",
+     "name": "Pat Freiermuth",
+     "positions": [
+      "TE"
+     ],
+     "nfl_team": "PIT",
+     "slot": "BN",
+     "injury": "",
+     "bye": 9,
+     "points_week": 0,
+     "points_season": 122.6
+    },
+    {
+     "yahoo_id": "40051",
+     "name": "Quentin Johnston",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "LAC",
+     "slot": "BN",
+     "injury": "",
+     "bye": 7,
+     "points_week": 12.2,
+     "points_season": 93.3
+    },
+    {
+     "yahoo_id": "31945",
+     "name": "Justice Hill",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "BAL",
+     "slot": "BN",
+     "injury": "",
+     "bye": 13,
+     "points_week": 0,
+     "points_season": 114.9
+    },
+    {
+     "yahoo_id": "34305",
+     "name": "Dylan Sampson",
+     "positions": [
+      "RB"
+     ],
+     "nfl_team": "CLE",
+     "slot": "BN",
+     "injury": "",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 71.4
+    },
+    {
+     "yahoo_id": "27581",
+     "name": "Davante Adams",
+     "positions": [
+      "WR"
+     ],
+     "nfl_team": "LAR",
+     "slot": "IR",
+     "injury": "IR",
+     "bye": 11,
+     "points_week": 0,
+     "points_season": 102.0
+    }
+   ]
+  }
+ ],
+ "matchups": [
+  {
+   "week": 1,
+   "team_a": "1",
+   "team_b": "12",
+   "score_a": 130.52,
+   "score_b": 147.54
+  },
+  {
+   "week": 1,
+   "team_a": "2",
+   "team_b": "11",
+   "score_a": 88.16,
+   "score_b": 115.76
+  },
+  {
+   "week": 1,
+   "team_a": "3",
+   "team_b": "10",
+   "score_a": 108.83,
+   "score_b": 108.62
+  },
+  {
+   "week": 1,
+   "team_a": "4",
+   "team_b": "9",
+   "score_a": 117.51,
+   "score_b": 126.22
+  },
+  {
+   "week": 1,
+   "team_a": "5",
+   "team_b": "8",
+   "score_a": 136.33,
+   "score_b": 70.62
+  },
+  {
+   "week": 1,
+   "team_a": "6",
+   "team_b": "7",
+   "score_a": 171.93,
+   "score_b": 70.92
+  },
+  {
+   "week": 2,
+   "team_a": "1",
+   "team_b": "11",
+   "score_a": 125.19,
+   "score_b": 104.7
+  },
+  {
+   "week": 2,
+   "team_a": "12",
+   "team_b": "10",
+   "score_a": 71.64,
+   "score_b": 132.2
+  },
+  {
+   "week": 2,
+   "team_a": "2",
+   "team_b": "9",
+   "score_a": 104.85,
+   "score_b": 126.81
+  },
+  {
+   "week": 2,
+   "team_a": "3",
+   "team_b": "8",
+   "score_a": 113.64,
+   "score_b": 77.28
+  },
+  {
+   "week": 2,
+   "team_a": "4",
+   "team_b": "7",
+   "score_a": 116.98,
+   "score_b": 109.11
+  },
+  {
+   "week": 2,
+   "team_a": "5",
+   "team_b": "6",
+   "score_a": 99.23,
+   "score_b": 113.77
+  },
+  {
+   "week": 3,
+   "team_a": "1",
+   "team_b": "10",
+   "score_a": 119.16,
+   "score_b": 88.87
+  },
+  {
+   "week": 3,
+   "team_a": "11",
+   "team_b": "9",
+   "score_a": 103.35,
+   "score_b": 94.12
+  },
+  {
+   "week": 3,
+   "team_a": "12",
+   "team_b": "8",
+   "score_a": 95.21,
+   "score_b": 100.14
+  },
+  {
+   "week": 3,
+   "team_a": "2",
+   "team_b": "7",
+   "score_a": 122.64,
+   "score_b": 68.39
+  },
+  {
+   "week": 3,
+   "team_a": "3",
+   "team_b": "6",
+   "score_a": 124.71,
+   "score_b": 158.47
+  },
+  {
+   "week": 3,
+   "team_a": "4",
+   "team_b": "5",
+   "score_a": 114.83,
+   "score_b": 136.23
+  },
+  {
+   "week": 4,
+   "team_a": "1",
+   "team_b": "9",
+   "score_a": 85.66,
+   "score_b": 117.27
+  },
+  {
+   "week": 4,
+   "team_a": "10",
+   "team_b": "8",
+   "score_a": 71.99,
+   "score_b": 106.25
+  },
+  {
+   "week": 4,
+   "team_a": "11",
+   "team_b": "7",
+   "score_a": 153.4,
+   "score_b": 86.53
+  },
+  {
+   "week": 4,
+   "team_a": "12",
+   "team_b": "6",
+   "score_a": 126.14,
+   "score_b": 121.86
+  },
+  {
+   "week": 4,
+   "team_a": "2",
+   "team_b": "5",
+   "score_a": 81.96,
+   "score_b": 142.68
+  },
+  {
+   "week": 4,
+   "team_a": "3",
+   "team_b": "4",
+   "score_a": 114.52,
+   "score_b": 149.86
+  },
+  {
+   "week": 5,
+   "team_a": "1",
+   "team_b": "8",
+   "score_a": 129.43,
+   "score_b": 88.61
+  },
+  {
+   "week": 5,
+   "team_a": "9",
+   "team_b": "7",
+   "score_a": 121.43,
+   "score_b": 90.1
+  },
+  {
+   "week": 5,
+   "team_a": "10",
+   "team_b": "6",
+   "score_a": 104.64,
+   "score_b": 138.67
+  },
+  {
+   "week": 5,
+   "team_a": "11",
+   "team_b": "5",
+   "score_a": 97.6,
+   "score_b": 143.17
+  },
+  {
+   "week": 5,
+   "team_a": "12",
+   "team_b": "4",
+   "score_a": 127.35,
+   "score_b": 105.25
+  },
+  {
+   "week": 5,
+   "team_a": "2",
+   "team_b": "3",
+   "score_a": 116.08,
+   "score_b": 95.56
+  },
+  {
+   "week": 6,
+   "team_a": "1",
+   "team_b": "7",
+   "score_a": 88.33,
+   "score_b": 96.11
+  },
+  {
+   "week": 6,
+   "team_a": "8",
+   "team_b": "6",
+   "score_a": 99.1,
+   "score_b": 94.07
+  },
+  {
+   "week": 6,
+   "team_a": "9",
+   "team_b": "5",
+   "score_a": 135.06,
+   "score_b": 117.89
+  },
+  {
+   "week": 6,
+   "team_a": "10",
+   "team_b": "4",
+   "score_a": 75.21,
+   "score_b": 116.72
+  },
+  {
+   "week": 6,
+   "team_a": "11",
+   "team_b": "3",
+   "score_a": 86.17,
+   "score_b": 106.29
+  },
+  {
+   "week": 6,
+   "team_a": "12",
+   "team_b": "2",
+   "score_a": 112.92,
+   "score_b": 99.61
+  },
+  {
+   "week": 7,
+   "team_a": "1",
+   "team_b": "6",
+   "score_a": 80.74,
+   "score_b": 107.48
+  },
+  {
+   "week": 7,
+   "team_a": "7",
+   "team_b": "5",
+   "score_a": 112.25,
+   "score_b": 89.49
+  },
+  {
+   "week": 7,
+   "team_a": "8",
+   "team_b": "4",
+   "score_a": 142.07,
+   "score_b": 70.67
+  },
+  {
+   "week": 7,
+   "team_a": "9",
+   "team_b": "3",
+   "score_a": 106.84,
+   "score_b": 104.45
+  },
+  {
+   "week": 7,
+   "team_a": "10",
+   "team_b": "2",
+   "score_a": 89.63,
+   "score_b": 112.95
+  },
+  {
+   "week": 7,
+   "team_a": "11",
+   "team_b": "12",
+   "score_a": 114.81,
+   "score_b": 89.67
+  },
+  {
+   "week": 8,
+   "team_a": "1",
+   "team_b": "5",
+   "score_a": 108.05,
+   "score_b": 84.63
+  },
+  {
+   "week": 8,
+   "team_a": "6",
+   "team_b": "4",
+   "score_a": 105.97,
+   "score_b": 106.36
+  },
+  {
+   "week": 8,
+   "team_a": "7",
+   "team_b": "3",
+   "score_a": 80.66,
+   "score_b": 143.62
+  },
+  {
+   "week": 8,
+   "team_a": "8",
+   "team_b": "2",
+   "score_a": 125.56,
+   "score_b": 130.11
+  },
+  {
+   "week": 8,
+   "team_a": "9",
+   "team_b": "12",
+   "score_a": 64.91,
+   "score_b": 114.13
+  },
+  {
+   "week": 8,
+   "team_a": "10",
+   "team_b": "11",
+   "score_a": 103.07,
+   "score_b": 100.94
+  },
+  {
+   "week": 9,
+   "team_a": "1",
+   "team_b": "4",
+   "score_a": 83.64,
+   "score_b": 127.88
+  },
+  {
+   "week": 9,
+   "team_a": "5",
+   "team_b": "3",
+   "score_a": 129.7,
+   "score_b": 84.06
+  },
+  {
+   "week": 9,
+   "team_a": "6",
+   "team_b": "2",
+   "score_a": 79.28,
+   "score_b": 94.82
+  },
+  {
+   "week": 9,
+   "team_a": "7",
+   "team_b": "12",
+   "score_a": 115.65,
+   "score_b": 125.65
+  },
+  {
+   "week": 9,
+   "team_a": "8",
+   "team_b": "11",
+   "score_a": 134.3,
+   "score_b": 116.03
+  },
+  {
+   "week": 9,
+   "team_a": "9",
+   "team_b": "10",
+   "score_a": 100.19,
+   "score_b": 113.39
+  },
+  {
+   "week": 10,
+   "team_a": "1",
+   "team_b": "3",
+   "score_a": 119.73,
+   "score_b": 123.58
+  },
+  {
+   "week": 10,
+   "team_a": "4",
+   "team_b": "2",
+   "score_a": 94.88,
+   "score_b": 113.44
+  },
+  {
+   "week": 10,
+   "team_a": "5",
+   "team_b": "12",
+   "score_a": 79.46,
+   "score_b": 126.42
+  },
+  {
+   "week": 10,
+   "team_a": "6",
+   "team_b": "11",
+   "score_a": 101.3,
+   "score_b": 119.43
+  },
+  {
+   "week": 10,
+   "team_a": "7",
+   "team_b": "10",
+   "score_a": 137.29,
+   "score_b": 137.18
+  },
+  {
+   "week": 10,
+   "team_a": "8",
+   "team_b": "9",
+   "score_a": 107.38,
+   "score_b": 128.99
+  },
+  {
+   "week": 11,
+   "team_a": "1",
+   "team_b": "2",
+   "score_a": 99.39,
+   "score_b": 82.45
+  },
+  {
+   "week": 11,
+   "team_a": "3",
+   "team_b": "12",
+   "score_a": 106.34,
+   "score_b": 80.31
+  },
+  {
+   "week": 11,
+   "team_a": "4",
+   "team_b": "11",
+   "score_a": 88.4,
+   "score_b": 121.05
+  },
+  {
+   "week": 11,
+   "team_a": "5",
+   "team_b": "10",
+   "score_a": 106.63,
+   "score_b": 117.25
+  },
+  {
+   "week": 11,
+   "team_a": "6",
+   "team_b": "9",
+   "score_a": 88.59,
+   "score_b": 118.78
+  },
+  {
+   "week": 11,
+   "team_a": "7",
+   "team_b": "8",
+   "score_a": 165.33,
+   "score_b": 90.71
+  },
+  {
+   "week": 12,
+   "team_a": "1",
+   "team_b": "12",
+   "score_a": 153.79,
+   "score_b": 140.39
+  },
+  {
+   "week": 12,
+   "team_a": "2",
+   "team_b": "11",
+   "score_a": 82.95,
+   "score_b": 79.88
+  },
+  {
+   "week": 12,
+   "team_a": "3",
+   "team_b": "10",
+   "score_a": 160.62,
+   "score_b": 95.04
+  },
+  {
+   "week": 12,
+   "team_a": "4",
+   "team_b": "9",
+   "score_a": 124.17,
+   "score_b": 136.24
+  },
+  {
+   "week": 12,
+   "team_a": "5",
+   "team_b": "8",
+   "score_a": 120.91,
+   "score_b": 66.38
+  },
+  {
+   "week": 12,
+   "team_a": "6",
+   "team_b": "7",
+   "score_a": 128.89,
+   "score_b": 116.16
+  },
+  {
+   "week": 13,
+   "team_a": "1",
+   "team_b": "11",
+   "score_a": 94.74,
+   "score_b": 89.97
+  },
+  {
+   "week": 13,
+   "team_a": "12",
+   "team_b": "10",
+   "score_a": 115.75,
+   "score_b": 140.42
+  },
+  {
+   "week": 13,
+   "team_a": "2",
+   "team_b": "9",
+   "score_a": 112.35,
+   "score_b": 86.01
+  },
+  {
+   "week": 13,
+   "team_a": "3",
+   "team_b": "8",
+   "score_a": 95.08,
+   "score_b": 92.79
+  },
+  {
+   "week": 13,
+   "team_a": "4",
+   "team_b": "7",
+   "score_a": 116.89,
+   "score_b": 95.66
+  },
+  {
+   "week": 13,
+   "team_a": "5",
+   "team_b": "6",
+   "score_a": 110.23,
+   "score_b": 94.62
+  },
+  {
+   "week": 14,
+   "team_a": "1",
+   "team_b": "10",
+   "score_a": 116.08,
+   "score_b": 142.24
+  },
+  {
+   "week": 14,
+   "team_a": "11",
+   "team_b": "9",
+   "score_a": 63.83,
+   "score_b": 101.4
+  },
+  {
+   "week": 14,
+   "team_a": "12",
+   "team_b": "8",
+   "score_a": 112.31,
+   "score_b": 116.49
+  },
+  {
+   "week": 14,
+   "team_a": "2",
+   "team_b": "7",
+   "score_a": 116.51,
+   "score_b": 95.2
+  },
+  {
+   "week": 14,
+   "team_a": "3",
+   "team_b": "6",
+   "score_a": 130.12,
+   "score_b": 133.18
+  },
+  {
+   "week": 14,
+   "team_a": "4",
+   "team_b": "5",
+   "score_a": 132.87,
+   "score_b": 108.59
+  },
+  {
+   "week": 15,
+   "team_a": "1",
+   "team_b": "9",
+   "score_a": 7.0,
+   "score_b": 28.2,
+   "projected_a": 122.26,
+   "projected_b": 134.51
+  },
+  {
+   "week": 15,
+   "team_a": "10",
+   "team_b": "8",
+   "score_a": 30.14,
+   "score_b": 0,
+   "projected_a": 121.59,
+   "projected_b": 119.6
+  },
+  {
+   "week": 15,
+   "team_a": "11",
+   "team_b": "7",
+   "score_a": 4.0,
+   "score_b": 8.0,
+   "projected_a": 104.11,
+   "projected_b": 124.78
+  },
+  {
+   "week": 15,
+   "team_a": "12",
+   "team_b": "6",
+   "score_a": 47.74,
+   "score_b": 71.24,
+   "projected_a": 122.65,
+   "projected_b": 123.13
+  },
+  {
+   "week": 15,
+   "team_a": "2",
+   "team_b": "5",
+   "score_a": 67.0,
+   "score_b": 57.58,
+   "projected_a": 123.52,
+   "projected_b": 122.99
+  },
+  {
+   "week": 15,
+   "team_a": "3",
+   "team_b": "4",
+   "score_a": 11.5,
+   "score_b": 13.8,
+   "projected_a": 131.08,
+   "projected_b": 129.62
+  }
+ ],
+ "transactions": [
+  {
+   "date": "2026-12-19",
+   "type": "add",
+   "team_id": "4",
+   "player": "Daniel Jones",
+   "yahoo_id": "31838"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "drop",
+   "team_id": "4",
+   "player": "Puka Nacua",
+   "yahoo_id": "40168"
+  },
+  {
+   "date": "2026-11-23",
+   "type": "add",
+   "team_id": "1",
+   "player": "Joe Milton III",
+   "yahoo_id": "41060"
+  },
+  {
+   "date": "2026-11-23",
+   "type": "drop",
+   "team_id": "1",
+   "player": "Hunter Henry",
+   "yahoo_id": "29269"
+  },
+  {
+   "date": "2026-11-14",
+   "type": "add",
+   "team_id": "11",
+   "player": "Malik Willis",
+   "yahoo_id": "34042"
+  },
+  {
+   "date": "2026-11-14",
+   "type": "drop",
+   "team_id": "11",
+   "player": "Demarcus Robinson",
+   "yahoo_id": "29360"
+  },
+  {
+   "date": "2026-11-12",
+   "type": "trade",
+   "team_id": "4",
+   "player": "Kenneth Walker III",
+   "yahoo_id": "33996"
+  },
+  {
+   "date": "2026-11-12",
+   "type": "trade",
+   "team_id": "7",
+   "player": "Carnell Tate",
+   "yahoo_id": "38052"
+  },
+  {
+   "date": "2026-11-09",
+   "type": "add",
+   "team_id": "7",
+   "player": "Tyler Shough",
+   "yahoo_id": "32759"
+  },
+  {
+   "date": "2026-11-09",
+   "type": "drop",
+   "team_id": "7",
+   "player": "Treylon Burks",
+   "yahoo_id": "33973"
+  },
+  {
+   "date": "2026-11-04",
+   "type": "add",
+   "team_id": "10",
+   "player": "Athan Kaliakmanis",
+   "yahoo_id": "34724"
+  },
+  {
+   "date": "2026-11-04",
+   "type": "drop",
+   "team_id": "10",
+   "player": "Jake Ferguson",
+   "yahoo_id": "34085"
+  },
+  {
+   "date": "2026-10-18",
+   "type": "add",
+   "team_id": "9",
+   "player": "Anthony Richardson",
+   "yahoo_id": "40040"
+  },
+  {
+   "date": "2026-10-18",
+   "type": "drop",
+   "team_id": "9",
+   "player": "Tre Harris",
+   "yahoo_id": "33248"
+  },
+  {
+   "date": "2026-10-13",
+   "type": "add",
+   "team_id": "2",
+   "player": "Marcus Mariota",
+   "yahoo_id": "28390"
+  },
+  {
+   "date": "2026-10-13",
+   "type": "drop",
+   "team_id": "2",
+   "player": "Kaelon Black",
+   "yahoo_id": "30560"
+  },
+  {
+   "date": "2026-10-08",
+   "type": "add",
+   "team_id": "3",
+   "player": "Deshaun Watson",
+   "yahoo_id": "30125"
+  },
+  {
+   "date": "2026-10-08",
+   "type": "drop",
+   "team_id": "3",
+   "player": "Brenton Strange",
+   "yahoo_id": "40078"
+  },
+  {
+   "date": "2026-10-03",
+   "type": "add",
+   "team_id": "6",
+   "player": "Jacoby Brissett",
+   "yahoo_id": "29325"
+  },
+  {
+   "date": "2026-10-03",
+   "type": "drop",
+   "team_id": "6",
+   "player": "Mike Gesicki",
+   "yahoo_id": "31012"
+  }
+ ],
+ "draft": [
+  {
+   "round": 1,
+   "pick": 1,
+   "team_id": "1",
+   "player": "Jahmyr Gibbs",
+   "yahoo_id": "40059"
+  },
+  {
+   "round": 1,
+   "pick": 2,
+   "team_id": "2",
+   "player": "Jaxon Smith-Njigba",
+   "yahoo_id": "40041"
+  },
+  {
+   "round": 1,
+   "pick": 3,
+   "team_id": "3",
+   "player": "Chuba Hubbard",
+   "yahoo_id": "33514"
+  },
+  {
+   "round": 1,
+   "pick": 4,
+   "team_id": "4",
+   "player": "Jordan Love",
+   "yahoo_id": "32696"
+  },
+  {
+   "round": 1,
+   "pick": 5,
+   "team_id": "5",
+   "player": "Brock Purdy",
+   "yahoo_id": "34218"
+  },
+  {
+   "round": 1,
+   "pick": 6,
+   "team_id": "6",
+   "player": "Josh Allen",
+   "yahoo_id": "30977"
+  },
+  {
+   "round": 1,
+   "pick": 7,
+   "team_id": "7",
+   "player": "Dak Prescott",
+   "yahoo_id": "29369"
+  },
+  {
+   "round": 1,
+   "pick": 8,
+   "team_id": "8",
+   "player": "Joe Burrow",
+   "yahoo_id": "32671"
+  },
+  {
+   "round": 1,
+   "pick": 9,
+   "team_id": "9",
+   "player": "Christian McCaffrey",
+   "yahoo_id": "30121"
+  },
+  {
+   "round": 1,
+   "pick": 10,
+   "team_id": "10",
+   "player": "Ja'Marr Chase",
+   "yahoo_id": "33393"
+  },
+  {
+   "round": 1,
+   "pick": 11,
+   "team_id": "11",
+   "player": "CeeDee Lamb",
+   "yahoo_id": "32687"
+  },
+  {
+   "round": 1,
+   "pick": 12,
+   "team_id": "12",
+   "player": "Caleb Williams",
+   "yahoo_id": "40900"
+  },
+  {
+   "round": 2,
+   "pick": 13,
+   "team_id": "12",
+   "player": "Bijan Robinson",
+   "yahoo_id": "40055"
+  },
+  {
+   "round": 2,
+   "pick": 14,
+   "team_id": "11",
+   "player": "Patrick Mahomes",
+   "yahoo_id": "30123"
+  },
+  {
+   "round": 2,
+   "pick": 15,
+   "team_id": "10",
+   "player": "Justin Jefferson",
+   "yahoo_id": "32692"
+  },
+  {
+   "round": 2,
+   "pick": 16,
+   "team_id": "9",
+   "player": "Jonathan Taylor",
+   "yahoo_id": "32711"
+  },
+  {
+   "round": 2,
+   "pick": 17,
+   "team_id": "8",
+   "player": "Tee Higgins",
+   "yahoo_id": "32703"
+  },
+  {
+   "round": 2,
+   "pick": 18,
+   "team_id": "7",
+   "player": "Kenneth Walker III",
+   "yahoo_id": "33996"
+  },
+  {
+   "round": 2,
+   "pick": 19,
+   "team_id": "6",
+   "player": "D'Andre Swift",
+   "yahoo_id": "32705"
+  },
+  {
+   "round": 2,
+   "pick": 20,
+   "team_id": "5",
+   "player": "Kirk Cousins",
+   "yahoo_id": "25812"
+  },
+  {
+   "round": 2,
+   "pick": 21,
+   "team_id": "4",
+   "player": "Carnell Tate",
+   "yahoo_id": ""
+  },
+  {
+   "round": 2,
+   "pick": 22,
+   "team_id": "3",
+   "player": "James Cook",
+   "yahoo_id": "34019"
+  },
+  {
+   "round": 2,
+   "pick": 23,
+   "team_id": "2",
+   "player": "Brock Bowers",
+   "yahoo_id": "40878"
+  },
+  {
+   "round": 2,
+   "pick": 24,
+   "team_id": "1",
+   "player": "Jayden Daniels",
+   "yahoo_id": "40896"
+  },
+  {
+   "round": 3,
+   "pick": 25,
+   "team_id": "1",
+   "player": "Cam Ward",
+   "yahoo_id": ""
+  },
+  {
+   "round": 3,
+   "pick": 26,
+   "team_id": "2",
+   "player": "Matthew Stafford",
+   "yahoo_id": "9265"
+  },
+  {
+   "round": 3,
+   "pick": 27,
+   "team_id": "3",
+   "player": "Tony Pollard",
+   "yahoo_id": "31960"
+  },
+  {
+   "round": 3,
+   "pick": 28,
+   "team_id": "4",
+   "player": "Bryce Young",
+   "yahoo_id": "40029"
+  },
+  {
+   "round": 3,
+   "pick": 29,
+   "team_id": "5",
+   "player": "Christian Watson",
+   "yahoo_id": "33989"
+  },
+  {
+   "round": 3,
+   "pick": 30,
+   "team_id": "6",
+   "player": "Drake London",
+   "yahoo_id": "33963"
+  },
+  {
+   "round": 3,
+   "pick": 31,
+   "team_id": "7",
+   "player": "Jonah Coleman",
+   "yahoo_id": ""
+  },
+  {
+   "round": 3,
+   "pick": 32,
+   "team_id": "8",
+   "player": "Matthew Golden",
+   "yahoo_id": ""
+  },
+  {
+   "round": 3,
+   "pick": 33,
+   "team_id": "9",
+   "player": "Geno Smith",
+   "yahoo_id": "26662"
+  },
+  {
+   "round": 3,
+   "pick": 34,
+   "team_id": "10",
+   "player": "Amon-Ra St. Brown",
+   "yahoo_id": "33500"
+  },
+  {
+   "round": 3,
+   "pick": 35,
+   "team_id": "11",
+   "player": "C.J. Stroud",
+   "yahoo_id": "40030"
+  },
+  {
+   "round": 3,
+   "pick": 36,
+   "team_id": "12",
+   "player": "Nico Collins",
+   "yahoo_id": "33477"
+  },
+  {
+   "round": 4,
+   "pick": 37,
+   "team_id": "12",
+   "player": "Isaiah Likely",
+   "yahoo_id": "34095"
+  },
+  {
+   "round": 4,
+   "pick": 38,
+   "team_id": "11",
+   "player": "Ashton Jeanty",
+   "yahoo_id": ""
+  },
+  {
+   "round": 4,
+   "pick": 39,
+   "team_id": "10",
+   "player": "Justin Herbert",
+   "yahoo_id": "32676"
+  },
+  {
+   "round": 4,
+   "pick": 40,
+   "team_id": "9",
+   "player": "Chris Olave",
+   "yahoo_id": "33966"
+  },
+  {
+   "round": 4,
+   "pick": 41,
+   "team_id": "8",
+   "player": "Bo Nix",
+   "yahoo_id": "40875"
+  },
+  {
+   "round": 4,
+   "pick": 42,
+   "team_id": "7",
+   "player": "Omar Cooper Jr.",
+   "yahoo_id": ""
+  },
+  {
+   "round": 4,
+   "pick": 43,
+   "team_id": "6",
+   "player": "Spencer Rattler",
+   "yahoo_id": "41043"
+  },
+  {
+   "round": 4,
+   "pick": 44,
+   "team_id": "5",
+   "player": "Kyren Williams",
+   "yahoo_id": "34120"
+  },
+  {
+   "round": 4,
+   "pick": 45,
+   "team_id": "4",
+   "player": "Puka Nacua",
+   "yahoo_id": "40168"
+  },
+  {
+   "round": 4,
+   "pick": 46,
+   "team_id": "3",
+   "player": "Trey McBride",
+   "yahoo_id": "34010"
+  },
+  {
+   "round": 4,
+   "pick": 47,
+   "team_id": "2",
+   "player": "DJ Moore",
+   "yahoo_id": "30994"
+  },
+  {
+   "round": 4,
+   "pick": 48,
+   "team_id": "1",
+   "player": "Josh Jacobs",
+   "yahoo_id": "31856"
+  },
+  {
+   "round": 5,
+   "pick": 49,
+   "team_id": "1",
+   "player": "Blake Corum",
+   "yahoo_id": "40962"
+  },
+  {
+   "round": 5,
+   "pick": 50,
+   "team_id": "2",
+   "player": "Kedon Slovis",
+   "yahoo_id": "41476"
+  },
+  {
+   "round": 5,
+   "pick": 51,
+   "team_id": "3",
+   "player": "Case Keenum",
+   "yahoo_id": "26483"
+  },
+  {
+   "round": 5,
+   "pick": 52,
+   "team_id": "4",
+   "player": "George Kittle",
+   "yahoo_id": "30259"
+  },
+  {
+   "round": 5,
+   "pick": 53,
+   "team_id": "5",
+   "player": "Javonte Williams",
+   "yahoo_id": "33423"
+  },
+  {
+   "round": 5,
+   "pick": 54,
+   "team_id": "6",
+   "player": "Derrick Henry",
+   "yahoo_id": "29279"
+  },
+  {
+   "round": 5,
+   "pick": 55,
+   "team_id": "7",
+   "player": "Jared Goff",
+   "yahoo_id": "29235"
+  },
+  {
+   "round": 5,
+   "pick": 56,
+   "team_id": "8",
+   "player": "Mike Evans",
+   "yahoo_id": "27535"
+  },
+  {
+   "round": 5,
+   "pick": 57,
+   "team_id": "9",
+   "player": "Parker Washington",
+   "yahoo_id": "40234"
+  },
+  {
+   "round": 5,
+   "pick": 58,
+   "team_id": "10",
+   "player": "DeVonta Smith",
+   "yahoo_id": "33398"
+  },
+  {
+   "round": 5,
+   "pick": 59,
+   "team_id": "11",
+   "player": "Jaylen Warren",
+   "yahoo_id": "34447"
+  },
+  {
+   "round": 5,
+   "pick": 60,
+   "team_id": "12",
+   "player": "Bhayshul Tuten",
+   "yahoo_id": ""
+  },
+  {
+   "round": 6,
+   "pick": 61,
+   "team_id": "12",
+   "player": "Baker Mayfield",
+   "yahoo_id": "30971"
+  },
+  {
+   "round": 6,
+   "pick": 62,
+   "team_id": "11",
+   "player": "Chase Brown",
+   "yahoo_id": "40196"
+  },
+  {
+   "round": 6,
+   "pick": 63,
+   "team_id": "10",
+   "player": "Sam Darnold",
+   "yahoo_id": "30973"
+  },
+  {
+   "round": 6,
+   "pick": 64,
+   "team_id": "9",
+   "player": "Malik Nabers",
+   "yahoo_id": "40899"
+  },
+  {
+   "round": 6,
+   "pick": 65,
+   "team_id": "8",
+   "player": "KC Concepcion",
+   "yahoo_id": ""
+  },
+  {
+   "round": 6,
+   "pick": 66,
+   "team_id": "7",
+   "player": "George Pickens",
+   "yahoo_id": "34007"
+  },
+  {
+   "round": 6,
+   "pick": 67,
+   "team_id": "6",
+   "player": "Zay Flowers",
+   "yahoo_id": "40039"
+  },
+  {
+   "round": 6,
+   "pick": 68,
+   "team_id": "5",
+   "player": "Khalil Shakir",
+   "yahoo_id": "34104"
+  },
+  {
+   "round": 6,
+   "pick": 69,
+   "team_id": "4",
+   "player": "Tetairoa McMillan",
+   "yahoo_id": ""
+  },
+  {
+   "round": 6,
+   "pick": 70,
+   "team_id": "3",
+   "player": "Fernando Mendoza",
+   "yahoo_id": ""
+  },
+  {
+   "round": 6,
+   "pick": 71,
+   "team_id": "2",
+   "player": "Pat Bryant",
+   "yahoo_id": ""
+  },
+  {
+   "round": 6,
+   "pick": 72,
+   "team_id": "1",
+   "player": "Garrett Wilson",
+   "yahoo_id": "33965"
+  },
+  {
+   "round": 7,
+   "pick": 73,
+   "team_id": "1",
+   "player": "Jalen Coker",
+   "yahoo_id": "41293"
+  },
+  {
+   "round": 7,
+   "pick": 74,
+   "team_id": "2",
+   "player": "Deebo Samuel Sr.",
+   "yahoo_id": "31868"
+  },
+  {
+   "round": 7,
+   "pick": 75,
+   "team_id": "3",
+   "player": "Tyler Allgeier",
+   "yahoo_id": "34107"
+  },
+  {
+   "round": 7,
+   "pick": 76,
+   "team_id": "4",
+   "player": "Aaron Jones",
+   "yahoo_id": "30295"
+  },
+  {
+   "round": 7,
+   "pick": 77,
+   "team_id": "5",
+   "player": "Jakobi Meyers",
+   "yahoo_id": "32231"
+  },
+  {
+   "round": 7,
+   "pick": 78,
+   "team_id": "6",
+   "player": "Rhamondre Stevenson",
+   "yahoo_id": "33508"
+  },
+  {
+   "round": 7,
+   "pick": 79,
+   "team_id": "7",
+   "player": "Breece Hall",
+   "yahoo_id": "33991"
+  },
+  {
+   "round": 7,
+   "pick": 80,
+   "team_id": "8",
+   "player": "RJ Harvey",
+   "yahoo_id": ""
+  },
+  {
+   "round": 7,
+   "pick": 81,
+   "team_id": "9",
+   "player": "Kyler Murray",
+   "yahoo_id": "31833"
+  },
+  {
+   "round": 7,
+   "pick": 82,
+   "team_id": "10",
+   "player": "Zach Charbonnet",
+   "yahoo_id": "40075"
+  },
+  {
+   "round": 7,
+   "pick": 83,
+   "team_id": "11",
+   "player": "Ollie Gordon II",
+   "yahoo_id": ""
+  },
+  {
+   "round": 7,
+   "pick": 84,
+   "team_id": "12",
+   "player": "Pat Freiermuth",
+   "yahoo_id": "33443"
+  },
+  {
+   "round": 8,
+   "pick": 85,
+   "team_id": "12",
+   "player": "Rome Odunze",
+   "yahoo_id": "40901"
+  },
+  {
+   "round": 8,
+   "pick": 86,
+   "team_id": "11",
+   "player": "Rashee Rice",
+   "yahoo_id": "40084"
+  },
+  {
+   "round": 8,
+   "pick": 87,
+   "team_id": "10",
+   "player": "Jameson Williams",
+   "yahoo_id": "33967"
+  },
+  {
+   "round": 8,
+   "pick": 88,
+   "team_id": "9",
+   "player": "T.J. Hockenson",
+   "yahoo_id": "31840"
+  },
+  {
+   "round": 8,
+   "pick": 89,
+   "team_id": "8",
+   "player": "Keenan Allen",
+   "yahoo_id": "26699"
+  },
+  {
+   "round": 8,
+   "pick": 90,
+   "team_id": "7",
+   "player": "Josh Downs",
+   "yahoo_id": "40126"
+  },
+  {
+   "round": 8,
+   "pick": 91,
+   "team_id": "6",
+   "player": "Luther Burden III",
+   "yahoo_id": ""
+  },
+  {
+   "round": 8,
+   "pick": 92,
+   "team_id": "5",
+   "player": "Sam LaPorta",
+   "yahoo_id": "40064"
+  },
+  {
+   "round": 8,
+   "pick": 93,
+   "team_id": "4",
+   "player": "Jacory Croskey-Merritt",
+   "yahoo_id": ""
+  },
+  {
+   "round": 8,
+   "pick": 94,
+   "team_id": "3",
+   "player": "Stefon Diggs",
+   "yahoo_id": "28534"
+  },
+  {
+   "round": 8,
+   "pick": 95,
+   "team_id": "2",
+   "player": "Harold Fannin Jr.",
+   "yahoo_id": ""
+  },
+  {
+   "round": 8,
+   "pick": 96,
+   "team_id": "1",
+   "player": "Hunter Henry",
+   "yahoo_id": "29269"
+  },
+  {
+   "round": 9,
+   "pick": 97,
+   "team_id": "1",
+   "player": "Jaylen Waddle",
+   "yahoo_id": "33394"
+  },
+  {
+   "round": 9,
+   "pick": 98,
+   "team_id": "2",
+   "player": "Ladd McConkey",
+   "yahoo_id": "40908"
+  },
+  {
+   "round": 9,
+   "pick": 99,
+   "team_id": "3",
+   "player": "Harrison Wallace III",
+   "yahoo_id": ""
+  },
+  {
+   "round": 9,
+   "pick": 100,
+   "team_id": "4",
+   "player": "Kyle Monangai",
+   "yahoo_id": ""
+  },
+  {
+   "round": 9,
+   "pick": 101,
+   "team_id": "5",
+   "player": "Tyler Warren",
+   "yahoo_id": ""
+  },
+  {
+   "round": 9,
+   "pick": 102,
+   "team_id": "6",
+   "player": "Emmett Johnson",
+   "yahoo_id": ""
+  },
+  {
+   "round": 9,
+   "pick": 103,
+   "team_id": "7",
+   "player": "Cam Skattebo",
+   "yahoo_id": ""
+  },
+  {
+   "round": 9,
+   "pick": 104,
+   "team_id": "8",
+   "player": "DK Metcalf",
+   "yahoo_id": "31896"
+  },
+  {
+   "round": 9,
+   "pick": 105,
+   "team_id": "9",
+   "player": "Dalton Kincaid",
+   "yahoo_id": "40048"
+  },
+  {
+   "round": 9,
+   "pick": 106,
+   "team_id": "10",
+   "player": "Travis Kelce",
+   "yahoo_id": "26686"
+  },
+  {
+   "round": 9,
+   "pick": 107,
+   "team_id": "11",
+   "player": "Bucky Irving",
+   "yahoo_id": "40993"
+  },
+  {
+   "round": 9,
+   "pick": 108,
+   "team_id": "12",
+   "player": "Davante Adams",
+   "yahoo_id": "27581"
+  },
+  {
+   "round": 10,
+   "pick": 109,
+   "team_id": "12",
+   "player": "Justice Hill",
+   "yahoo_id": "31945"
+  },
+  {
+   "round": 10,
+   "pick": 110,
+   "team_id": "11",
+   "player": "Cooper Kupp",
+   "yahoo_id": "30182"
+  },
+  {
+   "round": 10,
+   "pick": 111,
+   "team_id": "10",
+   "player": "Emeka Egbuka",
+   "yahoo_id": ""
+  },
+  {
+   "round": 10,
+   "pick": 112,
+   "team_id": "9",
+   "player": "Alvin Kamara",
+   "yahoo_id": "30180"
+  },
+  {
+   "round": 10,
+   "pick": 113,
+   "team_id": "8",
+   "player": "Kyle Pitts",
+   "yahoo_id": "33392"
+  },
+  {
+   "round": 10,
+   "pick": 114,
+   "team_id": "7",
+   "player": "Mason Taylor",
+   "yahoo_id": ""
+  },
+  {
+   "round": 10,
+   "pick": 115,
+   "team_id": "6",
+   "player": "Antonio Williams",
+   "yahoo_id": ""
+  },
+  {
+   "round": 10,
+   "pick": 116,
+   "team_id": "5",
+   "player": "DeMario Douglas",
+   "yahoo_id": "40222"
+  },
+  {
+   "round": 10,
+   "pick": 117,
+   "team_id": "4",
+   "player": "Travis Etienne",
+   "yahoo_id": "33413"
+  },
+  {
+   "round": 10,
+   "pick": 118,
+   "team_id": "3",
+   "player": "Kayshon Boutte",
+   "yahoo_id": "40224"
+  },
+  {
+   "round": 10,
+   "pick": 119,
+   "team_id": "2",
+   "player": "Caleb Douglas",
+   "yahoo_id": ""
+  },
+  {
+   "round": 10,
+   "pick": 120,
+   "team_id": "1",
+   "player": "Cade Otton",
+   "yahoo_id": "34062"
+  },
+  {
+   "round": 11,
+   "pick": 121,
+   "team_id": "1",
+   "player": "Devaughn Vele",
+   "yahoo_id": "41097"
+  },
+  {
+   "round": 11,
+   "pick": 122,
+   "team_id": "2",
+   "player": "Saquon Barkley",
+   "yahoo_id": "30972"
+  },
+  {
+   "round": 11,
+   "pick": 123,
+   "team_id": "3",
+   "player": "Jordan Addison",
+   "yahoo_id": "40042"
+  },
+  {
+   "round": 11,
+   "pick": 124,
+   "team_id": "4",
+   "player": "Adonai Mitchell",
+   "yahoo_id": "40915"
+  },
+  {
+   "round": 11,
+   "pick": 125,
+   "team_id": "5",
+   "player": "Xavier Hutchinson",
+   "yahoo_id": "40232"
+  },
+  {
+   "round": 11,
+   "pick": 126,
+   "team_id": "6",
+   "player": "Juwan Johnson",
+   "yahoo_id": "33113"
+  },
+  {
+   "round": 11,
+   "pick": 127,
+   "team_id": "7",
+   "player": "Eli Raridon",
+   "yahoo_id": ""
+  },
+  {
+   "round": 11,
+   "pick": 128,
+   "team_id": "8",
+   "player": "Teagan Quitoriano",
+   "yahoo_id": "34126"
+  },
+  {
+   "round": 11,
+   "pick": 129,
+   "team_id": "9",
+   "player": "Tre Harris",
+   "yahoo_id": ""
+  },
+  {
+   "round": 11,
+   "pick": 130,
+   "team_id": "10",
+   "player": "Samaje Perine",
+   "yahoo_id": "30227"
+  },
+  {
+   "round": 11,
+   "pick": 131,
+   "team_id": "11",
+   "player": "Jerry Jeudy",
+   "yahoo_id": "32685"
+  },
+  {
+   "round": 11,
+   "pick": 132,
+   "team_id": "12",
+   "player": "Dylan Sampson",
+   "yahoo_id": ""
+  },
+  {
+   "round": 12,
+   "pick": 133,
+   "team_id": "12",
+   "player": "Braelon Allen",
+   "yahoo_id": "40981"
+  },
+  {
+   "round": 12,
+   "pick": 134,
+   "team_id": "11",
+   "player": "Emanuel Wilson",
+   "yahoo_id": "40707"
+  },
+  {
+   "round": 12,
+   "pick": 135,
+   "team_id": "10",
+   "player": "Jonathon Brooks",
+   "yahoo_id": "40926"
+  },
+  {
+   "round": 12,
+   "pick": 136,
+   "team_id": "9",
+   "player": "Jordyn Tyson",
+   "yahoo_id": ""
+  },
+  {
+   "round": 12,
+   "pick": 137,
+   "team_id": "8",
+   "player": "Dameon Pierce",
+   "yahoo_id": "34063"
+  },
+  {
+   "round": 12,
+   "pick": 138,
+   "team_id": "7",
+   "player": "Xavier Worthy",
+   "yahoo_id": "40877"
+  },
+  {
+   "round": 12,
+   "pick": 139,
+   "team_id": "6",
+   "player": "Mike Gesicki",
+   "yahoo_id": "31012"
+  },
+  {
+   "round": 12,
+   "pick": 140,
+   "team_id": "5",
+   "player": "Mack Hollins",
+   "yahoo_id": "30231"
+  },
+  {
+   "round": 12,
+   "pick": 141,
+   "team_id": "4",
+   "player": "Max Hurleman",
+   "yahoo_id": ""
+  },
+  {
+   "round": 12,
+   "pick": 142,
+   "team_id": "3",
+   "player": "Elic Ayomanor",
+   "yahoo_id": ""
+  },
+  {
+   "round": 12,
+   "pick": 143,
+   "team_id": "2",
+   "player": "Omarion Hampton",
+   "yahoo_id": ""
+  },
+  {
+   "round": 12,
+   "pick": 144,
+   "team_id": "1",
+   "player": "Tre Tucker",
+   "yahoo_id": "40114"
+  },
+  {
+   "round": 13,
+   "pick": 145,
+   "team_id": "1",
+   "player": "Reggie Virgil",
+   "yahoo_id": ""
+  },
+  {
+   "round": 13,
+   "pick": 146,
+   "team_id": "2",
+   "player": "Kaelon Black",
+   "yahoo_id": ""
+  },
+  {
+   "round": 13,
+   "pick": 147,
+   "team_id": "3",
+   "player": "Brenton Strange",
+   "yahoo_id": "40078"
+  },
+  {
+   "round": 13,
+   "pick": 148,
+   "team_id": "4",
+   "player": "Tank Dell",
+   "yahoo_id": "40097"
+  },
+  {
+   "round": 13,
+   "pick": 149,
+   "team_id": "5",
+   "player": "Austin Ekeler",
+   "yahoo_id": "30423"
+  },
+  {
+   "round": 13,
+   "pick": 150,
+   "team_id": "6",
+   "player": "Ryan Flournoy",
+   "yahoo_id": "41087"
+  },
+  {
+   "round": 13,
+   "pick": 151,
+   "team_id": "7",
+   "player": "Treylon Burks",
+   "yahoo_id": "33973"
+  },
+  {
+   "round": 13,
+   "pick": 152,
+   "team_id": "8",
+   "player": "Tyrone Tracy Jr.",
+   "yahoo_id": "41048"
+  },
+  {
+   "round": 13,
+   "pick": 153,
+   "team_id": "9",
+   "player": "Malachi Fields",
+   "yahoo_id": ""
+  },
+  {
+   "round": 13,
+   "pick": 154,
+   "team_id": "10",
+   "player": "Jake Ferguson",
+   "yahoo_id": "34085"
+  },
+  {
+   "round": 13,
+   "pick": 155,
+   "team_id": "11",
+   "player": "Demarcus Robinson",
+   "yahoo_id": "29360"
+  },
+  {
+   "round": 13,
+   "pick": 156,
+   "team_id": "12",
+   "player": "Quentin Johnston",
+   "yahoo_id": "40051"
+  },
+  {
+   "round": 14,
+   "pick": 157,
+   "team_id": "12",
+   "player": "Ka'imi Fairbairn",
+   "yahoo_id": "29792"
+  },
+  {
+   "round": 14,
+   "pick": 158,
+   "team_id": "11",
+   "player": "Will Reichard",
+   "yahoo_id": "41093"
+  },
+  {
+   "round": 14,
+   "pick": 159,
+   "team_id": "10",
+   "player": "Matt Gay",
+   "yahoo_id": "31977"
+  },
+  {
+   "round": 14,
+   "pick": 160,
+   "team_id": "9",
+   "player": "Trey Smack",
+   "yahoo_id": ""
+  },
+  {
+   "round": 14,
+   "pick": 161,
+   "team_id": "8",
+   "player": "Evan McPherson",
+   "yahoo_id": "33537"
+  },
+  {
+   "round": 14,
+   "pick": 162,
+   "team_id": "7",
+   "player": "San Francisco",
+   "yahoo_id": "100025"
+  },
+  {
+   "round": 14,
+   "pick": 163,
+   "team_id": "6",
+   "player": "Drew Stevens",
+   "yahoo_id": ""
+  },
+  {
+   "round": 14,
+   "pick": 164,
+   "team_id": "5",
+   "player": "Tyler Bass",
+   "yahoo_id": "32858"
+  },
+  {
+   "round": 14,
+   "pick": 165,
+   "team_id": "4",
+   "player": "Minnesota",
+   "yahoo_id": "100016"
+  },
+  {
+   "round": 14,
+   "pick": 166,
+   "team_id": "3",
+   "player": "Pittsburgh",
+   "yahoo_id": "100023"
+  },
+  {
+   "round": 14,
+   "pick": 167,
+   "team_id": "2",
+   "player": "Cairo Santos",
+   "yahoo_id": "28227"
+  },
+  {
+   "round": 14,
+   "pick": 168,
+   "team_id": "1",
+   "player": "Dominic Zvada",
+   "yahoo_id": ""
+  },
+  {
+   "round": 15,
+   "pick": 169,
+   "team_id": "1",
+   "player": "Seattle",
+   "yahoo_id": "100026"
+  },
+  {
+   "round": 15,
+   "pick": 170,
+   "team_id": "2",
+   "player": "Green Bay",
+   "yahoo_id": "100009"
+  },
+  {
+   "round": 15,
+   "pick": 171,
+   "team_id": "3",
+   "player": "Spencer Shrader",
+   "yahoo_id": ""
+  },
+  {
+   "round": 15,
+   "pick": 172,
+   "team_id": "4",
+   "player": "Jason Sanders",
+   "yahoo_id": "31199"
+  },
+  {
+   "round": 15,
+   "pick": 173,
+   "team_id": "5",
+   "player": "Kansas City",
+   "yahoo_id": "100012"
+  },
+  {
+   "round": 15,
+   "pick": 174,
+   "team_id": "6",
+   "player": "New York",
+   "yahoo_id": "100020"
+  },
+  {
+   "round": 15,
+   "pick": 175,
+   "team_id": "7",
+   "player": "Cam Little",
+   "yahoo_id": "41062"
+  },
+  {
+   "round": 15,
+   "pick": 176,
+   "team_id": "8",
+   "player": "Houston",
+   "yahoo_id": "100034"
+  },
+  {
+   "round": 15,
+   "pick": 177,
+   "team_id": "9",
+   "player": "Denver",
+   "yahoo_id": "100007"
+  },
+  {
+   "round": 15,
+   "pick": 178,
+   "team_id": "10",
+   "player": "Cleveland",
+   "yahoo_id": "100005"
+  },
+  {
+   "round": 15,
+   "pick": 179,
+   "team_id": "11",
+   "player": "Buffalo",
+   "yahoo_id": "100002"
+  },
+  {
+   "round": 15,
+   "pick": 180,
+   "team_id": "12",
+   "player": "Detroit",
+   "yahoo_id": "100008"
+  }
+ ],
+ "rankings": [
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 1,
+   "yahoo_id": "32696",
+   "name": "Jordan Love",
+   "nfl_team": "GB",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 2,
+   "yahoo_id": "40900",
+   "name": "Caleb Williams",
+   "nfl_team": "CHI",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 3,
+   "yahoo_id": "32671",
+   "name": "Joe Burrow",
+   "nfl_team": "CIN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 4,
+   "yahoo_id": "30977",
+   "name": "Josh Allen",
+   "nfl_team": "BUF",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 5,
+   "yahoo_id": "40030",
+   "name": "C.J. Stroud",
+   "nfl_team": "HOU",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 6,
+   "yahoo_id": "33740",
+   "name": "Cam Ward",
+   "nfl_team": "TEN",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 7,
+   "yahoo_id": "34218",
+   "name": "Brock Purdy",
+   "nfl_team": "SF",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 8,
+   "yahoo_id": "29369",
+   "name": "Dak Prescott",
+   "nfl_team": "DAL",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 9,
+   "yahoo_id": "30123",
+   "name": "Patrick Mahomes",
+   "nfl_team": "KC",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 10,
+   "yahoo_id": "40029",
+   "name": "Bryce Young",
+   "nfl_team": "CAR",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 11,
+   "yahoo_id": "31833",
+   "name": "Kyler Murray",
+   "nfl_team": "MIN",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 12,
+   "yahoo_id": "30973",
+   "name": "Sam Darnold",
+   "nfl_team": "SEA",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 13,
+   "yahoo_id": "30971",
+   "name": "Baker Mayfield",
+   "nfl_team": "TB",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 14,
+   "yahoo_id": "29235",
+   "name": "Jared Goff",
+   "nfl_team": "DET",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 15,
+   "yahoo_id": "25812",
+   "name": "Kirk Cousins",
+   "nfl_team": "MIN",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 16,
+   "yahoo_id": "32676",
+   "name": "Justin Herbert",
+   "nfl_team": "LAC",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 17,
+   "yahoo_id": "9265",
+   "name": "Matthew Stafford",
+   "nfl_team": "LAR",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 18,
+   "yahoo_id": "29325",
+   "name": "Jacoby Brissett",
+   "nfl_team": "BAL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 19,
+   "yahoo_id": "40875",
+   "name": "Bo Nix",
+   "nfl_team": "DEN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 20,
+   "yahoo_id": "41043",
+   "name": "Spencer Rattler",
+   "nfl_team": "NO",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 21,
+   "yahoo_id": "37792",
+   "name": "Fernando Mendoza",
+   "nfl_team": "LV",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 22,
+   "yahoo_id": "40896",
+   "name": "Jayden Daniels",
+   "nfl_team": "Was",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 23,
+   "yahoo_id": "40905",
+   "name": "J.J. McCarthy",
+   "nfl_team": "NYG",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 24,
+   "yahoo_id": "40040",
+   "name": "Anthony Richardson",
+   "nfl_team": "IND",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 25,
+   "yahoo_id": "41060",
+   "name": "Joe Milton III",
+   "nfl_team": "PHI",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 26,
+   "yahoo_id": "26483",
+   "name": "Case Keenum",
+   "nfl_team": "CHI",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 27,
+   "yahoo_id": "34724",
+   "name": "Athan Kaliakmanis",
+   "nfl_team": "Was",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 28,
+   "yahoo_id": "26662",
+   "name": "Geno Smith",
+   "nfl_team": "NYJ",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 29,
+   "yahoo_id": "40881",
+   "name": "Drake Maye",
+   "nfl_team": "NE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "QB",
+   "rank": 30,
+   "yahoo_id": "33389",
+   "name": "Trevor Lawrence",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 1,
+   "yahoo_id": "40059",
+   "name": "Jahmyr Gibbs",
+   "nfl_team": "DET",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 2,
+   "yahoo_id": "33514",
+   "name": "Chuba Hubbard",
+   "nfl_team": "CAR",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 3,
+   "yahoo_id": "33996",
+   "name": "Kenneth Walker III",
+   "nfl_team": "KC",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 4,
+   "yahoo_id": "40055",
+   "name": "Bijan Robinson",
+   "nfl_team": "ATL",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 5,
+   "yahoo_id": "30121",
+   "name": "Christian McCaffrey",
+   "nfl_team": "SF",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 6,
+   "yahoo_id": "35793",
+   "name": "Jonah Coleman",
+   "nfl_team": "DEN",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 7,
+   "yahoo_id": "34019",
+   "name": "James Cook",
+   "nfl_team": "BUF",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 8,
+   "yahoo_id": "32711",
+   "name": "Jonathan Taylor",
+   "nfl_team": "IND",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 9,
+   "yahoo_id": "38405",
+   "name": "Ashton Jeanty",
+   "nfl_team": "LV",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 10,
+   "yahoo_id": "31960",
+   "name": "Tony Pollard",
+   "nfl_team": "TEN",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 11,
+   "yahoo_id": "32705",
+   "name": "D'Andre Swift",
+   "nfl_team": "CHI",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 12,
+   "yahoo_id": "40196",
+   "name": "Chase Brown",
+   "nfl_team": "CIN",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 13,
+   "yahoo_id": "34447",
+   "name": "Jaylen Warren",
+   "nfl_team": "PIT",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 14,
+   "yahoo_id": "33508",
+   "name": "Rhamondre Stevenson",
+   "nfl_team": "NE",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 15,
+   "yahoo_id": "33423",
+   "name": "Javonte Williams",
+   "nfl_team": "DAL",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 16,
+   "yahoo_id": "33991",
+   "name": "Breece Hall",
+   "nfl_team": "NYJ",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 17,
+   "yahoo_id": "33413",
+   "name": "Travis Etienne",
+   "nfl_team": "NO",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 18,
+   "yahoo_id": "36364",
+   "name": "Bhayshul Tuten",
+   "nfl_team": "JAX",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 19,
+   "yahoo_id": "40962",
+   "name": "Blake Corum",
+   "nfl_team": "LAR",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 20,
+   "yahoo_id": "31856",
+   "name": "Josh Jacobs",
+   "nfl_team": "GB",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 21,
+   "yahoo_id": "38853",
+   "name": "Omarion Hampton",
+   "nfl_team": "LAC",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 22,
+   "yahoo_id": "30226",
+   "name": "RJ Harvey",
+   "nfl_team": "DEN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 23,
+   "yahoo_id": "40075",
+   "name": "Zach Charbonnet",
+   "nfl_team": "SEA",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 24,
+   "yahoo_id": "32280",
+   "name": "Ollie Gordon II",
+   "nfl_team": "MIA",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 25,
+   "yahoo_id": "29279",
+   "name": "Derrick Henry",
+   "nfl_team": "BAL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 26,
+   "yahoo_id": "30634",
+   "name": "Emmett Johnson",
+   "nfl_team": "KC",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 27,
+   "yahoo_id": "34120",
+   "name": "Kyren Williams",
+   "nfl_team": "LAR",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 28,
+   "yahoo_id": "38356",
+   "name": "Kyle Monangai",
+   "nfl_team": "CHI",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 29,
+   "yahoo_id": "30295",
+   "name": "Aaron Jones",
+   "nfl_team": "MIN",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 30,
+   "yahoo_id": "40993",
+   "name": "Bucky Irving",
+   "nfl_team": "TB",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 31,
+   "yahoo_id": "37375",
+   "name": "Cam Skattebo",
+   "nfl_team": "NYG",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 32,
+   "yahoo_id": "34107",
+   "name": "Tyler Allgeier",
+   "nfl_team": "ARI",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 33,
+   "yahoo_id": "32642",
+   "name": "Jacory Croskey-Merritt",
+   "nfl_team": "Was",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 34,
+   "yahoo_id": "31945",
+   "name": "Justice Hill",
+   "nfl_team": "BAL",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 35,
+   "yahoo_id": "40981",
+   "name": "Braelon Allen",
+   "nfl_team": "NYJ",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 36,
+   "yahoo_id": "34320",
+   "name": "Jordan Mason",
+   "nfl_team": "MIN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 37,
+   "yahoo_id": "37221",
+   "name": "Woody Marks",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 38,
+   "yahoo_id": "40707",
+   "name": "Emanuel Wilson",
+   "nfl_team": "SEA",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 39,
+   "yahoo_id": "41064",
+   "name": "Jawhar Jordan",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 40,
+   "yahoo_id": "34305",
+   "name": "Dylan Sampson",
+   "nfl_team": "CLE",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 41,
+   "yahoo_id": "30150",
+   "name": "Devin Neal",
+   "nfl_team": "Was",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 42,
+   "yahoo_id": "30972",
+   "name": "Saquon Barkley",
+   "nfl_team": "PHI",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 43,
+   "yahoo_id": "41048",
+   "name": "Tyrone Tracy Jr.",
+   "nfl_team": "NYG",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 44,
+   "yahoo_id": "40231",
+   "name": "Chris Rodriguez Jr.",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 45,
+   "yahoo_id": "34063",
+   "name": "Dameon Pierce",
+   "nfl_team": "CHI",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 46,
+   "yahoo_id": "32725",
+   "name": "J.K. Dobbins",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 47,
+   "yahoo_id": "37728",
+   "name": "Quinshon Judkins",
+   "nfl_team": "CLE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 48,
+   "yahoo_id": "31906",
+   "name": "Devin Singletary",
+   "nfl_team": "NYG",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 49,
+   "yahoo_id": "30180",
+   "name": "Alvin Kamara",
+   "nfl_team": "NO",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "RB",
+   "rank": 50,
+   "yahoo_id": "40926",
+   "name": "Jonathon Brooks",
+   "nfl_team": "CAR",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 1,
+   "yahoo_id": "40041",
+   "name": "Jaxon Smith-Njigba",
+   "nfl_team": "SEA",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 2,
+   "yahoo_id": "32687",
+   "name": "CeeDee Lamb",
+   "nfl_team": "DAL",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 3,
+   "yahoo_id": "32692",
+   "name": "Justin Jefferson",
+   "nfl_team": "MIN",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 4,
+   "yahoo_id": "33500",
+   "name": "Amon-Ra St. Brown",
+   "nfl_team": "DET",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 5,
+   "yahoo_id": "32703",
+   "name": "Tee Higgins",
+   "nfl_team": "CIN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 6,
+   "yahoo_id": "38052",
+   "name": "Carnell Tate",
+   "nfl_team": "TEN",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 7,
+   "yahoo_id": "33393",
+   "name": "Ja'Marr Chase",
+   "nfl_team": "CIN",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 8,
+   "yahoo_id": "33963",
+   "name": "Drake London",
+   "nfl_team": "ATL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 9,
+   "yahoo_id": "34227",
+   "name": "Matthew Golden",
+   "nfl_team": "GB",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 10,
+   "yahoo_id": "34007",
+   "name": "George Pickens",
+   "nfl_team": "DAL",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 11,
+   "yahoo_id": "33967",
+   "name": "Jameson Williams",
+   "nfl_team": "DET",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 12,
+   "yahoo_id": "33966",
+   "name": "Chris Olave",
+   "nfl_team": "NO",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 13,
+   "yahoo_id": "40901",
+   "name": "Rome Odunze",
+   "nfl_team": "CHI",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 14,
+   "yahoo_id": "30994",
+   "name": "DJ Moore",
+   "nfl_team": "BUF",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 15,
+   "yahoo_id": "31720",
+   "name": "Tetairoa McMillan",
+   "nfl_team": "CAR",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 16,
+   "yahoo_id": "33989",
+   "name": "Christian Watson",
+   "nfl_team": "GB",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 17,
+   "yahoo_id": "34104",
+   "name": "Khalil Shakir",
+   "nfl_team": "BUF",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 18,
+   "yahoo_id": "32425",
+   "name": "Pat Bryant",
+   "nfl_team": "DEN",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 19,
+   "yahoo_id": "40234",
+   "name": "Parker Washington",
+   "nfl_team": "JAX",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 20,
+   "yahoo_id": "30645",
+   "name": "Luther Burden III",
+   "nfl_team": "CHI",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 21,
+   "yahoo_id": "38405",
+   "name": "KC Concepcion",
+   "nfl_team": "CLE",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 22,
+   "yahoo_id": "40899",
+   "name": "Malik Nabers",
+   "nfl_team": "NYG",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 23,
+   "yahoo_id": "40039",
+   "name": "Zay Flowers",
+   "nfl_team": "BAL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 24,
+   "yahoo_id": "33477",
+   "name": "Nico Collins",
+   "nfl_team": "HOU",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 25,
+   "yahoo_id": "32231",
+   "name": "Jakobi Meyers",
+   "nfl_team": "JAX",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 26,
+   "yahoo_id": "33398",
+   "name": "DeVonta Smith",
+   "nfl_team": "PHI",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 27,
+   "yahoo_id": "33597",
+   "name": "Omar Cooper Jr.",
+   "nfl_team": "NYJ",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 28,
+   "yahoo_id": "36002",
+   "name": "Caleb Douglas",
+   "nfl_team": "MIA",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 29,
+   "yahoo_id": "33965",
+   "name": "Garrett Wilson",
+   "nfl_team": "NYJ",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 30,
+   "yahoo_id": "41293",
+   "name": "Jalen Coker",
+   "nfl_team": "CAR",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 31,
+   "yahoo_id": "40084",
+   "name": "Rashee Rice",
+   "nfl_team": "KC",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 32,
+   "yahoo_id": "40908",
+   "name": "Ladd McConkey",
+   "nfl_team": "LAC",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 33,
+   "yahoo_id": "41097",
+   "name": "Devaughn Vele",
+   "nfl_team": "NO",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 34,
+   "yahoo_id": "36349",
+   "name": "Emeka Egbuka",
+   "nfl_team": "TB",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 35,
+   "yahoo_id": "28534",
+   "name": "Stefon Diggs",
+   "nfl_team": "Was",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 36,
+   "yahoo_id": "31896",
+   "name": "DK Metcalf",
+   "nfl_team": "PIT",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 37,
+   "yahoo_id": "31868",
+   "name": "Deebo Samuel Sr.",
+   "nfl_team": "SF",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 38,
+   "yahoo_id": "27535",
+   "name": "Mike Evans",
+   "nfl_team": "SF",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 39,
+   "yahoo_id": "40114",
+   "name": "Tre Tucker",
+   "nfl_team": "LV",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 40,
+   "yahoo_id": "33394",
+   "name": "Jaylen Waddle",
+   "nfl_team": "DEN",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 41,
+   "yahoo_id": "41087",
+   "name": "Ryan Flournoy",
+   "nfl_team": "DAL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 42,
+   "yahoo_id": "37237",
+   "name": "Antonio Williams",
+   "nfl_team": "Was",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 43,
+   "yahoo_id": "33511",
+   "name": "Ted Hurst III",
+   "nfl_team": "TB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 44,
+   "yahoo_id": "26699",
+   "name": "Keenan Allen",
+   "nfl_team": "SF",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 45,
+   "yahoo_id": "30182",
+   "name": "Cooper Kupp",
+   "nfl_team": "SEA",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 46,
+   "yahoo_id": "40232",
+   "name": "Xavier Hutchinson",
+   "nfl_team": "HOU",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 47,
+   "yahoo_id": "40097",
+   "name": "Tank Dell",
+   "nfl_team": "HOU",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 48,
+   "yahoo_id": "36884",
+   "name": "Harrison Wallace III",
+   "nfl_team": "ARI",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 49,
+   "yahoo_id": "40042",
+   "name": "Jordan Addison",
+   "nfl_team": "MIN",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 50,
+   "yahoo_id": "34553",
+   "name": "Germie Bernard",
+   "nfl_team": "PIT",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 51,
+   "yahoo_id": "32279",
+   "name": "Jordyn Tyson",
+   "nfl_team": "NO",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 52,
+   "yahoo_id": "40224",
+   "name": "Kayshon Boutte",
+   "nfl_team": "HOU",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 53,
+   "yahoo_id": "40915",
+   "name": "Adonai Mitchell",
+   "nfl_team": "NYJ",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 54,
+   "yahoo_id": "35686",
+   "name": "Reggie Virgil",
+   "nfl_team": "ARI",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 55,
+   "yahoo_id": "37609",
+   "name": "Makai Lemon",
+   "nfl_team": "PHI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 56,
+   "yahoo_id": "34088",
+   "name": "Romeo Doubs",
+   "nfl_team": "NE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 57,
+   "yahoo_id": "40893",
+   "name": "Marvin Harrison Jr.",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 58,
+   "yahoo_id": "40051",
+   "name": "Quentin Johnston",
+   "nfl_team": "LAC",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 59,
+   "yahoo_id": "30231",
+   "name": "Mack Hollins",
+   "nfl_team": "NE",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "WR",
+   "rank": 60,
+   "yahoo_id": "33996",
+   "name": "Elic Ayomanor",
+   "nfl_team": "TEN",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 1,
+   "yahoo_id": "40878",
+   "name": "Brock Bowers",
+   "nfl_team": "LV",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 2,
+   "yahoo_id": "34010",
+   "name": "Trey McBride",
+   "nfl_team": "ARI",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 3,
+   "yahoo_id": "34095",
+   "name": "Isaiah Likely",
+   "nfl_team": "NYG",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 4,
+   "yahoo_id": "31840",
+   "name": "T.J. Hockenson",
+   "nfl_team": "MIN",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 5,
+   "yahoo_id": "31290",
+   "name": "Harold Fannin Jr.",
+   "nfl_team": "CLE",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 6,
+   "yahoo_id": "30259",
+   "name": "George Kittle",
+   "nfl_team": "SF",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 7,
+   "yahoo_id": "26686",
+   "name": "Travis Kelce",
+   "nfl_team": "KC",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 8,
+   "yahoo_id": "32099",
+   "name": "Tyler Warren",
+   "nfl_team": "IND",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 9,
+   "yahoo_id": "33443",
+   "name": "Pat Freiermuth",
+   "nfl_team": "PIT",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 10,
+   "yahoo_id": "33392",
+   "name": "Kyle Pitts",
+   "nfl_team": "ATL",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 11,
+   "yahoo_id": "40065",
+   "name": "Michael Mayer",
+   "nfl_team": "LV",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 12,
+   "yahoo_id": "40064",
+   "name": "Sam LaPorta",
+   "nfl_team": "DET",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 13,
+   "yahoo_id": "33113",
+   "name": "Juwan Johnson",
+   "nfl_team": "NO",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 14,
+   "yahoo_id": "40048",
+   "name": "Dalton Kincaid",
+   "nfl_team": "BUF",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 15,
+   "yahoo_id": "32788",
+   "name": "Albert Okwuegbunam",
+   "nfl_team": "LV",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 16,
+   "yahoo_id": "40078",
+   "name": "Brenton Strange",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 17,
+   "yahoo_id": "41001",
+   "name": "AJ Barner",
+   "nfl_team": "SEA",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 18,
+   "yahoo_id": "34062",
+   "name": "Cade Otton",
+   "nfl_team": "TB",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 19,
+   "yahoo_id": "31012",
+   "name": "Mike Gesicki",
+   "nfl_team": "CIN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 20,
+   "yahoo_id": "33471",
+   "name": "Tommy Tremble",
+   "nfl_team": "CAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 21,
+   "yahoo_id": "32150",
+   "name": "Eli Raridon",
+   "nfl_team": "NE",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 22,
+   "yahoo_id": "29269",
+   "name": "Hunter Henry",
+   "nfl_team": "NE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 23,
+   "yahoo_id": "29344",
+   "name": "Tyler Higbee",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 24,
+   "yahoo_id": "36703",
+   "name": "Mason Taylor",
+   "nfl_team": "NYJ",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 25,
+   "yahoo_id": "37326",
+   "name": "Gunnar Helm",
+   "nfl_team": "TEN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 26,
+   "yahoo_id": "32803",
+   "name": "Colby Parkinson",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 27,
+   "yahoo_id": "31107",
+   "name": "Dalton Schultz",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 28,
+   "yahoo_id": "34036",
+   "name": "Greg Dulcich",
+   "nfl_team": "MIA",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 29,
+   "yahoo_id": "30142",
+   "name": "David Njoku",
+   "nfl_team": "LAC",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "TE",
+   "rank": 30,
+   "yahoo_id": "28592",
+   "name": "Darren Waller",
+   "nfl_team": "CAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 1,
+   "yahoo_id": "31199",
+   "name": "Jason Sanders",
+   "nfl_team": "NYJ",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 2,
+   "yahoo_id": "38457",
+   "name": "Trey Smack",
+   "nfl_team": "GB",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 3,
+   "yahoo_id": "41062",
+   "name": "Cam Little",
+   "nfl_team": "JAX",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 4,
+   "yahoo_id": "38924",
+   "name": "Ben Sauls",
+   "nfl_team": "NYG",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 5,
+   "yahoo_id": "40496",
+   "name": "Andre Szmyt",
+   "nfl_team": "CLE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 6,
+   "yahoo_id": "29792",
+   "name": "Ka'imi Fairbairn",
+   "nfl_team": "HOU",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 7,
+   "yahoo_id": "32858",
+   "name": "Tyler Bass",
+   "nfl_team": "BUF",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 8,
+   "yahoo_id": "31977",
+   "name": "Matt Gay",
+   "nfl_team": "LV",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 9,
+   "yahoo_id": "32384",
+   "name": "Joey Slye",
+   "nfl_team": "TEN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 10,
+   "yahoo_id": "29754",
+   "name": "Wil Lutz",
+   "nfl_team": "DEN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 11,
+   "yahoo_id": "40819",
+   "name": "Brandon Aubrey",
+   "nfl_team": "DAL",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 12,
+   "yahoo_id": "34143",
+   "name": "Spencer Shrader",
+   "nfl_team": "IND",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 13,
+   "yahoo_id": "41093",
+   "name": "Will Reichard",
+   "nfl_team": "MIN",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 14,
+   "yahoo_id": "28188",
+   "name": "Chris Boswell",
+   "nfl_team": "PIT",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 15,
+   "yahoo_id": "28378",
+   "name": "Jason Myers",
+   "nfl_team": "SEA",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 16,
+   "yahoo_id": "32417",
+   "name": "Chase McLaughlin",
+   "nfl_team": "TB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 17,
+   "yahoo_id": "26534",
+   "name": "Justin Tucker",
+   "nfl_team": "KC",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 18,
+   "yahoo_id": "38130",
+   "name": "Drew Stevens",
+   "nfl_team": "Was",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 19,
+   "yahoo_id": "35261",
+   "name": "Dominic Zvada",
+   "nfl_team": "NYG",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "K",
+   "rank": 20,
+   "yahoo_id": "31482",
+   "name": "Eddy Pineiro",
+   "nfl_team": "SF",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 1,
+   "yahoo_id": "100026",
+   "name": "Seattle",
+   "nfl_team": "SEA",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 2,
+   "yahoo_id": "100016",
+   "name": "Minnesota",
+   "nfl_team": "MIN",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 3,
+   "yahoo_id": "100023",
+   "name": "Pittsburgh",
+   "nfl_team": "PIT",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 4,
+   "yahoo_id": "100025",
+   "name": "San Francisco",
+   "nfl_team": "SF",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 5,
+   "yahoo_id": "100005",
+   "name": "Cleveland",
+   "nfl_team": "CLE",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 6,
+   "yahoo_id": "100027",
+   "name": "Tampa Bay",
+   "nfl_team": "TB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 7,
+   "yahoo_id": "100034",
+   "name": "Houston",
+   "nfl_team": "HOU",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 8,
+   "yahoo_id": "100009",
+   "name": "Green Bay",
+   "nfl_team": "GB",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 9,
+   "yahoo_id": "100004",
+   "name": "Cincinnati",
+   "nfl_team": "CIN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 10,
+   "yahoo_id": "100012",
+   "name": "Kansas City",
+   "nfl_team": "KC",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 11,
+   "yahoo_id": "100020",
+   "name": "New York",
+   "nfl_team": "NYJ",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 12,
+   "yahoo_id": "100007",
+   "name": "Denver",
+   "nfl_team": "DEN",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 13,
+   "yahoo_id": "100014",
+   "name": "Los Angeles",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 14,
+   "yahoo_id": "100028",
+   "name": "Washington",
+   "nfl_team": "Was",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 15,
+   "yahoo_id": "100002",
+   "name": "Buffalo",
+   "nfl_team": "BUF",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 16,
+   "yahoo_id": "100003",
+   "name": "Chicago",
+   "nfl_team": "CHI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 17,
+   "yahoo_id": "100008",
+   "name": "Detroit",
+   "nfl_team": "DET",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 18,
+   "yahoo_id": "100029",
+   "name": "Carolina",
+   "nfl_team": "CAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 19,
+   "yahoo_id": "100024",
+   "name": "Los Angeles",
+   "nfl_team": "LAC",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "ros_projected",
+   "position": "DEF",
+   "rank": 20,
+   "yahoo_id": "100033",
+   "name": "Baltimore",
+   "nfl_team": "BAL",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 1,
+   "yahoo_id": "32696",
+   "name": "Jordan Love",
+   "nfl_team": "GB",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 2,
+   "yahoo_id": "30977",
+   "name": "Josh Allen",
+   "nfl_team": "BUF",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 3,
+   "yahoo_id": "40900",
+   "name": "Caleb Williams",
+   "nfl_team": "CHI",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 4,
+   "yahoo_id": "33740",
+   "name": "Cam Ward",
+   "nfl_team": "TEN",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 5,
+   "yahoo_id": "32671",
+   "name": "Joe Burrow",
+   "nfl_team": "CIN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 6,
+   "yahoo_id": "29369",
+   "name": "Dak Prescott",
+   "nfl_team": "DAL",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 7,
+   "yahoo_id": "34218",
+   "name": "Brock Purdy",
+   "nfl_team": "SF",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 8,
+   "yahoo_id": "31833",
+   "name": "Kyler Murray",
+   "nfl_team": "MIN",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 9,
+   "yahoo_id": "40875",
+   "name": "Bo Nix",
+   "nfl_team": "DEN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 10,
+   "yahoo_id": "25812",
+   "name": "Kirk Cousins",
+   "nfl_team": "MIN",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 11,
+   "yahoo_id": "30123",
+   "name": "Patrick Mahomes",
+   "nfl_team": "KC",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 12,
+   "yahoo_id": "30971",
+   "name": "Baker Mayfield",
+   "nfl_team": "TB",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 13,
+   "yahoo_id": "32676",
+   "name": "Justin Herbert",
+   "nfl_team": "LAC",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 14,
+   "yahoo_id": "40029",
+   "name": "Bryce Young",
+   "nfl_team": "CAR",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 15,
+   "yahoo_id": "40896",
+   "name": "Jayden Daniels",
+   "nfl_team": "Was",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 16,
+   "yahoo_id": "30973",
+   "name": "Sam Darnold",
+   "nfl_team": "SEA",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 17,
+   "yahoo_id": "40030",
+   "name": "C.J. Stroud",
+   "nfl_team": "HOU",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 18,
+   "yahoo_id": "9265",
+   "name": "Matthew Stafford",
+   "nfl_team": "LAR",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 19,
+   "yahoo_id": "40040",
+   "name": "Anthony Richardson",
+   "nfl_team": "IND",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 20,
+   "yahoo_id": "26662",
+   "name": "Geno Smith",
+   "nfl_team": "NYJ",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 21,
+   "yahoo_id": "26483",
+   "name": "Case Keenum",
+   "nfl_team": "CHI",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 22,
+   "yahoo_id": "29235",
+   "name": "Jared Goff",
+   "nfl_team": "DET",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 23,
+   "yahoo_id": "41043",
+   "name": "Spencer Rattler",
+   "nfl_team": "NO",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 24,
+   "yahoo_id": "34724",
+   "name": "Athan Kaliakmanis",
+   "nfl_team": "Was",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 25,
+   "yahoo_id": "40905",
+   "name": "J.J. McCarthy",
+   "nfl_team": "NYG",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 26,
+   "yahoo_id": "28390",
+   "name": "Marcus Mariota",
+   "nfl_team": "Was",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 27,
+   "yahoo_id": "32138",
+   "name": "Jake Browning",
+   "nfl_team": "LAC",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 28,
+   "yahoo_id": "38194",
+   "name": "Shedeur Sanders",
+   "nfl_team": "CLE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 29,
+   "yahoo_id": "41060",
+   "name": "Joe Milton III",
+   "nfl_team": "PHI",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "QB",
+   "rank": 30,
+   "yahoo_id": "41476",
+   "name": "Kedon Slovis",
+   "nfl_team": "ARI",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 1,
+   "yahoo_id": "40059",
+   "name": "Jahmyr Gibbs",
+   "nfl_team": "DET",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 2,
+   "yahoo_id": "30121",
+   "name": "Christian McCaffrey",
+   "nfl_team": "SF",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 3,
+   "yahoo_id": "32711",
+   "name": "Jonathan Taylor",
+   "nfl_team": "IND",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 4,
+   "yahoo_id": "33514",
+   "name": "Chuba Hubbard",
+   "nfl_team": "CAR",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 5,
+   "yahoo_id": "40055",
+   "name": "Bijan Robinson",
+   "nfl_team": "ATL",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 6,
+   "yahoo_id": "35793",
+   "name": "Jonah Coleman",
+   "nfl_team": "DEN",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 7,
+   "yahoo_id": "33996",
+   "name": "Kenneth Walker III",
+   "nfl_team": "KC",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 8,
+   "yahoo_id": "31960",
+   "name": "Tony Pollard",
+   "nfl_team": "TEN",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 9,
+   "yahoo_id": "32705",
+   "name": "D'Andre Swift",
+   "nfl_team": "CHI",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 10,
+   "yahoo_id": "40962",
+   "name": "Blake Corum",
+   "nfl_team": "LAR",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 11,
+   "yahoo_id": "40196",
+   "name": "Chase Brown",
+   "nfl_team": "CIN",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 12,
+   "yahoo_id": "31856",
+   "name": "Josh Jacobs",
+   "nfl_team": "GB",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 13,
+   "yahoo_id": "34019",
+   "name": "James Cook",
+   "nfl_team": "BUF",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 14,
+   "yahoo_id": "33423",
+   "name": "Javonte Williams",
+   "nfl_team": "DAL",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 15,
+   "yahoo_id": "34120",
+   "name": "Kyren Williams",
+   "nfl_team": "LAR",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 16,
+   "yahoo_id": "32642",
+   "name": "Jacory Croskey-Merritt",
+   "nfl_team": "Was",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 17,
+   "yahoo_id": "33508",
+   "name": "Rhamondre Stevenson",
+   "nfl_team": "NE",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 18,
+   "yahoo_id": "33991",
+   "name": "Breece Hall",
+   "nfl_team": "NYJ",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 19,
+   "yahoo_id": "29279",
+   "name": "Derrick Henry",
+   "nfl_team": "BAL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 20,
+   "yahoo_id": "36364",
+   "name": "Bhayshul Tuten",
+   "nfl_team": "JAX",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 21,
+   "yahoo_id": "38405",
+   "name": "Ashton Jeanty",
+   "nfl_team": "LV",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 22,
+   "yahoo_id": "30226",
+   "name": "RJ Harvey",
+   "nfl_team": "DEN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 23,
+   "yahoo_id": "40707",
+   "name": "Emanuel Wilson",
+   "nfl_team": "SEA",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 24,
+   "yahoo_id": "30634",
+   "name": "Emmett Johnson",
+   "nfl_team": "KC",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 25,
+   "yahoo_id": "30295",
+   "name": "Aaron Jones",
+   "nfl_team": "MIN",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 26,
+   "yahoo_id": "38853",
+   "name": "Omarion Hampton",
+   "nfl_team": "LAC",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 27,
+   "yahoo_id": "38356",
+   "name": "Kyle Monangai",
+   "nfl_team": "CHI",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 28,
+   "yahoo_id": "34107",
+   "name": "Tyler Allgeier",
+   "nfl_team": "ARI",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 29,
+   "yahoo_id": "34447",
+   "name": "Jaylen Warren",
+   "nfl_team": "PIT",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 30,
+   "yahoo_id": "40981",
+   "name": "Braelon Allen",
+   "nfl_team": "NYJ",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 31,
+   "yahoo_id": "40075",
+   "name": "Zach Charbonnet",
+   "nfl_team": "SEA",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 32,
+   "yahoo_id": "33413",
+   "name": "Travis Etienne",
+   "nfl_team": "NO",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 33,
+   "yahoo_id": "32280",
+   "name": "Ollie Gordon II",
+   "nfl_team": "MIA",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 34,
+   "yahoo_id": "37375",
+   "name": "Cam Skattebo",
+   "nfl_team": "NYG",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 35,
+   "yahoo_id": "34320",
+   "name": "Jordan Mason",
+   "nfl_team": "MIN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 36,
+   "yahoo_id": "30150",
+   "name": "Devin Neal",
+   "nfl_team": "Was",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 37,
+   "yahoo_id": "30423",
+   "name": "Austin Ekeler",
+   "nfl_team": "Was",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 38,
+   "yahoo_id": "37221",
+   "name": "Woody Marks",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 39,
+   "yahoo_id": "31945",
+   "name": "Justice Hill",
+   "nfl_team": "BAL",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 40,
+   "yahoo_id": "30972",
+   "name": "Saquon Barkley",
+   "nfl_team": "PHI",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 41,
+   "yahoo_id": "34305",
+   "name": "Dylan Sampson",
+   "nfl_team": "CLE",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 42,
+   "yahoo_id": "30560",
+   "name": "Kaelon Black",
+   "nfl_team": "SF",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 43,
+   "yahoo_id": "40231",
+   "name": "Chris Rodriguez Jr.",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 44,
+   "yahoo_id": "34047",
+   "name": "Rachaad White",
+   "nfl_team": "Was",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 45,
+   "yahoo_id": "41064",
+   "name": "Jawhar Jordan",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 46,
+   "yahoo_id": "30180",
+   "name": "Alvin Kamara",
+   "nfl_team": "NO",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 47,
+   "yahoo_id": "30227",
+   "name": "Samaje Perine",
+   "nfl_team": "CIN",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 48,
+   "yahoo_id": "36251",
+   "name": "Raheim Sanders",
+   "nfl_team": "CLE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 49,
+   "yahoo_id": "40926",
+   "name": "Jonathon Brooks",
+   "nfl_team": "CAR",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "RB",
+   "rank": 50,
+   "yahoo_id": "40971",
+   "name": "MarShawn Lloyd",
+   "nfl_team": "GB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 1,
+   "yahoo_id": "40041",
+   "name": "Jaxon Smith-Njigba",
+   "nfl_team": "SEA",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 2,
+   "yahoo_id": "32692",
+   "name": "Justin Jefferson",
+   "nfl_team": "MIN",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 3,
+   "yahoo_id": "32687",
+   "name": "CeeDee Lamb",
+   "nfl_team": "DAL",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 4,
+   "yahoo_id": "32703",
+   "name": "Tee Higgins",
+   "nfl_team": "CIN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 5,
+   "yahoo_id": "38052",
+   "name": "Carnell Tate",
+   "nfl_team": "TEN",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 6,
+   "yahoo_id": "34227",
+   "name": "Matthew Golden",
+   "nfl_team": "GB",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 7,
+   "yahoo_id": "33393",
+   "name": "Ja'Marr Chase",
+   "nfl_team": "CIN",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 8,
+   "yahoo_id": "32425",
+   "name": "Pat Bryant",
+   "nfl_team": "DEN",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 9,
+   "yahoo_id": "33963",
+   "name": "Drake London",
+   "nfl_team": "ATL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 10,
+   "yahoo_id": "33989",
+   "name": "Christian Watson",
+   "nfl_team": "GB",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 11,
+   "yahoo_id": "34104",
+   "name": "Khalil Shakir",
+   "nfl_team": "BUF",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 12,
+   "yahoo_id": "33500",
+   "name": "Amon-Ra St. Brown",
+   "nfl_team": "DET",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 13,
+   "yahoo_id": "30994",
+   "name": "DJ Moore",
+   "nfl_team": "BUF",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 14,
+   "yahoo_id": "34007",
+   "name": "George Pickens",
+   "nfl_team": "DAL",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 15,
+   "yahoo_id": "33966",
+   "name": "Chris Olave",
+   "nfl_team": "NO",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 16,
+   "yahoo_id": "38405",
+   "name": "KC Concepcion",
+   "nfl_team": "CLE",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 17,
+   "yahoo_id": "31720",
+   "name": "Tetairoa McMillan",
+   "nfl_team": "CAR",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 18,
+   "yahoo_id": "40901",
+   "name": "Rome Odunze",
+   "nfl_team": "CHI",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 19,
+   "yahoo_id": "33477",
+   "name": "Nico Collins",
+   "nfl_team": "HOU",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 20,
+   "yahoo_id": "33597",
+   "name": "Omar Cooper Jr.",
+   "nfl_team": "NYJ",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 21,
+   "yahoo_id": "33398",
+   "name": "DeVonta Smith",
+   "nfl_team": "PHI",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 22,
+   "yahoo_id": "40234",
+   "name": "Parker Washington",
+   "nfl_team": "JAX",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 23,
+   "yahoo_id": "40039",
+   "name": "Zay Flowers",
+   "nfl_team": "BAL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 24,
+   "yahoo_id": "30645",
+   "name": "Luther Burden III",
+   "nfl_team": "CHI",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 25,
+   "yahoo_id": "33965",
+   "name": "Garrett Wilson",
+   "nfl_team": "NYJ",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 26,
+   "yahoo_id": "40899",
+   "name": "Malik Nabers",
+   "nfl_team": "NYG",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 27,
+   "yahoo_id": "28534",
+   "name": "Stefon Diggs",
+   "nfl_team": "Was",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 28,
+   "yahoo_id": "36884",
+   "name": "Harrison Wallace III",
+   "nfl_team": "ARI",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 29,
+   "yahoo_id": "40051",
+   "name": "Quentin Johnston",
+   "nfl_team": "LAC",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 30,
+   "yahoo_id": "33967",
+   "name": "Jameson Williams",
+   "nfl_team": "DET",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 31,
+   "yahoo_id": "36349",
+   "name": "Emeka Egbuka",
+   "nfl_team": "TB",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 32,
+   "yahoo_id": "40908",
+   "name": "Ladd McConkey",
+   "nfl_team": "LAC",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 33,
+   "yahoo_id": "40084",
+   "name": "Rashee Rice",
+   "nfl_team": "KC",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 34,
+   "yahoo_id": "26699",
+   "name": "Keenan Allen",
+   "nfl_team": "SF",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 35,
+   "yahoo_id": "27535",
+   "name": "Mike Evans",
+   "nfl_team": "SF",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 36,
+   "yahoo_id": "31868",
+   "name": "Deebo Samuel Sr.",
+   "nfl_team": "SF",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 37,
+   "yahoo_id": "36002",
+   "name": "Caleb Douglas",
+   "nfl_team": "MIA",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 38,
+   "yahoo_id": "35686",
+   "name": "Reggie Virgil",
+   "nfl_team": "ARI",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 39,
+   "yahoo_id": "41293",
+   "name": "Jalen Coker",
+   "nfl_team": "CAR",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 40,
+   "yahoo_id": "33394",
+   "name": "Jaylen Waddle",
+   "nfl_team": "DEN",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 41,
+   "yahoo_id": "41097",
+   "name": "Devaughn Vele",
+   "nfl_team": "NO",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 42,
+   "yahoo_id": "32231",
+   "name": "Jakobi Meyers",
+   "nfl_team": "JAX",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 43,
+   "yahoo_id": "40915",
+   "name": "Adonai Mitchell",
+   "nfl_team": "NYJ",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 44,
+   "yahoo_id": "37237",
+   "name": "Antonio Williams",
+   "nfl_team": "Was",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 45,
+   "yahoo_id": "31896",
+   "name": "DK Metcalf",
+   "nfl_team": "PIT",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 46,
+   "yahoo_id": "40042",
+   "name": "Jordan Addison",
+   "nfl_team": "MIN",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 47,
+   "yahoo_id": "33511",
+   "name": "Ted Hurst III",
+   "nfl_team": "TB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 48,
+   "yahoo_id": "30182",
+   "name": "Cooper Kupp",
+   "nfl_team": "SEA",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 49,
+   "yahoo_id": "40114",
+   "name": "Tre Tucker",
+   "nfl_team": "LV",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 50,
+   "yahoo_id": "40893",
+   "name": "Marvin Harrison Jr.",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 51,
+   "yahoo_id": "32758",
+   "name": "Konata Mumpfield",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 52,
+   "yahoo_id": "35313",
+   "name": "Malachi Fields",
+   "nfl_team": "NYG",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 53,
+   "yahoo_id": "40224",
+   "name": "Kayshon Boutte",
+   "nfl_team": "HOU",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 54,
+   "yahoo_id": "40232",
+   "name": "Xavier Hutchinson",
+   "nfl_team": "HOU",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 55,
+   "yahoo_id": "40126",
+   "name": "Josh Downs",
+   "nfl_team": "KC",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 56,
+   "yahoo_id": "37609",
+   "name": "Makai Lemon",
+   "nfl_team": "PHI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 57,
+   "yahoo_id": "33996",
+   "name": "Elic Ayomanor",
+   "nfl_team": "TEN",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 58,
+   "yahoo_id": "32685",
+   "name": "Jerry Jeudy",
+   "nfl_team": "CLE",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 59,
+   "yahoo_id": "30231",
+   "name": "Mack Hollins",
+   "nfl_team": "NE",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "WR",
+   "rank": 60,
+   "yahoo_id": "34088",
+   "name": "Romeo Doubs",
+   "nfl_team": "NE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 1,
+   "yahoo_id": "40878",
+   "name": "Brock Bowers",
+   "nfl_team": "LV",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 2,
+   "yahoo_id": "34010",
+   "name": "Trey McBride",
+   "nfl_team": "ARI",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 3,
+   "yahoo_id": "30259",
+   "name": "George Kittle",
+   "nfl_team": "SF",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 4,
+   "yahoo_id": "31290",
+   "name": "Harold Fannin Jr.",
+   "nfl_team": "CLE",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 5,
+   "yahoo_id": "31840",
+   "name": "T.J. Hockenson",
+   "nfl_team": "MIN",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 6,
+   "yahoo_id": "34095",
+   "name": "Isaiah Likely",
+   "nfl_team": "NYG",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 7,
+   "yahoo_id": "32099",
+   "name": "Tyler Warren",
+   "nfl_team": "IND",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 8,
+   "yahoo_id": "26686",
+   "name": "Travis Kelce",
+   "nfl_team": "KC",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 9,
+   "yahoo_id": "33443",
+   "name": "Pat Freiermuth",
+   "nfl_team": "PIT",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 10,
+   "yahoo_id": "34062",
+   "name": "Cade Otton",
+   "nfl_team": "TB",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 11,
+   "yahoo_id": "33392",
+   "name": "Kyle Pitts",
+   "nfl_team": "ATL",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 12,
+   "yahoo_id": "33471",
+   "name": "Tommy Tremble",
+   "nfl_team": "CAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 13,
+   "yahoo_id": "40065",
+   "name": "Michael Mayer",
+   "nfl_team": "LV",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 14,
+   "yahoo_id": "34099",
+   "name": "Chig Okonkwo",
+   "nfl_team": "Was",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 15,
+   "yahoo_id": "29269",
+   "name": "Hunter Henry",
+   "nfl_team": "NE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 16,
+   "yahoo_id": "41001",
+   "name": "AJ Barner",
+   "nfl_team": "SEA",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 17,
+   "yahoo_id": "32803",
+   "name": "Colby Parkinson",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 18,
+   "yahoo_id": "36703",
+   "name": "Mason Taylor",
+   "nfl_team": "NYJ",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 19,
+   "yahoo_id": "40064",
+   "name": "Sam LaPorta",
+   "nfl_team": "DET",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 20,
+   "yahoo_id": "32788",
+   "name": "Albert Okwuegbunam",
+   "nfl_team": "LV",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 21,
+   "yahoo_id": "34036",
+   "name": "Greg Dulcich",
+   "nfl_team": "MIA",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 22,
+   "yahoo_id": "29344",
+   "name": "Tyler Higbee",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 23,
+   "yahoo_id": "33113",
+   "name": "Juwan Johnson",
+   "nfl_team": "NO",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 24,
+   "yahoo_id": "40048",
+   "name": "Dalton Kincaid",
+   "nfl_team": "BUF",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 25,
+   "yahoo_id": "30142",
+   "name": "David Njoku",
+   "nfl_team": "LAC",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 26,
+   "yahoo_id": "40094",
+   "name": "Darnell Washington",
+   "nfl_team": "PIT",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 27,
+   "yahoo_id": "31012",
+   "name": "Mike Gesicki",
+   "nfl_team": "CIN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 28,
+   "yahoo_id": "32150",
+   "name": "Eli Raridon",
+   "nfl_team": "NE",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 29,
+   "yahoo_id": "31107",
+   "name": "Dalton Schultz",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "TE",
+   "rank": 30,
+   "yahoo_id": "37326",
+   "name": "Gunnar Helm",
+   "nfl_team": "TEN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 1,
+   "yahoo_id": "31199",
+   "name": "Jason Sanders",
+   "nfl_team": "NYJ",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 2,
+   "yahoo_id": "34143",
+   "name": "Spencer Shrader",
+   "nfl_team": "IND",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 3,
+   "yahoo_id": "29792",
+   "name": "Ka'imi Fairbairn",
+   "nfl_team": "HOU",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 4,
+   "yahoo_id": "38457",
+   "name": "Trey Smack",
+   "nfl_team": "GB",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 5,
+   "yahoo_id": "28378",
+   "name": "Jason Myers",
+   "nfl_team": "SEA",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 6,
+   "yahoo_id": "27120",
+   "name": "Brandon McManus",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 7,
+   "yahoo_id": "28188",
+   "name": "Chris Boswell",
+   "nfl_team": "PIT",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 8,
+   "yahoo_id": "38130",
+   "name": "Drew Stevens",
+   "nfl_team": "Was",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 9,
+   "yahoo_id": "32417",
+   "name": "Chase McLaughlin",
+   "nfl_team": "TB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 10,
+   "yahoo_id": "40819",
+   "name": "Brandon Aubrey",
+   "nfl_team": "DAL",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 11,
+   "yahoo_id": "33537",
+   "name": "Evan McPherson",
+   "nfl_team": "CIN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 12,
+   "yahoo_id": "41062",
+   "name": "Cam Little",
+   "nfl_team": "JAX",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 13,
+   "yahoo_id": "38924",
+   "name": "Ben Sauls",
+   "nfl_team": "NYG",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 14,
+   "yahoo_id": "40496",
+   "name": "Andre Szmyt",
+   "nfl_team": "CLE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 15,
+   "yahoo_id": "34344",
+   "name": "Cameron Dicker",
+   "nfl_team": "LAC",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 16,
+   "yahoo_id": "32858",
+   "name": "Tyler Bass",
+   "nfl_team": "BUF",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 17,
+   "yahoo_id": "32384",
+   "name": "Joey Slye",
+   "nfl_team": "TEN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 18,
+   "yahoo_id": "31482",
+   "name": "Eddy Pineiro",
+   "nfl_team": "SF",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 19,
+   "yahoo_id": "36601",
+   "name": "Ryan Fitzgerald",
+   "nfl_team": "CAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "K",
+   "rank": 20,
+   "yahoo_id": "40159",
+   "name": "Chad Ryland",
+   "nfl_team": "ARI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 1,
+   "yahoo_id": "100026",
+   "name": "Seattle",
+   "nfl_team": "SEA",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 2,
+   "yahoo_id": "100023",
+   "name": "Pittsburgh",
+   "nfl_team": "PIT",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 3,
+   "yahoo_id": "100025",
+   "name": "San Francisco",
+   "nfl_team": "SF",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 4,
+   "yahoo_id": "100016",
+   "name": "Minnesota",
+   "nfl_team": "MIN",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 5,
+   "yahoo_id": "100027",
+   "name": "Tampa Bay",
+   "nfl_team": "TB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 6,
+   "yahoo_id": "100012",
+   "name": "Kansas City",
+   "nfl_team": "KC",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 7,
+   "yahoo_id": "100007",
+   "name": "Denver",
+   "nfl_team": "DEN",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 8,
+   "yahoo_id": "100009",
+   "name": "Green Bay",
+   "nfl_team": "GB",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 9,
+   "yahoo_id": "100005",
+   "name": "Cleveland",
+   "nfl_team": "CLE",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 10,
+   "yahoo_id": "100028",
+   "name": "Washington",
+   "nfl_team": "Was",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 11,
+   "yahoo_id": "100019",
+   "name": "New York",
+   "nfl_team": "NYG",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 12,
+   "yahoo_id": "100034",
+   "name": "Houston",
+   "nfl_team": "HOU",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 13,
+   "yahoo_id": "100030",
+   "name": "Jacksonville",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 14,
+   "yahoo_id": "100020",
+   "name": "New York",
+   "nfl_team": "NYJ",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 15,
+   "yahoo_id": "100004",
+   "name": "Cincinnati",
+   "nfl_team": "CIN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 16,
+   "yahoo_id": "100014",
+   "name": "Los Angeles",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 17,
+   "yahoo_id": "100011",
+   "name": "Indianapolis",
+   "nfl_team": "IND",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 18,
+   "yahoo_id": "100008",
+   "name": "Detroit",
+   "nfl_team": "DET",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 19,
+   "yahoo_id": "100021",
+   "name": "Philadelphia",
+   "nfl_team": "PHI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "week_projected",
+   "position": "DEF",
+   "rank": 20,
+   "yahoo_id": "100033",
+   "name": "Baltimore",
+   "nfl_team": "BAL",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 1,
+   "yahoo_id": "30977",
+   "name": "Josh Allen",
+   "nfl_team": "BUF",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 2,
+   "yahoo_id": "32671",
+   "name": "Joe Burrow",
+   "nfl_team": "CIN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 3,
+   "yahoo_id": "34218",
+   "name": "Brock Purdy",
+   "nfl_team": "SF",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 4,
+   "yahoo_id": "29369",
+   "name": "Dak Prescott",
+   "nfl_team": "DAL",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 5,
+   "yahoo_id": "32696",
+   "name": "Jordan Love",
+   "nfl_team": "GB",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 6,
+   "yahoo_id": "40030",
+   "name": "C.J. Stroud",
+   "nfl_team": "HOU",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 7,
+   "yahoo_id": "29235",
+   "name": "Jared Goff",
+   "nfl_team": "DET",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 8,
+   "yahoo_id": "40029",
+   "name": "Bryce Young",
+   "nfl_team": "CAR",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 9,
+   "yahoo_id": "30123",
+   "name": "Patrick Mahomes",
+   "nfl_team": "KC",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 10,
+   "yahoo_id": "25812",
+   "name": "Kirk Cousins",
+   "nfl_team": "MIN",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 11,
+   "yahoo_id": "33389",
+   "name": "Trevor Lawrence",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 12,
+   "yahoo_id": "40900",
+   "name": "Caleb Williams",
+   "nfl_team": "CHI",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 13,
+   "yahoo_id": "33740",
+   "name": "Cam Ward",
+   "nfl_team": "TEN",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 14,
+   "yahoo_id": "9265",
+   "name": "Matthew Stafford",
+   "nfl_team": "LAR",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 15,
+   "yahoo_id": "32676",
+   "name": "Justin Herbert",
+   "nfl_team": "LAC",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 16,
+   "yahoo_id": "40881",
+   "name": "Drake Maye",
+   "nfl_team": "NE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 17,
+   "yahoo_id": "32759",
+   "name": "Tyler Shough",
+   "nfl_team": "NO",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 18,
+   "yahoo_id": "40875",
+   "name": "Bo Nix",
+   "nfl_team": "DEN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 19,
+   "yahoo_id": "26662",
+   "name": "Geno Smith",
+   "nfl_team": "NYJ",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 20,
+   "yahoo_id": "29325",
+   "name": "Jacoby Brissett",
+   "nfl_team": "BAL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 21,
+   "yahoo_id": "40896",
+   "name": "Jayden Daniels",
+   "nfl_team": "Was",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 22,
+   "yahoo_id": "30973",
+   "name": "Sam Darnold",
+   "nfl_team": "SEA",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 23,
+   "yahoo_id": "30125",
+   "name": "Deshaun Watson",
+   "nfl_team": "CLE",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 24,
+   "yahoo_id": "30971",
+   "name": "Baker Mayfield",
+   "nfl_team": "TB",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 25,
+   "yahoo_id": "40889",
+   "name": "Michael Penix Jr.",
+   "nfl_team": "ATL",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 26,
+   "yahoo_id": "34042",
+   "name": "Malik Willis",
+   "nfl_team": "MIA",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 27,
+   "yahoo_id": "40905",
+   "name": "J.J. McCarthy",
+   "nfl_team": "NYG",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 28,
+   "yahoo_id": "31838",
+   "name": "Daniel Jones",
+   "nfl_team": "ATL",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 29,
+   "yahoo_id": "28389",
+   "name": "Jameis Winston",
+   "nfl_team": "NYG",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "QB",
+   "rank": 30,
+   "yahoo_id": "41060",
+   "name": "Joe Milton III",
+   "nfl_team": "PHI",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 1,
+   "yahoo_id": "40059",
+   "name": "Jahmyr Gibbs",
+   "nfl_team": "DET",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 2,
+   "yahoo_id": "30121",
+   "name": "Christian McCaffrey",
+   "nfl_team": "SF",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 3,
+   "yahoo_id": "33514",
+   "name": "Chuba Hubbard",
+   "nfl_team": "CAR",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 4,
+   "yahoo_id": "34019",
+   "name": "James Cook",
+   "nfl_team": "BUF",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 5,
+   "yahoo_id": "40055",
+   "name": "Bijan Robinson",
+   "nfl_team": "ATL",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 6,
+   "yahoo_id": "40993",
+   "name": "Bucky Irving",
+   "nfl_team": "TB",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 7,
+   "yahoo_id": "33423",
+   "name": "Javonte Williams",
+   "nfl_team": "DAL",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 8,
+   "yahoo_id": "32711",
+   "name": "Jonathan Taylor",
+   "nfl_team": "IND",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 9,
+   "yahoo_id": "33996",
+   "name": "Kenneth Walker III",
+   "nfl_team": "KC",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 10,
+   "yahoo_id": "32705",
+   "name": "D'Andre Swift",
+   "nfl_team": "CHI",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 11,
+   "yahoo_id": "38405",
+   "name": "Ashton Jeanty",
+   "nfl_team": "LV",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 12,
+   "yahoo_id": "31960",
+   "name": "Tony Pollard",
+   "nfl_team": "TEN",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 13,
+   "yahoo_id": "29279",
+   "name": "Derrick Henry",
+   "nfl_team": "BAL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 14,
+   "yahoo_id": "34120",
+   "name": "Kyren Williams",
+   "nfl_team": "LAR",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 15,
+   "yahoo_id": "34447",
+   "name": "Jaylen Warren",
+   "nfl_team": "PIT",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 16,
+   "yahoo_id": "33508",
+   "name": "Rhamondre Stevenson",
+   "nfl_team": "NE",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 17,
+   "yahoo_id": "40196",
+   "name": "Chase Brown",
+   "nfl_team": "CIN",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 18,
+   "yahoo_id": "36364",
+   "name": "Bhayshul Tuten",
+   "nfl_team": "JAX",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 19,
+   "yahoo_id": "40962",
+   "name": "Blake Corum",
+   "nfl_team": "LAR",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 20,
+   "yahoo_id": "30295",
+   "name": "Aaron Jones",
+   "nfl_team": "MIN",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 21,
+   "yahoo_id": "30634",
+   "name": "Emmett Johnson",
+   "nfl_team": "KC",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 22,
+   "yahoo_id": "38853",
+   "name": "Omarion Hampton",
+   "nfl_team": "LAC",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 23,
+   "yahoo_id": "35793",
+   "name": "Jonah Coleman",
+   "nfl_team": "DEN",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 24,
+   "yahoo_id": "40981",
+   "name": "Braelon Allen",
+   "nfl_team": "NYJ",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 25,
+   "yahoo_id": "34107",
+   "name": "Tyler Allgeier",
+   "nfl_team": "ARI",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 26,
+   "yahoo_id": "32280",
+   "name": "Ollie Gordon II",
+   "nfl_team": "MIA",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 27,
+   "yahoo_id": "37728",
+   "name": "Quinshon Judkins",
+   "nfl_team": "CLE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 28,
+   "yahoo_id": "37375",
+   "name": "Cam Skattebo",
+   "nfl_team": "NYG",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 29,
+   "yahoo_id": "31945",
+   "name": "Justice Hill",
+   "nfl_team": "BAL",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 30,
+   "yahoo_id": "38356",
+   "name": "Kyle Monangai",
+   "nfl_team": "CHI",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 31,
+   "yahoo_id": "30972",
+   "name": "Saquon Barkley",
+   "nfl_team": "PHI",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 32,
+   "yahoo_id": "40707",
+   "name": "Emanuel Wilson",
+   "nfl_team": "SEA",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 33,
+   "yahoo_id": "37221",
+   "name": "Woody Marks",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 34,
+   "yahoo_id": "30180",
+   "name": "Alvin Kamara",
+   "nfl_team": "NO",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 35,
+   "yahoo_id": "32642",
+   "name": "Jacory Croskey-Merritt",
+   "nfl_team": "Was",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 36,
+   "yahoo_id": "30226",
+   "name": "RJ Harvey",
+   "nfl_team": "DEN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 37,
+   "yahoo_id": "33991",
+   "name": "Breece Hall",
+   "nfl_team": "NYJ",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 38,
+   "yahoo_id": "30227",
+   "name": "Samaje Perine",
+   "nfl_team": "CIN",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 39,
+   "yahoo_id": "40075",
+   "name": "Zach Charbonnet",
+   "nfl_team": "SEA",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 40,
+   "yahoo_id": "33413",
+   "name": "Travis Etienne",
+   "nfl_team": "NO",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 41,
+   "yahoo_id": "40231",
+   "name": "Chris Rodriguez Jr.",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 42,
+   "yahoo_id": "34047",
+   "name": "Rachaad White",
+   "nfl_team": "Was",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 43,
+   "yahoo_id": "30560",
+   "name": "Kaelon Black",
+   "nfl_team": "SF",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 44,
+   "yahoo_id": "33538",
+   "name": "Kenny Gainwell",
+   "nfl_team": "TB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 45,
+   "yahoo_id": "31905",
+   "name": "David Montgomery",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 46,
+   "yahoo_id": "34320",
+   "name": "Jordan Mason",
+   "nfl_team": "MIN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 47,
+   "yahoo_id": "32725",
+   "name": "J.K. Dobbins",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 48,
+   "yahoo_id": "31856",
+   "name": "Josh Jacobs",
+   "nfl_team": "GB",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 49,
+   "yahoo_id": "34305",
+   "name": "Dylan Sampson",
+   "nfl_team": "CLE",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "RB",
+   "rank": 50,
+   "yahoo_id": "33100",
+   "name": "Rico Dowdle",
+   "nfl_team": "PIT",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 1,
+   "yahoo_id": "40041",
+   "name": "Jaxon Smith-Njigba",
+   "nfl_team": "SEA",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 2,
+   "yahoo_id": "32687",
+   "name": "CeeDee Lamb",
+   "nfl_team": "DAL",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 3,
+   "yahoo_id": "33500",
+   "name": "Amon-Ra St. Brown",
+   "nfl_team": "DET",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 4,
+   "yahoo_id": "33393",
+   "name": "Ja'Marr Chase",
+   "nfl_team": "CIN",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 5,
+   "yahoo_id": "33989",
+   "name": "Christian Watson",
+   "nfl_team": "GB",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 6,
+   "yahoo_id": "34227",
+   "name": "Matthew Golden",
+   "nfl_team": "GB",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 7,
+   "yahoo_id": "33966",
+   "name": "Chris Olave",
+   "nfl_team": "NO",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 8,
+   "yahoo_id": "33963",
+   "name": "Drake London",
+   "nfl_team": "ATL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 9,
+   "yahoo_id": "31720",
+   "name": "Tetairoa McMillan",
+   "nfl_team": "CAR",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 10,
+   "yahoo_id": "32692",
+   "name": "Justin Jefferson",
+   "nfl_team": "MIN",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 11,
+   "yahoo_id": "40039",
+   "name": "Zay Flowers",
+   "nfl_team": "BAL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 12,
+   "yahoo_id": "32703",
+   "name": "Tee Higgins",
+   "nfl_team": "CIN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 13,
+   "yahoo_id": "30645",
+   "name": "Luther Burden III",
+   "nfl_team": "CHI",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 14,
+   "yahoo_id": "34007",
+   "name": "George Pickens",
+   "nfl_team": "DAL",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 15,
+   "yahoo_id": "40899",
+   "name": "Malik Nabers",
+   "nfl_team": "NYG",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 16,
+   "yahoo_id": "33967",
+   "name": "Jameson Williams",
+   "nfl_team": "DET",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 17,
+   "yahoo_id": "40901",
+   "name": "Rome Odunze",
+   "nfl_team": "CHI",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 18,
+   "yahoo_id": "40168",
+   "name": "Puka Nacua",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 19,
+   "yahoo_id": "34104",
+   "name": "Khalil Shakir",
+   "nfl_team": "BUF",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 20,
+   "yahoo_id": "38052",
+   "name": "Carnell Tate",
+   "nfl_team": "TEN",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 21,
+   "yahoo_id": "33477",
+   "name": "Nico Collins",
+   "nfl_team": "HOU",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 22,
+   "yahoo_id": "30994",
+   "name": "DJ Moore",
+   "nfl_team": "BUF",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 23,
+   "yahoo_id": "33965",
+   "name": "Garrett Wilson",
+   "nfl_team": "NYJ",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 24,
+   "yahoo_id": "33398",
+   "name": "DeVonta Smith",
+   "nfl_team": "PHI",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 25,
+   "yahoo_id": "40234",
+   "name": "Parker Washington",
+   "nfl_team": "JAX",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 26,
+   "yahoo_id": "32231",
+   "name": "Jakobi Meyers",
+   "nfl_team": "JAX",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 27,
+   "yahoo_id": "28534",
+   "name": "Stefon Diggs",
+   "nfl_team": "Was",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 28,
+   "yahoo_id": "38405",
+   "name": "KC Concepcion",
+   "nfl_team": "CLE",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 29,
+   "yahoo_id": "27535",
+   "name": "Mike Evans",
+   "nfl_team": "SF",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 30,
+   "yahoo_id": "41293",
+   "name": "Jalen Coker",
+   "nfl_team": "CAR",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 31,
+   "yahoo_id": "40114",
+   "name": "Tre Tucker",
+   "nfl_team": "LV",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 32,
+   "yahoo_id": "41097",
+   "name": "Devaughn Vele",
+   "nfl_team": "NO",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 33,
+   "yahoo_id": "31868",
+   "name": "Deebo Samuel Sr.",
+   "nfl_team": "SF",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 34,
+   "yahoo_id": "26699",
+   "name": "Keenan Allen",
+   "nfl_team": "SF",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 35,
+   "yahoo_id": "31896",
+   "name": "DK Metcalf",
+   "nfl_team": "PIT",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 36,
+   "yahoo_id": "40126",
+   "name": "Josh Downs",
+   "nfl_team": "KC",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 37,
+   "yahoo_id": "40222",
+   "name": "DeMario Douglas",
+   "nfl_team": "NE",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 38,
+   "yahoo_id": "36349",
+   "name": "Emeka Egbuka",
+   "nfl_team": "TB",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 39,
+   "yahoo_id": "33394",
+   "name": "Jaylen Waddle",
+   "nfl_team": "DEN",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 40,
+   "yahoo_id": "40121",
+   "name": "Michael Wilson",
+   "nfl_team": "ARI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 41,
+   "yahoo_id": "40908",
+   "name": "Ladd McConkey",
+   "nfl_team": "LAC",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 42,
+   "yahoo_id": "40232",
+   "name": "Xavier Hutchinson",
+   "nfl_team": "HOU",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 43,
+   "yahoo_id": "37609",
+   "name": "Makai Lemon",
+   "nfl_team": "PHI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 44,
+   "yahoo_id": "41087",
+   "name": "Ryan Flournoy",
+   "nfl_team": "DAL",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 45,
+   "yahoo_id": "33777",
+   "name": "Denzel Boston",
+   "nfl_team": "CLE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 46,
+   "yahoo_id": "32425",
+   "name": "Pat Bryant",
+   "nfl_team": "DEN",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 47,
+   "yahoo_id": "40084",
+   "name": "Rashee Rice",
+   "nfl_team": "KC",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 48,
+   "yahoo_id": "30182",
+   "name": "Cooper Kupp",
+   "nfl_team": "SEA",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 49,
+   "yahoo_id": "36002",
+   "name": "Caleb Douglas",
+   "nfl_team": "MIA",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 50,
+   "yahoo_id": "29631",
+   "name": "Kalif Raymond",
+   "nfl_team": "CHI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 51,
+   "yahoo_id": "27581",
+   "name": "Davante Adams",
+   "nfl_team": "LAR",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 52,
+   "yahoo_id": "37237",
+   "name": "Antonio Williams",
+   "nfl_team": "Was",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 53,
+   "yahoo_id": "41058",
+   "name": "Malik Washington",
+   "nfl_team": "MIA",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 54,
+   "yahoo_id": "35313",
+   "name": "Malachi Fields",
+   "nfl_team": "NYG",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 55,
+   "yahoo_id": "33511",
+   "name": "Ted Hurst III",
+   "nfl_team": "TB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 56,
+   "yahoo_id": "40051",
+   "name": "Quentin Johnston",
+   "nfl_team": "LAC",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 57,
+   "yahoo_id": "34553",
+   "name": "Germie Bernard",
+   "nfl_team": "PIT",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 58,
+   "yahoo_id": "40911",
+   "name": "Keon Coleman",
+   "nfl_team": "BUF",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 59,
+   "yahoo_id": "33996",
+   "name": "Elic Ayomanor",
+   "nfl_team": "TEN",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "season_actual",
+   "position": "WR",
+   "rank": 60,
+   "yahoo_id": "40877",
+   "name": "Xavier Worthy",
+   "nfl_team": "KC",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 1,
+   "yahoo_id": "34010",
+   "name": "Trey McBride",
+   "nfl_team": "ARI",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 2,
+   "yahoo_id": "34095",
+   "name": "Isaiah Likely",
+   "nfl_team": "NYG",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 3,
+   "yahoo_id": "30259",
+   "name": "George Kittle",
+   "nfl_team": "SF",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 4,
+   "yahoo_id": "26686",
+   "name": "Travis Kelce",
+   "nfl_team": "KC",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 5,
+   "yahoo_id": "40878",
+   "name": "Brock Bowers",
+   "nfl_team": "LV",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 6,
+   "yahoo_id": "31290",
+   "name": "Harold Fannin Jr.",
+   "nfl_team": "CLE",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 7,
+   "yahoo_id": "31840",
+   "name": "T.J. Hockenson",
+   "nfl_team": "MIN",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 8,
+   "yahoo_id": "40064",
+   "name": "Sam LaPorta",
+   "nfl_team": "DET",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 9,
+   "yahoo_id": "33443",
+   "name": "Pat Freiermuth",
+   "nfl_team": "PIT",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 10,
+   "yahoo_id": "40048",
+   "name": "Dalton Kincaid",
+   "nfl_team": "BUF",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 11,
+   "yahoo_id": "29269",
+   "name": "Hunter Henry",
+   "nfl_team": "NE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 12,
+   "yahoo_id": "40065",
+   "name": "Michael Mayer",
+   "nfl_team": "LV",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 13,
+   "yahoo_id": "40102",
+   "name": "Tucker Kraft",
+   "nfl_team": "GB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 14,
+   "yahoo_id": "32099",
+   "name": "Tyler Warren",
+   "nfl_team": "IND",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 15,
+   "yahoo_id": "31012",
+   "name": "Mike Gesicki",
+   "nfl_team": "CIN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 16,
+   "yahoo_id": "33471",
+   "name": "Tommy Tremble",
+   "nfl_team": "CAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 17,
+   "yahoo_id": "28592",
+   "name": "Darren Waller",
+   "nfl_team": "CAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 18,
+   "yahoo_id": "31107",
+   "name": "Dalton Schultz",
+   "nfl_team": "HOU",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 19,
+   "yahoo_id": "41001",
+   "name": "AJ Barner",
+   "nfl_team": "SEA",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 20,
+   "yahoo_id": "33113",
+   "name": "Juwan Johnson",
+   "nfl_team": "NO",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 21,
+   "yahoo_id": "33392",
+   "name": "Kyle Pitts",
+   "nfl_team": "ATL",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 22,
+   "yahoo_id": "40078",
+   "name": "Brenton Strange",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 23,
+   "yahoo_id": "36356",
+   "name": "Colston Loveland",
+   "nfl_team": "CHI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 24,
+   "yahoo_id": "34062",
+   "name": "Cade Otton",
+   "nfl_team": "TB",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 25,
+   "yahoo_id": "34036",
+   "name": "Greg Dulcich",
+   "nfl_team": "MIA",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 26,
+   "yahoo_id": "31056",
+   "name": "Mark Andrews",
+   "nfl_team": "BAL",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 27,
+   "yahoo_id": "29344",
+   "name": "Tyler Higbee",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 28,
+   "yahoo_id": "31019",
+   "name": "Dallas Goedert",
+   "nfl_team": "PHI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 29,
+   "yahoo_id": "40094",
+   "name": "Darnell Washington",
+   "nfl_team": "PIT",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "TE",
+   "rank": 30,
+   "yahoo_id": "34099",
+   "name": "Chig Okonkwo",
+   "nfl_team": "Was",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 1,
+   "yahoo_id": "32858",
+   "name": "Tyler Bass",
+   "nfl_team": "BUF",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 2,
+   "yahoo_id": "31199",
+   "name": "Jason Sanders",
+   "nfl_team": "NYJ",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 3,
+   "yahoo_id": "29792",
+   "name": "Ka'imi Fairbairn",
+   "nfl_team": "HOU",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 4,
+   "yahoo_id": "34143",
+   "name": "Spencer Shrader",
+   "nfl_team": "IND",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 5,
+   "yahoo_id": "41062",
+   "name": "Cam Little",
+   "nfl_team": "JAX",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 6,
+   "yahoo_id": "41093",
+   "name": "Will Reichard",
+   "nfl_team": "MIN",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 7,
+   "yahoo_id": "31977",
+   "name": "Matt Gay",
+   "nfl_team": "LV",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 8,
+   "yahoo_id": "38130",
+   "name": "Drew Stevens",
+   "nfl_team": "Was",
+   "owner_team_id": "6"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 9,
+   "yahoo_id": "28188",
+   "name": "Chris Boswell",
+   "nfl_team": "PIT",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 10,
+   "yahoo_id": "28227",
+   "name": "Cairo Santos",
+   "nfl_team": "CHI",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 11,
+   "yahoo_id": "33537",
+   "name": "Evan McPherson",
+   "nfl_team": "CIN",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 12,
+   "yahoo_id": "28378",
+   "name": "Jason Myers",
+   "nfl_team": "SEA",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 13,
+   "yahoo_id": "40835",
+   "name": "Jake Bates",
+   "nfl_team": "DET",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 14,
+   "yahoo_id": "40496",
+   "name": "Andre Szmyt",
+   "nfl_team": "CLE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 15,
+   "yahoo_id": "40819",
+   "name": "Brandon Aubrey",
+   "nfl_team": "DAL",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 16,
+   "yahoo_id": "32417",
+   "name": "Chase McLaughlin",
+   "nfl_team": "TB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 17,
+   "yahoo_id": "35261",
+   "name": "Dominic Zvada",
+   "nfl_team": "NYG",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 18,
+   "yahoo_id": "40159",
+   "name": "Chad Ryland",
+   "nfl_team": "ARI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 19,
+   "yahoo_id": "38457",
+   "name": "Trey Smack",
+   "nfl_team": "GB",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "K",
+   "rank": 20,
+   "yahoo_id": "29754",
+   "name": "Wil Lutz",
+   "nfl_team": "DEN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 1,
+   "yahoo_id": "100016",
+   "name": "Minnesota",
+   "nfl_team": "MIN",
+   "owner_team_id": "4"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 2,
+   "yahoo_id": "100026",
+   "name": "Seattle",
+   "nfl_team": "SEA",
+   "owner_team_id": "1"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 3,
+   "yahoo_id": "100023",
+   "name": "Pittsburgh",
+   "nfl_team": "PIT",
+   "owner_team_id": "3"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 4,
+   "yahoo_id": "100025",
+   "name": "San Francisco",
+   "nfl_team": "SF",
+   "owner_team_id": "7"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 5,
+   "yahoo_id": "100003",
+   "name": "Chicago",
+   "nfl_team": "CHI",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 6,
+   "yahoo_id": "100027",
+   "name": "Tampa Bay",
+   "nfl_team": "TB",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 7,
+   "yahoo_id": "100030",
+   "name": "Jacksonville",
+   "nfl_team": "JAX",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 8,
+   "yahoo_id": "100007",
+   "name": "Denver",
+   "nfl_team": "DEN",
+   "owner_team_id": "9"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 9,
+   "yahoo_id": "100012",
+   "name": "Kansas City",
+   "nfl_team": "KC",
+   "owner_team_id": "5"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 10,
+   "yahoo_id": "100005",
+   "name": "Cleveland",
+   "nfl_team": "CLE",
+   "owner_team_id": "10"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 11,
+   "yahoo_id": "100009",
+   "name": "Green Bay",
+   "nfl_team": "GB",
+   "owner_team_id": "2"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 12,
+   "yahoo_id": "100004",
+   "name": "Cincinnati",
+   "nfl_team": "CIN",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 13,
+   "yahoo_id": "100034",
+   "name": "Houston",
+   "nfl_team": "HOU",
+   "owner_team_id": "8"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 14,
+   "yahoo_id": "100014",
+   "name": "Los Angeles",
+   "nfl_team": "LAR",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 15,
+   "yahoo_id": "100002",
+   "name": "Buffalo",
+   "nfl_team": "BUF",
+   "owner_team_id": "11"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 16,
+   "yahoo_id": "100008",
+   "name": "Detroit",
+   "nfl_team": "DET",
+   "owner_team_id": "12"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 17,
+   "yahoo_id": "100017",
+   "name": "New England",
+   "nfl_team": "NE",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 18,
+   "yahoo_id": "100028",
+   "name": "Washington",
+   "nfl_team": "Was",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 19,
+   "yahoo_id": "100024",
+   "name": "Los Angeles",
+   "nfl_team": "LAC",
+   "owner_team_id": "free agent"
+  },
+  {
+   "view": "season_actual",
+   "position": "DEF",
+   "rank": 20,
+   "yahoo_id": "100029",
+   "name": "Carolina",
+   "nfl_team": "CAR",
+   "owner_team_id": "free agent"
+  }
+ ]
+}

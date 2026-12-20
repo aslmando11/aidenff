@@ -81,7 +81,11 @@ export function lineupSwaps(players, starters) {
   const swaps = [];
   const remaining = outgoing.slice();
   for (const inP of incoming) {
-    if (!remaining.length) break;
+    if (!remaining.length) {
+      // More good players than filled starting slots: an empty slot to fill.
+      swaps.push({ inPlayer: inP, outPlayer: null, gain: inP.proj });
+      continue;
+    }
     // Prefer replacing someone whose slot the incoming player can legally fill.
     let idx = remaining.findIndex((o) => slotEligible(slotStatus(o.slot) === 'START' ? (o.positions || [])[0] : slotStatus(o.slot), inP.positions));
     if (idx < 0) idx = 0;

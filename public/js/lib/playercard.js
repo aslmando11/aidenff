@@ -7,6 +7,7 @@ import { defaultLeague, toolContext, ownerMap, teamName, leagueName } from './le
 import { esc, fmt, openModal, posBadge, injuryBadge, skeletonLines, pct } from './ui.js';
 import { weeklyChart } from './chart.js';
 import { rankText } from './matchup.js';
+import { yahooRanksVisible } from './boards.js';
 import { STAT_LABELS } from './scoring.js';
 
 const LOG_COLS = {
@@ -25,6 +26,7 @@ const SHORT = {
 };
 
 export function yahooRanksFor(league, pid) {
+  if (!yahooRanksVisible()) return []; // only inside a logged-in account
   if (!league || !Array.isArray(league.rankings)) return [];
   return league.rankings.filter((r) => r.pid === pid);
 }

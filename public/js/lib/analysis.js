@@ -53,7 +53,7 @@ export function enrichRoster(league, teamId, db, ctx) {
       key: String(rp.yahoo_id || rp.pid || `${teamId}-${i}`), rp, p, pid: p?.id || null,
       name: rp.name || p?.name || 'Unknown player', positions, slot: rp.slot, pos: positions[0] || p?.pos || '',
       proj, floor, ceil, ros: v?.ros ?? 0, perGame: v?.perGame ?? 0, sos: v?.sos ?? null,
-      injury, injuryKind: kind, bye, onBye, nflTeam: rp.nfl_team || p?.team || '',
+      injury, injuryKind: kind, bye, onBye, nflTeam: p?.team || String(rp.nfl_team || '').toUpperCase(),
       pointsWeek: rp.points_week, pointsSeason: rp.points_season,
     };
   });
@@ -75,9 +75,12 @@ export function lineupCheck(league, db, ctx, teamId = myTeamId(league)) {
   const players = enrichRoster(league, teamId, db, ctx);
   const result = lineupSwaps(players, ctx.starters);
   const swaps = result.swaps.filter((s) => s.gain > 0.05).map((s) => ({
-    ...s, text: MSG.optimizerSwap(s.inPlayer.name, s.outPlayer.name, fmt(s.gain, 1)),
+    ...s, text: s.outPlayer ? MSG.optimizerSwap(s.inPlayer.name, s.outPlayer.name, fmt(s.gain, 1)) : MSG.lineupEmpty(s.inPlayer.name, fmt(s.gain, 1)),
   }));
-  return { players, best: result.best, swaps, gain: result.gain, currentTotal: result.currentTotal, warnings: lineupWarnings(players) };
+  const warnings = lineupWarnings(players);
+  const empty = ctx.starters.length - players.filter(isStarting).length;
+  if (empty > 0 && players.length) warnings.push({ player: null, text: MSG.lineupEmptyWarning(empty) });
+  return { players, best: result.best, swaps, gain: result.gain, currentTotal: result.currentTotal, warnings };
 }
 
 /** Replacement levels for the league (rest-of-season points). */
@@ -130,8 +133,11 @@ export function waiverList(league, db, ctx, { limit = 60, position = 'ALL' } = {
       const withP = optimizeLineup([...mine.map((m) => ({ ...m, proj: m.perGame })), { key: `cand-${p.id}`, name: p.name, positions: [p.pos], proj: v.perGame }], ctx.starters).total;
       gain = Math.max(0, withP - baseline);
     }
-    const score = value + gain * Math.min(weeksLeft, 4) * 1.5;
-    const pct = Math.max(0, Math.min(40, Math.round((gain * 2.5 + (value / Math.max(1, weeksLeft)) * 1.5) * Math.min(1, weeksLeft / 3))));
+    // Injured free agents help less, especially late in the season.
+    const inj = injuryKind(p.injury);
+    const avail = ['ir', 'pup', 'suspended'].includes(inj) ? 0.15 : inj === 'out' ? (weeksLeft <= 4 ? 0.35 : 0.6) : inj === 'doubtful' ? 0.75 : 1;
+    const score = (value + gain * Math.min(weeksLeft, 4) * 1.5) * avail;
+    const pct = Math.max(0, Math.min(40, Math.round((gain * 2.5 + (value / Math.max(1, weeksLeft)) * 1.5) * Math.min(1, weeksLeft / 3) * avail)));
     const bid = hasFaab ? Math.round((pct / 100) * faabLeft) : null;
     return { p, v, value, gain, score, pct, bid, need: gain > 0.5 };
   }).sort((a, b) => b.score - a.score).slice(0, limit);

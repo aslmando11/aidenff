@@ -5,7 +5,7 @@ import { store } from '../lib/store.js';
 import { MSG } from '../lib/messages.js';
 import { esc, fmt, toast, download, copyText, toCSV, posBadge, injuryBadge, playerLink, emptyState, skeleton, $, debounce } from '../lib/ui.js';
 import { listLeagues, leaguePickerHTML, toolContext, defaultLeague, ownerMap, teamName, myTeamId } from '../lib/league.js';
-import { SOURCES, POSITIONS, buildBoard, yahooRankMap, yahooRankLeague, adpMap } from '../lib/boards.js';
+import { SOURCES, POSITIONS, buildBoard, yahooRankMap, yahooRankLeague, adpMap, sourceLabel as labelFor } from '../lib/boards.js';
 import { autoTierBreaks } from '../lib/tiers.js';
 import { normName } from '../lib/data.js';
 
@@ -85,13 +85,13 @@ function drawPage(root, db) {
 
   const leagues = listLeagues();
   const dirty = ui.working && ui.workingFrom === sourceKey();
-  const sourceLabel = SOURCES.find((s) => s.id === ui.source)?.label;
+  const sourceLabel = labelFor(ui.source, league);
   root.innerHTML = `<div class="page stack">
     <div class="page-head"><div><h1>Rankings</h1><p>${esc(sourceLabel)} · ${esc(ctx.formatName)}${league ? '' : ''}</p></div></div>
     ${leagues.length ? '' : `<div class="msg warn"><p>${esc(MSG.noLeagueForTool(ctx.formatName))}</p></div>`}
     <div class="card">
       <div class="table-tools">
-        <div class="field"><label for="rank-source">Source</label><select id="rank-source">${SOURCES.map((s) => `<option value="${s.id}" ${s.id === ui.source ? 'selected' : ''}>${esc(s.label)}</option>`).join('')}</select></div>
+        <div class="field"><label for="rank-source">Source</label><select id="rank-source">${SOURCES.map((s) => `<option value="${s.id}" ${s.id === ui.source ? 'selected' : ''}>${esc(labelFor(s.id, league))}</option>`).join('')}</select></div>
         ${ui.source === 'custom' && lists.length ? `<div class="field"><label for="rank-list">Saved list</label><select id="rank-list">${lists.map((l) => `<option value="${esc(l.id)}" ${l.id === ui.listId ? 'selected' : ''}>${esc(l.name)}</option>`).join('')}</select></div>` : ''}
         <div class="field"><label for="rank-position">Position</label><select id="rank-position">${['ALL', ...POSITIONS, 'FLEX'].map((p) => `<option value="${p}" ${p === ui.position ? 'selected' : ''}>${p === 'ALL' ? 'All positions' : p === 'FLEX' ? 'Flex (RB/WR/TE)' : p}</option>`).join('')}</select></div>
         <div class="field"><label for="rank-mode">View</label><select id="rank-mode">${MODES.map((m) => `<option value="${m.id}" ${m.id === ui.mode ? 'selected' : ''}>${m.label}</option>`).join('')}</select></div>

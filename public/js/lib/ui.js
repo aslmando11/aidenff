@@ -28,7 +28,7 @@ export function signed(n, digits = 1) {
 export function timeAgo(ts) {
   if (!ts) return 'never';
   const s = Math.max(0, (Date.now() - new Date(ts).getTime()) / 1000);
-  if (s < 60) return `${Math.round(s)} seconds`;
+  if (s < 60) return "less than a minute";
   const m = s / 60;
   if (m < 60) return `${Math.round(m)} minute${Math.round(m) === 1 ? '' : 's'}`;
   const h = m / 60;

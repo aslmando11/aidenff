@@ -2,6 +2,8 @@
 import { allValues } from './proj.js';
 import { store } from './store.js';
 import { listLeagues } from './league.js';
+import { auth } from './auth.js';
+import { formatLabel, normalizeFormat } from './scoring.js';
 
 export const SOURCES = [
   { id: 'proj', label: 'My projections' },
@@ -15,8 +17,23 @@ export const POSITIONS = ['QB', 'RB', 'WR', 'TE', 'K', 'DEF'];
 
 const YAHOO_VIEW = { yahoo_week: 'week_projected', yahoo_ros: 'ros_projected' };
 
+/** Yahoo's rankings are only shown inside a logged-in account, never on public pages. */
+export function yahooRanksVisible() {
+  return !!auth.user;
+}
+
+/** "Yahoo PPR – this week", using the Yahoo league's real scoring format. */
+export function sourceLabel(id, league) {
+  const base = SOURCES.find((s) => s.id === id)?.label || id;
+  if (!id.startsWith('yahoo')) return base;
+  const lg = yahooRankLeague(league, { ignoreLogin: true });
+  const fmt = lg?.league?.scoring_format ? formatLabel(normalizeFormat(lg.league.scoring_format)) : 'PPR';
+  return base.replace('PPR', fmt);
+}
+
 /** The Yahoo league whose private rankings to use (the given one if it has rankings). */
-export function yahooRankLeague(preferred) {
+export function yahooRankLeague(preferred, { ignoreLogin = false } = {}) {
+  if (!ignoreLogin && !yahooRanksVisible()) return null;
   if (preferred?.source === 'yahoo' && preferred.rankings?.length) return preferred;
   return listLeagues().find((l) => l.source === 'yahoo' && Array.isArray(l.rankings) && l.rankings.length) || null;
 }
@@ -73,6 +90,7 @@ export function buildBoard(db, ctx, { source = 'proj', mode = 'ros', league = nu
     return { rows, available: true };
   }
   if (source === 'yahoo_week' || source === 'yahoo_ros') {
+    if (!yahooRanksVisible()) return { rows: [], available: false, message: 'Log in to see Yahoo\'s rankings. They are shown only inside your own account.' };
     const lg = yahooRankLeague(league);
     if (!lg) return { rows: [], available: false, message: 'Import your Yahoo league (with its Rankings section) to see Yahoo\'s rankings here. They stay private to your account.' };
     const view = YAHOO_VIEW[source];

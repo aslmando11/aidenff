@@ -1,0 +1,492 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aidenff.pages.dev/schema/yahoo-league.schema.json",
+  "title": "AidenFF Yahoo league",
+  "description": "One Yahoo Fantasy Football league, as Claude in Chrome reads it from the Yahoo pages. Matches the JSON shape in CLAUDE_IN_CHROME_SYNC.md field for field. Every field is optional, numbers may arrive as strings, and extra fields are kept and ignored. Any section can also be pasted on its own.",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "league": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "League settings (from /f1/{league_id}/settings).",
+      "properties": {
+        "league_id": {
+          "type": [
+            "string",
+            "integer"
+          ],
+          "description": "Yahoo league ID, the first number in /f1/{league_id}/{team_id}."
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "season": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ]
+        },
+        "current_week": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ]
+        },
+        "scoring_format": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "PPR, Half PPR or Standard (any spelling, e.g. 'half', '0.5 PPR', 'standard')."
+        },
+        "stat_values": {
+          "type": [
+            "object",
+            "array",
+            "null"
+          ],
+          "description": "Every stat's point value. Either {\"Passing Yards\": \"25 yards per point\", \"Receptions\": 1, ...} or [{\"stat\": \"Receptions\", \"points\": 1}, ...]."
+        },
+        "roster_slots": {
+          "type": [
+            "array",
+            "object",
+            "null"
+          ],
+          "description": "[\"QB\",\"WR\",\"WR\",...], [{\"slot\":\"WR\",\"count\":3}] or {\"QB\":1,\"WR\":3}."
+        },
+        "num_teams": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ]
+        },
+        "faab_budget": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ]
+        },
+        "trade_deadline": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "playoff_weeks": {
+          "type": [
+            "array",
+            "string",
+            "null"
+          ],
+          "items": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          }
+        },
+        "my_team_id": {
+          "type": [
+            "string",
+            "integer"
+          ],
+          "description": "My team ID, the second number in /f1/{league_id}/{team_id}."
+        }
+      }
+    },
+    "teams": {
+      "type": "array",
+      "description": "Standings (from /f1/{league_id}).",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "team_id": {
+            "type": [
+              "string",
+              "integer"
+            ]
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "manager": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "logo_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional team logo URL."
+          },
+          "wins": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "losses": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "ties": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "points_for": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "points_against": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "rank": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "streak": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "waiver_priority": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "faab_left": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "is_mine": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Optional. Same as league.my_team_id."
+          }
+        }
+      }
+    },
+    "rosters": {
+      "type": "array",
+      "description": "Every team's roster (from /f1/{league_id}/{team_id}).",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "team_id": {
+            "type": [
+              "string",
+              "integer"
+            ]
+          },
+          "players": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true,
+              "properties": {
+                "yahoo_id": {
+                  "type": [
+                    "string",
+                    "integer"
+                  ]
+                },
+                "name": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "positions": {
+                  "type": [
+                    "array",
+                    "string",
+                    "null"
+                  ],
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "nfl_team": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "slot": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Roster slot as Yahoo shows it (QB, WR, W/R/T, BN, IR...)."
+                },
+                "injury": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "bye": {
+                  "type": [
+                    "number",
+                    "string",
+                    "null"
+                  ]
+                },
+                "points_week": {
+                  "type": [
+                    "number",
+                    "string",
+                    "null"
+                  ]
+                },
+                "points_season": {
+                  "type": [
+                    "number",
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "matchups": {
+      "type": "array",
+      "description": "Pairings and scores for week 1 through the current week.",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "week": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "team_a": {
+            "type": [
+              "string",
+              "integer"
+            ]
+          },
+          "score_a": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "team_b": {
+            "type": [
+              "string",
+              "integer"
+            ]
+          },
+          "score_b": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "projected_a": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "projected_b": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "transactions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "add, drop, trade (or add/drop)."
+          },
+          "team_id": {
+            "type": [
+              "string",
+              "integer"
+            ]
+          },
+          "player": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "yahoo_id": {
+            "type": [
+              "string",
+              "integer"
+            ]
+          }
+        }
+      }
+    },
+    "draft": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "round": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "pick": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "team_id": {
+            "type": [
+              "string",
+              "integer"
+            ]
+          },
+          "player": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "yahoo_id": {
+            "type": [
+              "string",
+              "integer"
+            ]
+          }
+        }
+      }
+    },
+    "rankings": {
+      "type": "array",
+      "description": "Yahoo's player rankings for this league. Private: AidenFF only shows them inside your own account.",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "view": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "ros_projected | week_projected | season_actual"
+          },
+          "position": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rank": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "yahoo_id": {
+            "type": [
+              "string",
+              "integer"
+            ]
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "nfl_team": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "owner_team_id": {
+            "type": [
+              "string",
+              "integer",
+              "null"
+            ],
+            "description": "Team ID of the owner, or empty / \"free agent\"."
+          }
+        }
+      }
+    }
+  }
+}
