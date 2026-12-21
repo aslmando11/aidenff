@@ -252,10 +252,22 @@ async function main() {
       await page.context().close();
     });
 
+    await run('the Google button stays hidden until Google login is on in Supabase', async () => {
+      const page = await newPage(browser, { mock: true });
+      await page.addInitScript(() => { window.__AIDENFF_TEST_SUPABASE__.googleEnabled = false; });
+      await go(page, 'settings', '#login-email');
+      await page.waitForTimeout(300);
+      assert.equal(await page.locator('#login-google').isVisible(), false);
+      assert.ok(await page.locator('#login-email-btn').isVisible());
+      assert.deepEqual(page.errors, []);
+      await page.context().close();
+    });
+
     await run('log in moves device data to the account; Yahoo ranks appear only when logged in', async () => {
       const page = await newPage(browser, { mock: true });
       await importExample(page);
       await go(page, 'settings', '#login-email');
+      await page.waitForSelector('#login-google', { state: 'visible' });
       await page.fill('#login-email', 'fan@example.com');
       await page.click('#login-email-btn');
       await page.waitForFunction(() => /Your saved data was added to your account\./.test(document.querySelector('#toasts')?.textContent || ''), null, { timeout: 8000 });

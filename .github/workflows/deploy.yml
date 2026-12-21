@@ -26,16 +26,15 @@ jobs:
       - name: Call the ping() function
         env:
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
-          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY || vars.SUPABASE_ANON_KEY }}
         run: |
           if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
-            echo "Supabase isn't configured yet (SUPABASE_URL / SUPABASE_ANON_KEY variables). Skipping."
+            echo "Supabase isn't configured yet (SUPABASE_URL / SUPABASE_PUBLISHABLE_KEY variables). Skipping."
             exit 0
           fi
           curl --fail --silent --show-error --retry 3 --retry-delay 10 \
             -X POST "$SUPABASE_URL/rest/v1/rpc/ping" \
             -H "apikey: $SUPABASE_ANON_KEY" \
-            -H "Authorization: Bearer $SUPABASE_ANON_KEY" \
             -H "Content-Type: application/json" \
             -d '{}'
           echo
@@ -68,7 +67,7 @@ jobs:
       - name: Write public site settings
         env:
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
-          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY || vars.SUPABASE_ANON_KEY }}
         run: |
           cat > public/config.js <<CFG
           // Written by the deploy workflow from the repository variables.

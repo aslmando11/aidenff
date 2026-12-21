@@ -31,7 +31,7 @@ A free, personal fantasy football web app. Live at **https://aidenff.pages.dev**
 |---|---|
 | `public/` | The whole website. Plain HTML, CSS and JavaScript modules, with no build step. This folder is what gets deployed. |
 | `public/data/` | Player data files written by the pipeline (players, projections, schedule, stats). |
-| `public/config.js` | Public site settings (Supabase URL and anon key). Filled in automatically when deploying. |
+| `public/config.js` | Public site settings (Supabase URL and publishable key). Filled in automatically when deploying. |
 | `pipeline/` | Python data pipeline: downloads nflverse and Sleeper data, computes fantasy points and projections. |
 | `schema/` | The Yahoo league data format (`yahoo-league.schema.json`) and a made-up 12-team example league. |
 | `supabase/schema.sql` | Database tables, security rules and functions. Run once in Supabase. |
@@ -91,23 +91,24 @@ Every push to `main` redeploys. During the season the data also refreshes and th
 
 ## Connect Supabase (login and database)
 
-Without Supabase the site still works; everything is saved in your browser. Supabase adds login and keeps your data on every device.
+Without Supabase the site still works; everything is saved in your browser. Supabase adds login and keeps your data on every device. It's free.
 
-1. Create a free account at https://supabase.com and click **New project**. Pick any name and a strong database password. The free plan is enough.
-2. When the project is ready, open **SQL Editor → New query**, paste the whole contents of `supabase/schema.sql`, and click **Run**. You should see "Success".
-3. **Set the site address:** **Authentication → URL Configuration**:
+1. **Make the project.** Sign up at https://supabase.com/dashboard and click **New project**. Name it `aidenff`, click **Generate a password** (AidenFF never needs it), pick the region closest to you, and leave the other options as they are (the **Data API** must stay on). Click **Create new project** and wait a minute or two while it sets up.
+2. **Create the tables.** Open the **SQL Editor** (https://supabase.com/dashboard/project/_/sql/new). Paste the whole of [`supabase/schema.sql`](supabase/schema.sql) (on GitHub, the file page has a **Copy raw file** button) and click **Run**. If Supabase asks you to confirm a query with destructive operations, confirm it: the script only replaces its own security rules and trigger, so it's safe to run again. You should see "Success. No rows returned".
+3. **Set the site address.** Open **Authentication → URL Configuration** (https://supabase.com/dashboard/project/_/auth/url-configuration):
    - **Site URL:** `https://aidenff.pages.dev`
    - **Redirect URLs:** add `https://aidenff.pages.dev/` and, for local testing, `http://localhost:8788/`
-4. **Email magic links** work out of the box (**Authentication → Sign In / Providers → Email** is on by default). Supabase's built-in email sender is limited to a few emails per hour, which is fine for personal use.
-5. **Google login (optional):**
-   - In the [Google Cloud Console](https://console.cloud.google.com/apis/credentials) create an **OAuth client ID** of type **Web application**.
-   - Under **Authorized redirect URIs** add `https://<your-project-ref>.supabase.co/auth/v1/callback` (Supabase shows this exact address on the Google provider page).
-   - Copy the client ID and secret into Supabase → **Authentication → Sign In / Providers → Google**, and turn it on.
-6. **Copy your project's URL and anon key:** **Project Settings → API**: copy the **Project URL** and the **anon public** key. (The anon key is meant to be public; the row-level security rules keep each user's data private.)
-7. **Give them to the site.** In GitHub: **Settings → Secrets and variables → Actions → Variables tab → New repository variable**:
+4. **Copy the project URL and publishable key.** Click **Connect** at the top of the project page (https://supabase.com/dashboard/project/_?showConnect=true). It shows the **Project URL** (`https://<project-ref>.supabase.co`) and the **publishable key** (`sb_publishable_…`). All keys are also under **Project Settings → API Keys**. The publishable key is meant to be public: the row-level security rules keep each user's data private. Never use a secret key (`sb_secret_…`) here.
+5. **Give them to the site.** In GitHub, open **Settings → Secrets and variables → Actions**, switch to the **Variables** tab, and click **New repository variable** for each:
    - `SUPABASE_URL`: the Project URL
-   - `SUPABASE_ANON_KEY`: the anon public key
-   Then run the **Data and deploy** workflow again. (For local testing you can also paste them into `public/config.js`.)
+   - `SUPABASE_PUBLISHABLE_KEY`: the publishable key
+   Then run the **Data and deploy** workflow again. (A `SUPABASE_ANON_KEY` variable holding an older `anon` key also works. For local testing you can paste the values into `public/config.js`.)
+6. **Log in.** Open https://aidenff.pages.dev/#settings, enter your email and click **Email me a login link**. Open the link in the same browser. Supabase's built-in email sender only sends to the email addresses on your Supabase team, at most 2 an hour, so use the email you signed up to Supabase with. To let other people log in, add your own email provider under **Authentication → Emails → SMTP Settings**.
+7. **Google login (optional).** The **Log in with Google** button appears on Settings once Google is turned on in Supabase:
+   - In the [Google Auth Platform console](https://console.cloud.google.com/auth/overview), create a project if asked, click **Get started**, and fill in the app name (`AidenFF`), your email, **Audience: External**, and your contact email.
+   - Under **Clients**, [create a client](https://console.cloud.google.com/auth/clients/create) of type **Web application**. **Authorized JavaScript origins:** `https://aidenff.pages.dev`. **Authorized redirect URIs:** the callback URL shown on Supabase's [Google provider page](https://supabase.com/dashboard/project/_/auth/providers?provider=Google) (it looks like `https://<project-ref>.supabase.co/auth/v1/callback`). Click **Create** and copy the **Client ID** and **Client secret**.
+   - Under **Audience**, click **Publish app** so any Google account can log in. With only the basic email and profile access AidenFF asks for, Google doesn't need to review it.
+   - In Supabase's Google provider page, turn on **Enable Sign in with Google**, paste the Client ID and Client secret, and click **Save**.
 
 Free Supabase projects pause after a week without activity. The GitHub Action pings the database once a day so that never happens.
 
@@ -134,7 +135,7 @@ All are optional except the two Cloudflare secrets needed to deploy.
 | `CLOUDFLARE_API_TOKEN` | GitHub secret | Yes, to deploy | Lets the workflow upload the site to Cloudflare Pages. |
 | `CLOUDFLARE_ACCOUNT_ID` | GitHub secret | Yes, to deploy | Your Cloudflare account. |
 | `SUPABASE_URL` | GitHub variable | No | Turns on login and account sync. |
-| `SUPABASE_ANON_KEY` | GitHub variable | No | Public key that goes with `SUPABASE_URL`. |
+| `SUPABASE_PUBLISHABLE_KEY` | GitHub variable | No | The public `sb_publishable_…` key that goes with `SUPABASE_URL` (an older `SUPABASE_ANON_KEY` variable also works). |
 | `ODDS_API_KEY` | GitHub secret | No (off by default) | A free-tier key from the-odds-api.com for fresher spreads, totals and player props. Without it the site uses the free lines in the nflverse schedule and hides the props columns. |
 
 In the site itself, **Settings → Optional API keys** lets you paste a Claude API key (for "Ask AI") and an Odds API key. Those are stored only in your browser and are never sent to the database.

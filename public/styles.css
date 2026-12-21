@@ -146,6 +146,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent-2); outli
 fieldset { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .6rem .8rem; margin: 0; }
 legend { font-weight: 600; font-size: .9rem; padding: 0 .3rem; }
 
+[hidden] { display: none !important; }
 .btn { font: inherit; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: .4rem; min-height: 40px; padding: .45rem .9rem; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer; text-decoration: none; white-space: nowrap; }
 .btn:hover { background: var(--surface-3); text-decoration: none; }
 .btn:disabled { opacity: .55; cursor: not-allowed; }

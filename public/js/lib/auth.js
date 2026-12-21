@@ -5,6 +5,7 @@ import config from '/config.js';
 let client = null;
 let user = null;
 let ready = false;
+let googleCheck = null;
 const listeners = new Set();
 
 function emit(event) {
@@ -94,6 +95,19 @@ export const auth = {
     if (!client) throw new Error('Accounts are not set up');
     const { error } = await client.auth.signInWithOtp({ email, options: { emailRedirectTo: this.redirectUrl() } });
     if (error) throw error;
+  },
+
+  /** Whether Google login is switched on in Supabase. The button stays hidden until it is. */
+  googleEnabled() {
+    if (!client) return Promise.resolve(false);
+    if (client === window.__AIDENFF_TEST_SUPABASE__) return Promise.resolve(client.googleEnabled !== false);
+    if (!googleCheck) {
+      googleCheck = fetch(`${config.SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: config.SUPABASE_ANON_KEY } })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((s) => !!s?.external?.google)
+        .catch(() => false);
+    }
+    return googleCheck;
   },
 
   async loginWithGoogle() {
