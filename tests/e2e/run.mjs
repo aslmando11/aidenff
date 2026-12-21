@@ -6,6 +6,7 @@ import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
+import { FULL_SYNC, QUICK_SYNC } from '../../public/js/lib/syncmessages.js';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -126,6 +127,22 @@ async function main() {
         await page.context().close();
       });
     }
+
+    await run('Import Yahoo lists the Full and Quick sync messages with working copy buttons', async () => {
+      const page = await newPage(browser);
+      await page.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin: BASE });
+      await go(page, 'import-yahoo', '#yahoo-sync-help');
+      assert.equal(await page.textContent('#full-sync-text'), FULL_SYNC);
+      assert.equal(await page.textContent('#quick-sync-text'), QUICK_SYNC);
+      await page.click('#copy-full-sync');
+      await page.waitForFunction(() => /Copied the Full sync message/.test(document.querySelector('#toasts')?.textContent || ''));
+      assert.equal(await page.evaluate(() => navigator.clipboard.readText()), FULL_SYNC);
+      await page.click('#copy-quick-sync');
+      await page.waitForFunction(() => /Copied the Quick sync message/.test(document.querySelector('#toasts')?.textContent || ''));
+      assert.equal(await page.evaluate(() => navigator.clipboard.readText()), QUICK_SYNC);
+      assert.deepEqual(page.errors, []);
+      await page.context().close();
+    });
 
     await run('import the whole league in one piece (logged out)', async () => {
       const page = await newPage(browser);

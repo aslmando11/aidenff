@@ -4,9 +4,30 @@ import { loadCore, searchPlayers } from '../lib/data.js';
 import { store, leagueKey } from '../lib/store.js';
 import { auth } from '../lib/auth.js';
 import { MSG } from '../lib/messages.js';
-import { esc, toast, skeleton, openModal, attachPlayerAutocomplete, posBadge } from '../lib/ui.js';
+import { esc, toast, skeleton, openModal, attachPlayerAutocomplete, posBadge, copyText } from '../lib/ui.js';
+import { FULL_SYNC, QUICK_SYNC } from '../lib/syncmessages.js';
 import { SECTIONS, extractJSON, toSections, cleanSections, mergeLeague, matchLeague, importCounts, missingSections } from '../lib/yahoo.js';
 import { leagueName } from '../lib/league.js';
+
+const SYNC_MESSAGES = [
+  { id: 'full', name: 'Full sync', text: FULL_SYNC, when: 'The first time, and whenever you want everything: transactions, the draft and every ranking view.' },
+  { id: 'quick', name: 'Quick sync', text: QUICK_SYNC, when: 'Once a week: standings, rosters, this week\'s matchup and Yahoo\'s rest-of-season ranks.' },
+];
+
+function syncCardHTML() {
+  return `<section class="card stack" id="yahoo-sync-help" aria-labelledby="yahoo-sync-h">
+      <h2 id="yahoo-sync-h">Sync with Claude in Chrome</h2>
+      <p>Open your league on Yahoo Fantasy in Chrome, open Claude in Chrome, and paste one of these messages. Claude reads your league, fills in the boxes below and tells you the result line.</p>
+      <div class="grid grid-2">
+        ${SYNC_MESSAGES.map((m) => `<div class="stack sync-msg-box">
+          <div class="card-head"><h3 id="${m.id}-sync-h">${esc(m.name)}</h3><button type="button" class="btn btn-sm btn-primary" id="copy-${m.id}-sync" data-copy="${m.id}" aria-label="Copy message: ${esc(m.name)}">Copy message</button></div>
+          <p class="muted small">${esc(m.when)}</p>
+          <div class="sync-msg" role="region" aria-labelledby="${m.id}-sync-h" tabindex="0"><pre id="${m.id}-sync-text">${esc(m.text)}</pre></div>
+        </div>`).join('')}
+      </div>
+      <p class="muted small">Yahoo's rankings are only shown inside your own account and are never published on a public page.</p>
+    </section>`;
+}
 
 const SECTION_HELP = {
   league: 'League settings: name, scoring, roster slots, playoff weeks, my team ID',
@@ -31,6 +52,7 @@ function draw(root, db) {
   const pendingNames = SECTIONS.filter((s) => pending[s] !== undefined);
   root.innerHTML = `<div class="page stack">
     <div class="page-head"><div><h1>Import Yahoo league</h1><p>${esc(MSG.importIntro)}</p></div></div>
+    ${syncCardHTML()}
     <div class="card stack">
       <div class="field">
         <label for="yahoo-json">Paste Yahoo league JSON</label>
@@ -54,13 +76,13 @@ function draw(root, db) {
         </div>`).join('')}
       </div>
     </div>
-    <div class="card">
-      <h2>How to sync</h2>
-      <p>Open your league on Yahoo Fantasy in Chrome, open Claude in Chrome, and paste the Full sync or Quick sync message from <code>CLAUDE_IN_CHROME_SYNC.md</code> (also in the README). Claude fills in these boxes and tells you the result line.</p>
-      <p class="muted small">Yahoo's rankings are only shown inside your own account and are never published on a public page.</p>
-    </div>
   </div>`;
 
+  root.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+    const m = SYNC_MESSAGES.find((x) => x.id === b.dataset.copy);
+    const ok = await copyText(m.text);
+    toast(ok ? `Copied the ${m.name} message. Paste it into Claude in Chrome.` : MSG.generalError, ok ? 'good' : 'bad');
+  }));
   root.querySelector('#yahoo-import-btn').addEventListener('click', () => {
     const text = root.querySelector('#yahoo-json').value;
     handle(root, db, text, null);

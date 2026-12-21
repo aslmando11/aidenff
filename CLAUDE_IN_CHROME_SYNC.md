@@ -2,6 +2,8 @@
 
 Paste one of these messages into Claude in Chrome while your Yahoo Fantasy league is open in Chrome and you're logged in. Claude reads your league from the Yahoo pages and pastes it into AidenFF's import page (`#import-yahoo`). The box ids and the JSON shape below match the import page and `schema/yahoo-league.schema.json`.
 
+The same two messages are on AidenFF's **Import Yahoo** page, each with a **Copy message** button. If you change one here, change it in `public/js/lib/syncmessages.js` too (a test checks they match).
+
 Use **Full sync** the first time and whenever you want everything (transactions, draft results, all ranking views). Use **Quick sync** once a week to update standings, rosters, this week's matchup and the rest-of-season rankings.
 
 ## Full sync

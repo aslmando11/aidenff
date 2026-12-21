@@ -152,13 +152,13 @@ Yahoo leagues (including private ones) come in through **Claude in Chrome**, Ant
 2. In the same Chrome window, log in to **Yahoo Fantasy Football**.
 3. Open your league, so the address bar shows something like `football.fantasysports.yahoo.com/f1/123456/7` (league ID, then your team ID).
 4. Open Claude in Chrome (click its icon in the toolbar).
-5. Open [`CLAUDE_IN_CHROME_SYNC.md`](CLAUDE_IN_CHROME_SYNC.md), copy the whole **Full sync** message and paste it into Claude in Chrome.
+5. Open AidenFF's **Import Yahoo** page, click **Copy message** under **Full sync**, and paste it into Claude in Chrome. (The same messages are in [`CLAUDE_IN_CHROME_SYNC.md`](CLAUDE_IN_CHROME_SYNC.md).)
 6. Wait. Claude reads the league, opens `https://aidenff.pages.dev/#import-yahoo`, pastes the data and clicks the buttons. When it's done it reads you the result line, for example: *"Imported: 12 teams, 181 players, 15 weeks, 260 ranked players. 0 players need matching."*
 7. Click **Open My Teams**.
 
 **Every week (Quick sync)**
 
-Paste the **Quick sync** message from the same file. It updates standings, rosters, this week's matchup and Yahoo's rest-of-season ranks. Syncing again never creates a duplicate: the league is updated in place. Home and My Teams show "Last synced from Yahoo" with a **Sync** link, and a reminder when the data is more than 7 days old.
+Copy the **Quick sync** message from the Import Yahoo page (or the same file) and paste it into Claude in Chrome. It updates standings, rosters, this week's matchup and Yahoo's rest-of-season ranks. Syncing again never creates a duplicate: the league is updated in place. Home and My Teams show "Last synced from Yahoo" with a **Sync** link, and a reminder when the data is more than 7 days old.
 
 **Good to know**
 
@@ -177,7 +177,7 @@ Everything is on the tabs at the top. Press **Ctrl+K** (or the search button) an
 |---|---|
 | **Home** | This week at a glance: your matchup in every league with live and projected scores and win chance, lineup warnings (injured, bye-week or empty starter slots and better options on your bench), the top waiver adds for your roster, injury news (your players first), and when Yahoo was last synced. |
 | **My Teams** | One page per league, built from the import: league card and record, your roster in its real slots with projections, matchups and injury/bye flags (plus Yahoo's rest-of-season rank when you're logged in), the lineup check, standings with playoff odds simulated over the real schedule, power rankings (all-play record and rest-of-season strength), every other roster with **Trade with this team**, waivers with FAAB bids, transactions, draft grades and your players across all leagues. |
-| **Import Yahoo** | Where Claude in Chrome pastes your Yahoo league. You can also paste JSON yourself, all at once or section by section, or load the made-up example league. |
+| **Import Yahoo** | Copy the Full sync and Quick sync messages for Claude in Chrome, and where Claude pastes your Yahoo league. You can also paste JSON yourself, all at once or section by section, or load the made-up example league. |
 | **Rankings** | Rank players by my projections, Yahoo's ranks (logged in only), Sleeper ADP or your own saved lists. Filter by position, switch between this week and rest of season, use auto tiers or add tier breaks, drag (or use the arrow keys on the handle) to reorder, save lists, copy or export to CSV. |
 | **Start/Sit** | Compare up to four players for this week: projection, floor and ceiling, matchup, Vegas line and weather. The **Lineup Optimizer** below picks your best legal lineup and lists the swaps to make. |
 | **Trade** | Pick your league and a trade partner, add players to each side, and get a verdict with the value gap. If it's lopsided it suggests a player to even it out. |
